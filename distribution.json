@@ -249,11 +249,11 @@
             },
             {
                "artifact" : {
-                  "MD5" : "17b763583cfb41325a4f9536811b9ca6",
-                  "size" : 4479488,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/diamond-launcher-distro/mods/dragonhc-ui-0.3.3+mc1.21.4.jar"
+                  "MD5" : "213d20c76420aa7b30476b5cf15d5484",
+                  "size" : 4479472,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/diamond-launcher-distro/mods/dragonhc-ui-0.3.4+mc1.21.4.jar"
                },
-               "id" : "com.dragonhc:dragonhc-ui:0.3.3+mc1.21.4@jar",
+               "id" : "com.dragonhc:dragonhc-ui:0.3.4+mc1.21.4@jar",
                "name" : "드래곰 하드코어 UI",
                "required" : {
                   "value" : true
