@@ -54,11 +54,11 @@ $s->{autoconnect} = JSON::PP::true;
 my %replace = map { $_ => 1 } ('options.txt', 'servers.dat', 'iris.properties', 'ComplementaryUnbound_r5.5.1.zip.txt');
 my @mods = grep { !($_->{type} eq 'File' && $replace{$_->{id}}) } @{ $s->{modules} };
 
-# 다이아 서버 UI 모드
+# 서버 UI 모드 (11/29: 다이아 UI 를 빼고 드래곤 하드코어 UI 로 교체)
 opendir(my $dh, "$ROOT/mods") or die $!;
 for my $fn (sort grep { /\.jar$/ } readdir($dh)) {
-    (my $ver = $fn) =~ s/^diamond-ui-//; $ver =~ s/\.jar$//;
-    push @mods, { id => "com.diamondserver:diamond-ui:$ver\@jar", name => "\x{b098}\x{b2c8} \x{b2e4}\x{c774}\x{c544}\x{c11c}\x{bc84} UI", type => 'FabricMod',
+    (my $ver = $fn) =~ s/^dragonhc-ui-//; $ver =~ s/\.jar$//;
+    push @mods, { id => "com.dragonhc:dragonhc-ui:$ver\@jar", name => "\x{b4dc}\x{b798}\x{acf0} \x{d558}\x{b4dc}\x{cf54}\x{c5b4} UI", type => 'FabricMod',
                   required => { value => JSON::PP::true }, artifact => artifact("mods/$fn", 1) };
 }
 closedir($dh);
