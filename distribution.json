@@ -266,9 +266,9 @@
             },
             {
                "artifact" : {
-                  "MD5" : "39ef97aa3c92892cc5f11da0ab88ac86",
-                  "SHA256" : "ba9b0c8fae9af64c6219b4d8c101bc36131461adbc58560753c68aa8dc6fcf6b",
-                  "size" : 68931650,
+                  "MD5" : "ba33992e5c689a4d30c168993285d026",
+                  "SHA256" : "fe30237faa7897a41b67f5802835578269484882e06ffe473fd6f1b3559097f2",
+                  "size" : 68933861,
                   "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/rinko-launcher-distro/mods/linco-ui-0.2.0.jar"
                },
                "id" : "kr.rinko:linco-ui:0.2.0@jar",
