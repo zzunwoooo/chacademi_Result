@@ -3982,3 +3982,14 @@ input:checked + .toggleSwitchSlider:before {
 button, input, .settingsTabHeaderText, .settingsFieldTitle {
     letter-spacing: normal;
 }
+
+/* ───────── 다비 행성: 우주선 띠 색(주황)과 맞춘 포인트 색 ───────── */
+#launch_button { color: #ffffff; }
+#launch_button:hover,
+#launch_button:focus { color: #fff4e8; text-shadow: 0px 0px 16px #ff8a3c, 0px 0px 28px #ff8a3c; }
+#launch_button:active { color: #ffc89a; text-shadow: 0px 0px 16px #e0672b; }
+#launch_progress[value]::-webkit-progress-value { background-color: #ff8a3c; box-shadow: 0 0 6px #ff8a3c; }
+#server_selection_button:hover,
+#server_selection_button:focus { text-shadow: 0px 0px 12px #ff8a3c; }
+input:checked + .toggleSwitchSlider { background-color: #e0672b; border: 1px solid #e0672b; }
+#settingsAboutCurrentVersionCheck { background: #e0672b; }

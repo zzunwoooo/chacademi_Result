@@ -13,7 +13,7 @@ const { AZURE_CLIENT_ID, MSFT_OPCODE, MSFT_REPLY_TYPE, MSFT_ERROR, SHELL_OPCODE 
 const LangLoader                        = require('./app/assets/js/langloader')
 
 // Preserve the original Electron userData and updater cache identity.
-app.setPath('userData', path.join(app.getPath('appData'), 'Rinko Launcher'))
+app.setPath('userData', path.join(app.getPath('appData'), 'Dabi Launcher'))
 const ownsInstance = app.requestSingleInstanceLock()
 if(!ownsInstance){ app.quit() }
 app.on('second-instance', () => {

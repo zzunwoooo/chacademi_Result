@@ -1,7 +1,7 @@
-appId: kr.chacademi.buildtemp
-productName: '사이렌 세상의 마지막 경고'
-executableName: 'Build Temp Launcher'
-artifactName: 'Siren-Launcher-setup-${version}.${ext}'
+appId: kr.dabi.launcher
+productName: '다비 행성'
+executableName: 'Dabi Launcher'
+artifactName: 'Dabi-Launcher-setup-${version}.${ext}'
 
 copyright: 'Copyright © 2018-2026 Daniel Scalzi'
 
@@ -15,7 +15,6 @@ files:
   - '!release-files.json'
   - '!*.log'
   - '!dist*/**'
-  - '!app/assets/images/backgrounds/**'
   - '!tools/**'
   - '!release-input*'
   - '!payload/**'
@@ -37,8 +36,8 @@ win:
 
 # Windows Installer Configuration
 nsis:
-  uninstallDisplayName: '사이렌 세상의 마지막 경고'
-  shortcutName: '사이렌 세상의 마지막 경고'
+  uninstallDisplayName: '다비 행성'
+  shortcutName: '다비 행성'
   oneClick: false
   perMachine: false
   allowElevation: true
@@ -54,7 +53,7 @@ mac:
       arch:
         - 'x64'
         - 'arm64'
-  artifactName: 'Siren-Launcher-setup-${version}-${arch}.${ext}'
+  artifactName: 'Dabi-Launcher-setup-${version}-${arch}.${ext}'
   category: 'public.app-category.games'
 
 # Linux Configuration
@@ -63,8 +62,8 @@ linux:
   target: 'AppImage'
   maintainer: 'Daniel Scalzi'
   vendor: 'Daniel Scalzi'
-  synopsis: '사이렌 : 세상의 마지막 경고 마인크래프트 런처'
-  description: '사이렌 : 세상의 마지막 경고 서버 접속에 필요한 모드와 설정을 자동으로 준비하는 런처입니다.'
+  synopsis: '다비 행성 마인크래프트 런처'
+  description: '다비 행성 서버 접속에 필요한 모드와 설정을 자동으로 준비하는 런처입니다.'
   category: 'Game'
 
 
@@ -75,7 +74,7 @@ directories:
 publish:
   # 런처 전용 업데이트 목록 (같은 저장소의 다른 런처와 겹치지 않게 따로 둠)
   provider: generic
-  url: https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/launcher
+  url: https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/dabi-launcher-distro/launcher
 
 forceCodeSigning: false
 
