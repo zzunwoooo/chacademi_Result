@@ -2,11 +2,11 @@
    "rss" : "",
    "servers" : [
       {
-         "address" : "211.53.196.231:26000",
+         "address" : "211.53.196.231:25850",
          "autoconnect" : true,
          "description" : "Minecraft 1.21.4 (Fabric)",
-         "icon" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/remyu-launcher-distro/server-icon.png",
-         "id" : "remyu-1.21.4",
+         "icon" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/dabi-launcher-distro/server-icon.png",
+         "id" : "dabi-1.21.4",
          "javaOptions" : {
             "platformOptions" : [
                {
@@ -242,13 +242,13 @@
             },
             {
                "artifact" : {
-                  "MD5" : "3413ae5fd09c73a8cb6e80287d5dd989",
-                  "SHA256" : "87fbbfe41888ff457c604b7300c90babe97599ba3a62b62df24d05342948d047",
-                  "size" : 2588769,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/remyu-launcher-distro/mods/remyu-sled-0.10.6.jar"
+                  "MD5" : "6067617d877bf992e4cd52ca2d4ac5ad",
+                  "SHA256" : "1ced208639e2f6cf40c35690f233e7100edb1983d6887a487946caf461c46e16",
+                  "size" : 17443295,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/dabi-launcher-distro/mods/dabi-ui-0.1.0.jar"
                },
-               "id" : "kr.remyu:remyu-sled:0.10.6@jar",
-               "name" : "mods/remyu-sled-0.10.6.jar",
+               "id" : "kr.dabi:dabi-ui:0.1.0@jar",
+               "name" : "mods/dabi-ui-0.1.0.jar",
                "type" : "FabricMod"
             },
             {
@@ -343,32 +343,32 @@
             },
             {
                "artifact" : {
-                  "MD5" : "a68f723d71192a353f0bb51f6b5c18e4",
-                  "SHA256" : "900138c07797a820aaeae603e5c5e52a9da1326f7254816011f9c69750e3dfea",
+                  "MD5" : "fd060edabb2f6f53f03c705996cb5ee5",
+                  "SHA256" : "d3e07d04b9a88250649725d9736c3d4742091d0e87d021619cd66d924528f9b8",
                   "path" : "options.txt",
-                  "size" : 4001,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/remyu-launcher-distro/files/options.txt"
+                  "size" : 3922,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/dabi-launcher-distro/files/options.txt"
                },
                "id" : "options.txt",
                "name" : "options.txt",
-               "seedVersion" : "20261123b",
+               "seedVersion" : "20261204a",
                "type" : "File",
                "updatePolicy" : "seed"
             },
             {
                "artifact" : {
-                  "MD5" : "897292af1c9d53132480569b2f1bd560",
-                  "SHA256" : "d8857fd0590c05a1c9b12f2aefe4c5cf1db43d92c3ef6dac033a4af951aaa620",
+                  "MD5" : "91c0ba6d97ff351cbd4fa6844e078579",
+                  "SHA256" : "3eaffdbfc0e06bc717e7722f2c042e54299199f9439876453d94ab3c5b124f5d",
                   "path" : "resourcepacks/chacademia-integrated-20261023.zip",
-                  "size" : 1089177,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/remyu-launcher-distro/pack/generated.zip"
+                  "size" : 16463258,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/dabi-launcher-distro/pack/generated.zip"
                },
                "id" : "chacademia-integrated-20261023.zip",
                "name" : "resourcepacks/chacademia-integrated-20261023.zip",
                "type" : "File"
             }
          ],
-         "name" : "레뮤의 썰매라이더",
+         "name" : "다비 행성",
          "version" : "1.0.0"
       }
    ],
