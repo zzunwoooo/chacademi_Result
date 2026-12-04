@@ -1,0 +1,8 @@
+version: 1.0.0
+files:
+  - url: https://github.com/zzunwoooo/chacademi_Result/releases/download/dabi-launcher-1.0.0/Dabi-Launcher-setup-1.0.0.exe
+    sha512: oCZoAp1l+CWVLfEOA1sYHnIoVhPUo6EwQn+s489W9UsG8imJc8W4mv9zs911+gYadJKw6bJdedLqOAvzV9cJGg==
+    size: 101680972
+path: https://github.com/zzunwoooo/chacademi_Result/releases/download/dabi-launcher-1.0.0/Dabi-Launcher-setup-1.0.0.exe
+sha512: oCZoAp1l+CWVLfEOA1sYHnIoVhPUo6EwQn+s489W9UsG8imJc8W4mv9zs911+gYadJKw6bJdedLqOAvzV9cJGg==
+releaseDate: '2026-12-03T21:38:23.518Z'
