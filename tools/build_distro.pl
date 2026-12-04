@@ -15,7 +15,7 @@ open my $fh, '<', $src or die "$src: $!"; local $/; my $base = decode_json(<$fh>
 my $from = $base->{servers}[0];
 
 my @KEEP_MODS  = qw(fabric-api sodium iris koreanpatch);
-my @KEEP_FILES = ('shaderpacks/ComplementaryUnbound_r5.5.1.zip', 'shaderpacks/ComplementaryUnbound_r5.5.1.zip.txt',
+my @KEEP_FILES = ('shaderpacks/ComplementaryUnbound_r5.5.1.zip',
                   'config/iris.properties', 'config/iris-excluded.json', 'config/sodium-options.json',
                   'config/sodium-mixins.properties', 'config/koreanpatch.json5');
 my %keepFile = map { $_ => 1 } @KEEP_FILES;
@@ -67,9 +67,9 @@ for my $jar (sort glob('mods/*.jar')) {
 # 다비 행성 전용 설정 (files/ 아래 경로 그대로 게임 폴더에. 처음 한 번만 넣고 그 뒤로는 유저 것을 지킨다)
 # options.txt 기본값을 고쳐서 이미 설치한 사람에게도 한 번 다시 넣으려면 이 판 이름을 바꾼다 (런처 1.0.1 부터)
 my $OPTIONS_SEED = '20261204a';
-for my $f (sort grep { -f } glob('files/* files/*/* files/*/*/*')) {
+for my $f (sort grep { -f } glob('files/* files/*/* files/*/*/* files/*/*/*/*')) {
     (my $rel = $f) =~ s{^files/}{};
-    push @files, { id => $rel, name => $rel, type => 'File', updatePolicy => 'seed',
+    push @files, { id => $rel, name => $rel, type => 'File', updatePolicy => ($rel eq 'config/magiccodex/launcher/client-defaults.json' ? 'managed' : 'seed'),   # 처음 설정(쉐이더 켜기+옵션)은 런처가 판마다 한 번 맞춤
                    ($rel eq 'options.txt' ? (seedVersion => $OPTIONS_SEED) : ()),
                    artifact => { sums($f), path => $rel, url => "$RAW/files/$rel" } };
 }

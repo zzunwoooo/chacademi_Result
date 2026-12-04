@@ -330,16 +330,16 @@
             },
             {
                "artifact" : {
-                  "MD5" : "9a18f55864f0e88a09d197e48ffb218e",
-                  "SHA256" : "d48253a868f706fe43ffbc32a7f6ffbf1716810fbc42c06ac628d31a650cc36c",
-                  "path" : "shaderpacks/ComplementaryUnbound_r5.5.1.zip.txt",
-                  "size" : 278,
-                  "url" : "https://github.com/zzunwoooo/chacademi-launcher/releases/download/content-shader-rain-light-20261028/ComplementaryUnbound_r5.5.1.zip.txt"
+                  "MD5" : "099e8ccaf81bf5b5a90ff65f63715d89",
+                  "SHA256" : "76a3a7737c2f806b3a1aa6d1e2331e42f8888ec3418387a3b8c9360e84737ad7",
+                  "path" : "config/magiccodex/launcher/client-defaults.json",
+                  "size" : 872,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/dabi-launcher-distro/files/config/magiccodex/launcher/client-defaults.json"
                },
-               "id" : "shaderpacks/ComplementaryUnbound_r5.5.1.zip.txt",
-               "name" : "shaderpacks/ComplementaryUnbound_r5.5.1.zip.txt",
+               "id" : "config/magiccodex/launcher/client-defaults.json",
+               "name" : "config/magiccodex/launcher/client-defaults.json",
                "type" : "File",
-               "updatePolicy" : "seed"
+               "updatePolicy" : "managed"
             },
             {
                "artifact" : {
@@ -352,6 +352,19 @@
                "id" : "options.txt",
                "name" : "options.txt",
                "seedVersion" : "20261204a",
+               "type" : "File",
+               "updatePolicy" : "seed"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "61b5a3410a9f503b4d90371770a53732",
+                  "SHA256" : "931b52d3fd50e4a7aee5a8ea3484b4b1176e084d5bc1e474ff45e68b68147674",
+                  "path" : "shaderpacks/ComplementaryUnbound_r5.5.1.zip.txt",
+                  "size" : 417,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/dabi-launcher-distro/files/shaderpacks/ComplementaryUnbound_r5.5.1.zip.txt"
+               },
+               "id" : "shaderpacks/ComplementaryUnbound_r5.5.1.zip.txt",
+               "name" : "shaderpacks/ComplementaryUnbound_r5.5.1.zip.txt",
                "type" : "File",
                "updatePolicy" : "seed"
             },
