@@ -242,13 +242,13 @@
             },
             {
                "artifact" : {
-                  "MD5" : "fb30c393ea5a7c4960e06d15ef1923ec",
-                  "SHA256" : "b8443436b34cd840a08bfb054b4165ebd4d1f34eeadf39bb518cdfda3cd6f771",
-                  "size" : 31008922,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/dabi-launcher-distro/mods/dabi-ui-0.8.1.jar"
+                  "MD5" : "6c2b34ceb6d020730fdb3c1594d7a2c8",
+                  "SHA256" : "5488ef3a4288de167ed699809a24c769433765eac044387f42d3ac8946566a7a",
+                  "size" : 31030984,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/dabi-launcher-distro/mods/dabi-ui-0.9.0.jar"
                },
-               "id" : "kr.dabi:dabi-ui:0.8.1@jar",
-               "name" : "mods/dabi-ui-0.8.1.jar",
+               "id" : "kr.dabi:dabi-ui:0.9.0@jar",
+               "name" : "mods/dabi-ui-0.9.0.jar",
                "type" : "FabricMod"
             },
             {
@@ -370,10 +370,10 @@
             },
             {
                "artifact" : {
-                  "MD5" : "d655a680ca0a5c088969f8e0d9a9a59e",
-                  "SHA256" : "faf8e2b86197cd38d595ff3ebb7bfb7aea6d780a3dcac6101b1ac4eed11e76d5",
+                  "MD5" : "f629ead208aa4e93a42d54da6ac405a2",
+                  "SHA256" : "8ad6f38c198ce5b8a331716ce78dd59635284e6fb8a93ad2a26ddf096b8dda64",
                   "path" : "resourcepacks/chacademia-integrated-20261023.zip",
-                  "size" : 33876817,
+                  "size" : 34973136,
                   "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/dabi-launcher-distro/pack/generated.zip"
                },
                "id" : "chacademia-integrated-20261023.zip",
