@@ -370,10 +370,10 @@
             },
             {
                "artifact" : {
-                  "MD5" : "13a808e4db6cadb07b781b1da350a5c6",
-                  "SHA256" : "05539a8d632be8fbcd63ea145bdd05902bd614e94d4037387bbf81029e7910eb",
+                  "MD5" : "db46e0fe3c8d44bde26f0a12a2a93c3f",
+                  "SHA256" : "ab43f43724820b1ab38678c493ac666fd9b85f4b26e1ee5676b4def2ae4724cc",
                   "path" : "resourcepacks/chacademia-integrated-20261023.zip",
-                  "size" : 56713499,
+                  "size" : 51770747,
                   "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/dabi-launcher-distro/pack/generated.zip"
                },
                "id" : "chacademia-integrated-20261023.zip",
