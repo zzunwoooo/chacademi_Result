@@ -242,13 +242,13 @@
             },
             {
                "artifact" : {
-                  "MD5" : "04ae48ae02d07d9c3e0d71a7c60d039e",
-                  "SHA256" : "5d1adcf3c765e7c2b0a074f2d4ad6d09192106c969475e588828db5d004b079c",
-                  "size" : 7180447,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/camp-launcher-distro/mods/camp-mod-0.8.0.jar"
+                  "MD5" : "94b4a14a228c0a3c4151a064f2f08614",
+                  "SHA256" : "35647b3a8bb2f21fd1beab6858c20bd59ba7543a5ced175633cfc77e6c512c59",
+                  "size" : 7180442,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/camp-launcher-distro/mods/camp-mod-0.8.1.jar"
                },
-               "id" : "kr.camp:camp-mod:0.8.0@jar",
-               "name" : "mods/camp-mod-0.8.0.jar",
+               "id" : "kr.camp:camp-mod:0.8.1@jar",
+               "name" : "mods/camp-mod-0.8.1.jar",
                "type" : "FabricMod"
             },
             {
