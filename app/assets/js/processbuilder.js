@@ -358,7 +358,7 @@ class ProcessBuilder {
     }
 
     _processAutoConnectArg(args){
-        // 다비 행성 런처: 항상 다비 행성 입구로 자동 접속
+        // 무인도 캠핑 런처: 항상 무인도 캠핑 서버로 자동 접속
         if(this.server.rawServer.autoconnect){
             if(mcVersionAtLeast('1.20', this.server.rawServer.minecraftVersion)){
                 args.push('--quickPlayMultiplayer')
@@ -405,7 +405,7 @@ class ProcessBuilder {
 
         // Java Arguments
         if(process.platform === 'darwin'){
-            args.push('-Xdock:name=다비 행성')
+            args.push('-Xdock:name=무인도 캠핑')
             args.push('-Xdock:icon=' + path.join(__dirname, '..', 'images', 'rinko-icon.icns'))
         }
         args.push('-Xmx' + ConfigManager.getMaxRAM(this.server.rawServer.id))
@@ -456,7 +456,7 @@ class ProcessBuilder {
 
         // Java Arguments
         if(process.platform === 'darwin'){
-            args.push('-Xdock:name=다비 행성')
+            args.push('-Xdock:name=무인도 캠핑')
             args.push('-Xdock:icon=' + path.join(__dirname, '..', 'images', 'rinko-icon.icns'))
         }
         args.push('-Xmx' + ConfigManager.getMaxRAM(this.server.rawServer.id))

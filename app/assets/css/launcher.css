@@ -3983,7 +3983,7 @@ button, input, .settingsTabHeaderText, .settingsFieldTitle {
     letter-spacing: normal;
 }
 
-/* ───────── 다비 행성: 우주선 띠 색(주황)과 맞춘 포인트 색 ───────── */
+/* ───────── 무인도 캠핑: 모닥불 색(주황)과 맞춘 포인트 색 ───────── */
 #launch_button { color: #ffffff; }
 #launch_button:hover,
 #launch_button:focus { color: #fff4e8; text-shadow: 0px 0px 16px #ff8a3c, 0px 0px 28px #ff8a3c; }

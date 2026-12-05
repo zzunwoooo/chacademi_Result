@@ -1,11 +1,11 @@
 {
-  "name": "dabi-launcher",
+  "name": "camp-launcher",
   "version": "1.0.0",
-  "productName": "다비 행성",
-  "description": "다비 행성 마인크래프트 1.21.4 런처",
+  "productName": "무인도 캠핑",
+  "description": "무인도 캠핑 마인크래프트 1.21.4 런처",
   "author": "Daniel Scalzi (https://github.com/dscalzi/)",
   "license": "UNLICENSED",
-  "homepage": "https://github.com/zzunwoooo/chacademi_Result/tree/claude/dabi-launcher",
+  "homepage": "https://github.com/zzunwoooo/chacademi_Result/tree/claude/camp-launcher",
   "bugs": {
     "url": "https://github.com/zzunwoooo/chacademi_Result/issues"
   },
