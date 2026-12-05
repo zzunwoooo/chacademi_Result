@@ -357,6 +357,19 @@
             },
             {
                "artifact" : {
+                  "MD5" : "265e19cba6469a05cfce01c47591c9e6",
+                  "SHA256" : "214f63fa8b911a2f029420b103a70d6907b06d90a43c6eefe6466ab741cfe3bb",
+                  "path" : "servers.dat",
+                  "size" : 72,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/camp-launcher-distro/files/servers.dat"
+               },
+               "id" : "servers.dat",
+               "name" : "servers.dat",
+               "type" : "File",
+               "updatePolicy" : "seed"
+            },
+            {
+               "artifact" : {
                   "MD5" : "61b5a3410a9f503b4d90371770a53732",
                   "SHA256" : "931b52d3fd50e4a7aee5a8ea3484b4b1176e084d5bc1e474ff45e68b68147674",
                   "path" : "shaderpacks/ComplementaryUnbound_r5.5.1.zip.txt",
