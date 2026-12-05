@@ -1,0 +1,8 @@
+version: 1.0.0
+files:
+  - url: https://github.com/zzunwoooo/chacademi_Result/releases/download/camp-launcher-1.0.0/Camp-Launcher-setup-1.0.0.exe
+    sha512: 3Y/hGjiBZhvFGHH7cjHbh8m66tYA9E1uLpoBc0wSeodKtEmTxw0qmwWcBqaasYDgThzL0Gg6mp5vcUnD5okE6w==
+    size: 101428967
+path: https://github.com/zzunwoooo/chacademi_Result/releases/download/camp-launcher-1.0.0/Camp-Launcher-setup-1.0.0.exe
+sha512: 3Y/hGjiBZhvFGHH7cjHbh8m66tYA9E1uLpoBc0wSeodKtEmTxw0qmwWcBqaasYDgThzL0Gg6mp5vcUnD5okE6w==
+releaseDate: '2026-12-05T04:34:25.245Z'
