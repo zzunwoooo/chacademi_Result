@@ -242,13 +242,13 @@
             },
             {
                "artifact" : {
-                  "MD5" : "020461b017d6583dae28b4e496cf6239",
-                  "SHA256" : "84cd954eb5cd51eefadd50bcd9e319ec1365d6c74a45720fc11d1ada9eb1ad0c",
-                  "size" : 7229287,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/camp-launcher-distro/mods/camp-mod-0.12.1.jar"
+                  "MD5" : "e16056d54bb1343a8860a082e6816534",
+                  "SHA256" : "071b02c8032fb3c1dca465760065f90af00ad7a488abc29e0247cf11ef891f67",
+                  "size" : 7230562,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/camp-launcher-distro/mods/camp-mod-0.13.0.jar"
                },
-               "id" : "kr.camp:camp-mod:0.12.1@jar",
-               "name" : "mods/camp-mod-0.12.1.jar",
+               "id" : "kr.camp:camp-mod:0.13.0@jar",
+               "name" : "mods/camp-mod-0.13.0.jar",
                "type" : "FabricMod"
             },
             {
@@ -383,10 +383,10 @@
             },
             {
                "artifact" : {
-                  "MD5" : "2bd266c97fbb2571abb028417d23f01e",
-                  "SHA256" : "e814c74607ec56d4fa4d02baefa1ca2449a089604259f1fda3aebc483561d610",
+                  "MD5" : "c93a5035f35cc55ad8865e1c145f302e",
+                  "SHA256" : "ec9fa75c743e1437c3ff3664149541243c10c3bf7863cba11f21f283134693d4",
                   "path" : "resourcepacks/chacademia-integrated-20261023.zip",
-                  "size" : 1232784,
+                  "size" : 1233801,
                   "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/camp-launcher-distro/pack/generated.zip"
                },
                "id" : "chacademia-integrated-20261023.zip",
