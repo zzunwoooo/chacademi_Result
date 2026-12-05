@@ -2,11 +2,11 @@
    "rss" : "",
    "servers" : [
       {
-         "address" : "211.53.196.231:25850",
+         "address" : "211.53.196.231:25860",
          "autoconnect" : true,
          "description" : "Minecraft 1.21.4 (Fabric)",
-         "icon" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/dabi-launcher-distro/server-icon.png",
-         "id" : "dabi-1.21.4",
+         "icon" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/camp-launcher-distro/server-icon.png",
+         "id" : "camp-1.21.4",
          "javaOptions" : {
             "platformOptions" : [
                {
@@ -242,13 +242,13 @@
             },
             {
                "artifact" : {
-                  "MD5" : "fc846b6ae09ab6e99a1f21a9b1d0acf8",
-                  "SHA256" : "8c62fc51fa2f845d3c72f83fe790afbf2ff128b4278f9b6966bf4321b81840e9",
-                  "size" : 31312629,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/dabi-launcher-distro/mods/dabi-ui-0.13.1.jar"
+                  "MD5" : "ee25a551e54ac80310a9614a56871748",
+                  "SHA256" : "69a5e233afc8524c0fb79796c98627748cf1a1ea2575d492f8c3af93da7a1976",
+                  "size" : 8830,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/camp-launcher-distro/mods/camp-mod-0.1.0.jar"
                },
-               "id" : "kr.dabi:dabi-ui:0.13.1@jar",
-               "name" : "mods/dabi-ui-0.13.1.jar",
+               "id" : "kr.camp:camp-mod:0.1.0@jar",
+               "name" : "mods/camp-mod-0.1.0.jar",
                "type" : "FabricMod"
             },
             {
@@ -330,11 +330,11 @@
             },
             {
                "artifact" : {
-                  "MD5" : "099e8ccaf81bf5b5a90ff65f63715d89",
-                  "SHA256" : "76a3a7737c2f806b3a1aa6d1e2331e42f8888ec3418387a3b8c9360e84737ad7",
+                  "MD5" : "096f78fafa65c75494cca1086b077a49",
+                  "SHA256" : "bf4deb25ff25d23e4a28cfe0fd4941bcf432bfe787ca443842a32376d83ba3e5",
                   "path" : "config/magiccodex/launcher/client-defaults.json",
-                  "size" : 872,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/dabi-launcher-distro/files/config/magiccodex/launcher/client-defaults.json"
+                  "size" : 868,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/camp-launcher-distro/files/config/magiccodex/launcher/client-defaults.json"
                },
                "id" : "config/magiccodex/launcher/client-defaults.json",
                "name" : "config/magiccodex/launcher/client-defaults.json",
@@ -343,15 +343,15 @@
             },
             {
                "artifact" : {
-                  "MD5" : "fd060edabb2f6f53f03c705996cb5ee5",
-                  "SHA256" : "d3e07d04b9a88250649725d9736c3d4742091d0e87d021619cd66d924528f9b8",
+                  "MD5" : "eeaf0b51f701a6893f88699cceed397c",
+                  "SHA256" : "3a98070a5521b0ad1eea547387458a3ceaaa3c86074c00840fb8654713e3dbc3",
                   "path" : "options.txt",
-                  "size" : 3922,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/dabi-launcher-distro/files/options.txt"
+                  "size" : 3921,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/camp-launcher-distro/files/options.txt"
                },
                "id" : "options.txt",
                "name" : "options.txt",
-               "seedVersion" : "20261204a",
+               "seedVersion" : "20261205a",
                "type" : "File",
                "updatePolicy" : "seed"
             },
@@ -361,7 +361,7 @@
                   "SHA256" : "931b52d3fd50e4a7aee5a8ea3484b4b1176e084d5bc1e474ff45e68b68147674",
                   "path" : "shaderpacks/ComplementaryUnbound_r5.5.1.zip.txt",
                   "size" : 417,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/dabi-launcher-distro/files/shaderpacks/ComplementaryUnbound_r5.5.1.zip.txt"
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/camp-launcher-distro/files/shaderpacks/ComplementaryUnbound_r5.5.1.zip.txt"
                },
                "id" : "shaderpacks/ComplementaryUnbound_r5.5.1.zip.txt",
                "name" : "shaderpacks/ComplementaryUnbound_r5.5.1.zip.txt",
@@ -370,18 +370,18 @@
             },
             {
                "artifact" : {
-                  "MD5" : "97f2574789cbc23dbf7751d1eadf1056",
-                  "SHA256" : "759082303adcbd8f6bb523ef1c679bf33d5c8f44077addf6e94984b40b386e58",
+                  "MD5" : "78e7c5b8705a2fd662332b1bd4bac2cf",
+                  "SHA256" : "0c283c0ea7f03c9a252baba14a28862103fdc9ac2cf7fe5acfe20d081ee3a2b5",
                   "path" : "resourcepacks/chacademia-integrated-20261023.zip",
-                  "size" : 49982881,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/dabi-launcher-distro/pack/generated.zip"
+                  "size" : 708582,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/camp-launcher-distro/pack/generated.zip"
                },
                "id" : "chacademia-integrated-20261023.zip",
                "name" : "resourcepacks/chacademia-integrated-20261023.zip",
                "type" : "File"
             }
          ],
-         "name" : "다비 행성",
+         "name" : "무인도 캠핑",
          "version" : "1.0.0"
       }
    ],

@@ -1,6 +1,6 @@
 {
-   "note" : "2026-12-04 owner: same shader and options as linring",
-   "revision" : "dabi-20261204-shader",
+   "note" : "2026-12-05 camp: same shader and options as dabi",
+   "revision" : "camp-20261205-shader",
    "shader" : {
       "pack" : "ComplementaryUnbound_r5.5.1.zip",
       "packSha256" : "61d133b24b6a92e46a3d7df791bb2ff163bbba10eed59df979b9bd727c24fbaf",
