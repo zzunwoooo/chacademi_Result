@@ -383,10 +383,10 @@
             },
             {
                "artifact" : {
-                  "MD5" : "b5642d207a6987bb148ef3c6cf11aef2",
-                  "SHA256" : "fc4e8321598075136b34690fa0924ce6d9c691e4c0b7d200242429781bc66760",
+                  "MD5" : "2bd266c97fbb2571abb028417d23f01e",
+                  "SHA256" : "e814c74607ec56d4fa4d02baefa1ca2449a089604259f1fda3aebc483561d610",
                   "path" : "resourcepacks/chacademia-integrated-20261023.zip",
-                  "size" : 1141794,
+                  "size" : 1232784,
                   "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/camp-launcher-distro/pack/generated.zip"
                },
                "id" : "chacademia-integrated-20261023.zip",
