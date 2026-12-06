@@ -242,13 +242,13 @@
             },
             {
                "artifact" : {
-                  "MD5" : "9bc477017fbca7d08293add9a7447429",
-                  "SHA256" : "17caa7a8893391816834faa180499b298db97a40fd765d2f2060cf6be6d469e5",
-                  "size" : 34211850,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/dabi-launcher-distro/mods/dabi-ui-0.17.0.jar"
+                  "MD5" : "2a3fbbaaf672d063eab6bf989119e7ab",
+                  "SHA256" : "565ab6f0d3fb9a6cf46fc4f179a5add8cc0948f69f167789586521400356fce1",
+                  "size" : 34216689,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/dabi-launcher-distro/mods/dabi-ui-0.18.0.jar"
                },
-               "id" : "kr.dabi:dabi-ui:0.17.0@jar",
-               "name" : "mods/dabi-ui-0.17.0.jar",
+               "id" : "kr.dabi:dabi-ui:0.18.0@jar",
+               "name" : "mods/dabi-ui-0.18.0.jar",
                "type" : "FabricMod"
             },
             {
