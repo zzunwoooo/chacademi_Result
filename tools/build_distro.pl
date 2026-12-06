@@ -69,7 +69,7 @@ for my $jar (sort glob('mods/*.jar')) {
 my $OPTIONS_SEED = '20261205a';
 for my $f (sort grep { -f } glob('files/* files/*/* files/*/*/* files/*/*/*/*')) {
     (my $rel = $f) =~ s{^files/}{};
-    push @files, { id => $rel, name => $rel, type => 'File', updatePolicy => ($rel eq 'config/magiccodex/launcher/client-defaults.json' ? 'managed' : 'seed'),   # 처음 설정(쉐이더 켜기+옵션)은 런처가 판마다 한 번 맞춤
+    push @files, { id => $rel, name => $rel, type => 'File', ($rel eq 'servers.dat' ? () : (updatePolicy => ($rel eq 'config/magiccodex/launcher/client-defaults.json' ? 'managed' : 'seed'))),   # servers.dat 은 seed 로 두면 런처가 "Unsafe seed configuration module" 로 실행을 막음(seed 는 options.txt·config/·.zip.txt 만) → 보통 파일로   # 처음 설정(쉐이더 켜기+옵션)은 런처가 판마다 한 번 맞춤
                    ($rel eq 'options.txt' ? (seedVersion => $OPTIONS_SEED) : ()),
                    artifact => { sums($f), path => $rel, url => "$RAW/files/$rel" } };
 }

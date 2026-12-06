@@ -365,8 +365,7 @@
                },
                "id" : "servers.dat",
                "name" : "servers.dat",
-               "type" : "File",
-               "updatePolicy" : "seed"
+               "type" : "File"
             },
             {
                "artifact" : {
