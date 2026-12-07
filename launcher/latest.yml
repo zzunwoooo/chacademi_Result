@@ -1,0 +1,8 @@
+version: 1.0.0
+files:
+  - url: https://github.com/zzunwoooo/chacademi_Result/releases/download/endrun-launcher-1.0.0/EnderRun-setup-1.0.0.exe
+    sha512: 9CicBED46HeBvnS48ytjkZXgKj2aDJ1s3JnI5ziPp5iVMTRm8g//2nSYtOdJLMf+YhBDp1IakhkIxEJ2op5l+Q==
+    size: 99386288
+path: https://github.com/zzunwoooo/chacademi_Result/releases/download/endrun-launcher-1.0.0/EnderRun-setup-1.0.0.exe
+sha512: 9CicBED46HeBvnS48ytjkZXgKj2aDJ1s3JnI5ziPp5iVMTRm8g//2nSYtOdJLMf+YhBDp1IakhkIxEJ2op5l+Q==
+releaseDate: '2026-12-07T01:17:09.964Z'
