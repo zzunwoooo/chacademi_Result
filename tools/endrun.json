@@ -1,0 +1,8 @@
+{
+  "serverId": "endrun-1.21.4",
+  "name": "데미지 공유 엔더런",
+  "description": "데미지 공유 엔더런 (Minecraft 1.21.4 Fabric)",
+  "address": "211.53.196.231:25840",
+  "serverListName": "데미지 공유 엔더런",
+  "rawBase": "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/endrun-launcher-distro/"
+}

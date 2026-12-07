@@ -3,9 +3,9 @@
       {
          "address" : "211.53.196.231:25840",
          "autoconnect" : true,
-         "description" : "나니 다이아서버 (Minecraft 1.21.4 Fabric)",
+         "description" : "데미지 공유 엔더런 (Minecraft 1.21.4 Fabric)",
          "icon" : "https://github.com/mchdistro/zzunwoo/raw/main/server-icon.png",
-         "id" : "nani-diamond-1.21.4",
+         "id" : "endrun-1.21.4",
          "javaOptions" : {
             "platformOptions" : [
                {
@@ -249,12 +249,12 @@
             },
             {
                "artifact" : {
-                  "MD5" : "ef7cc13fcc7abf52be105ac0a08ecb35",
-                  "size" : 161194,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/diamond-launcher-distro/mods/dragonhc-ui-0.5.2+mc1.21.4.jar"
+                  "MD5" : "6632c53454a302cad1759b3247f671f6",
+                  "size" : 161191,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/endrun-launcher-distro/mods/dragonhc-ui-0.5.3+mc1.21.4.jar"
                },
-               "id" : "com.dragonhc:dragonhc-ui:0.5.2+mc1.21.4@jar",
-               "name" : "드래곰 하드코어 UI",
+               "id" : "com.dragonhc:dragonhc-ui:0.5.3+mc1.21.4@jar",
+               "name" : "엔더런 UI",
                "required" : {
                   "value" : true
                },
@@ -276,8 +276,8 @@
             {
                "artifact" : {
                   "path" : "options.txt",
-                  "size" : 5263,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/diamond-launcher-distro/files/options.txt"
+                  "size" : 5179,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/endrun-launcher-distro/files/options.txt"
                },
                "id" : "options.txt",
                "name" : "options.txt",
@@ -286,8 +286,8 @@
             {
                "artifact" : {
                   "path" : "servers.dat",
-                  "size" : 96,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/diamond-launcher-distro/files/servers.dat"
+                  "size" : 100,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/endrun-launcher-distro/files/servers.dat"
                },
                "id" : "servers.dat",
                "name" : "servers.dat",
@@ -296,8 +296,8 @@
             {
                "artifact" : {
                   "path" : "config/iris.properties",
-                  "size" : 303,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/diamond-launcher-distro/files/config/iris.properties"
+                  "size" : 312,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/endrun-launcher-distro/files/config/iris.properties"
                },
                "id" : "iris.properties",
                "name" : "iris.properties",
@@ -307,7 +307,7 @@
                "artifact" : {
                   "path" : "shaderpacks/ComplementaryUnbound_r5.5.1.zip.txt",
                   "size" : 278,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/diamond-launcher-distro/files/shaderpacks/ComplementaryUnbound_r5.5.1.zip.txt"
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/endrun-launcher-distro/files/shaderpacks/ComplementaryUnbound_r5.5.1.zip.txt"
                },
                "id" : "ComplementaryUnbound_r5.5.1.zip.txt",
                "name" : "ComplementaryUnbound_r5.5.1.zip.txt",
@@ -318,14 +318,14 @@
                   "MD5" : "be31415fc8364ec77dda6d413b821677",
                   "path" : "resourcepacks/ginko_fantasy_gui.zip",
                   "size" : 1015334,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/diamond-launcher-distro/files/resourcepacks/ginko_fantasy_gui.zip"
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/endrun-launcher-distro/files/resourcepacks/ginko_fantasy_gui.zip"
                },
                "id" : "ginko_fantasy_gui.zip",
                "name" : "Ginko Fantasy GUI",
                "type" : "File"
             }
          ],
-         "name" : "나니 다이아서버",
+         "name" : "데미지 공유 엔더런",
          "version" : "1.0.0"
       }
    ],
