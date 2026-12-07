@@ -1,7 +1,7 @@
 {
    "servers" : [
       {
-         "address" : "211.53.196.231:25840",
+         "address" : "127.0.0.1:25565",
          "autoconnect" : true,
          "description" : "나니 다이아서버 (Minecraft 1.21.4 Fabric)",
          "icon" : "https://github.com/mchdistro/zzunwoo/raw/main/server-icon.png",
@@ -249,19 +249,6 @@
             },
             {
                "artifact" : {
-                  "MD5" : "ef7cc13fcc7abf52be105ac0a08ecb35",
-                  "size" : 161194,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/diamond-launcher-distro/mods/dragonhc-ui-0.5.2+mc1.21.4.jar"
-               },
-               "id" : "com.dragonhc:dragonhc-ui:0.5.2+mc1.21.4@jar",
-               "name" : "드래곰 하드코어 UI",
-               "required" : {
-                  "value" : true
-               },
-               "type" : "FabricMod"
-            },
-            {
-               "artifact" : {
                   "MD5" : "4298800d4a528daa4df8135b1a37721d",
                   "size" : 202859,
                   "url" : "https://cdn.modrinth.com/data/gedNE4y2/versions/ZTeZ33xQ/player-animation-lib-fabric-2.0.5%2B1.21.4.jar"
@@ -286,7 +273,7 @@
             {
                "artifact" : {
                   "path" : "servers.dat",
-                  "size" : 96,
+                  "size" : 91,
                   "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/diamond-launcher-distro/files/servers.dat"
                },
                "id" : "servers.dat",
