@@ -1,8 +1,8 @@
 {
-  "name": "nanidiamond-launcher",
-  "version": "1.0.1",
-  "productName": "NaniDiamond",
-  "description": "나니 다이아서버 런처",
+  "name": "endrun-launcher",
+  "version": "1.0.0",
+  "productName": "EnderRun",
+  "description": "데미지 공유 엔더런 런처",
   "author": "gotiger (https://github.com/mchlauncher/)",
   "license": "UNLICENSED",
   "homepage": "https://github.com/zzunwoooo/chacademi_Result",

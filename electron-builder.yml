@@ -1,5 +1,5 @@
-appId: 'nanidiamond.launcher'
-productName: 'NaniDiamond'
+appId: 'endrun.launcher'
+productName: 'EnderRun'
 artifactName: '${productName}-setup-${version}.${ext}'
 
 copyright: 'Copyright © 2025-2026 gotiger (original author: © 2018-2026 Daniel Scalzi)'
@@ -25,8 +25,8 @@ nsis:
   perMachine: false
   allowElevation: true
   allowToChangeInstallationDirectory: true
-  shortcutName: '나니 다이아서버'
-  uninstallDisplayName: '나니 다이아서버 런처'
+  shortcutName: '데미지 공유 엔더런'
+  uninstallDisplayName: '데미지 공유 엔더런 런처'
 
 # macOS Configuration
 mac:
@@ -52,7 +52,7 @@ directories:
   buildResources: 'build'
   output: 'dist'
 
-# 나니 다이아서버 런처 전용 업데이트 목록 (같은 저장소의 다른 런처와 겹치지 않게 따로 둠, 1.0.1부터)
+# 데미지 공유 엔더런 런처 전용 업데이트 목록 (같은 저장소의 다른 런처와 겹치지 않게 따로 둠)
 publish:
   provider: generic
-  url: https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/diamond-launcher-distro/launcher
+  url: https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/endrun-launcher-distro/launcher
