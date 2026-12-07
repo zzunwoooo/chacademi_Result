@@ -249,11 +249,11 @@
             },
             {
                "artifact" : {
-                  "MD5" : "de2c27bdd8214ebe4a97f19709867f06",
-                  "size" : 162285,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/endrun-launcher-distro/mods/dragonhc-ui-0.6.0+mc1.21.4.jar"
+                  "MD5" : "9626f90b098151f1fd7fcf498c391fd6",
+                  "size" : 162834,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/endrun-launcher-distro/mods/dragonhc-ui-0.6.1+mc1.21.4.jar"
                },
-               "id" : "com.dragonhc:dragonhc-ui:0.6.0+mc1.21.4@jar",
+               "id" : "com.dragonhc:dragonhc-ui:0.6.1+mc1.21.4@jar",
                "name" : "엔더런 UI",
                "required" : {
                   "value" : true
