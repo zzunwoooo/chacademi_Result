@@ -205,24 +205,24 @@
             },
             {
                "artifact" : {
-                  "MD5" : "1bc371a1b22a15b12924be4169fd0b77",
-                  "SHA256" : "a1187651b7e61143b7a0d4c088178f74aab8b755a981a2b52f28686d24d17748",
-                  "size" : 8273052,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/mods/linring-ui-0.27.0.jar"
+                  "MD5" : "e69ddc78f039a0b936e1362b9483e483",
+                  "SHA256" : "76b10a09059fd717c311efc20cd58fe9537e0480075119029bc0dad041150c85",
+                  "size" : 8304286,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/mods/linring-ui-0.28.0.jar"
                },
-               "id" : "kr.chacademi.build:linring-ui:0.27.0@jar",
-               "name" : "mods/linring-ui-0.27.0.jar",
+               "id" : "kr.chacademi.build:linring-ui:0.28.0@jar",
+               "name" : "mods/linring-ui-0.28.0.jar",
                "type" : "FabricMod"
             },
             {
                "artifact" : {
-                  "MD5" : "f9caf8c4a134395e7d39e47d1e8e7762",
-                  "SHA256" : "c1d47a7f8bdf53659e9100c1e670e816073476383bed00e7a45f57df364d9441",
-                  "size" : 460908,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/mods/linring-zombie-0.2.0.jar"
+                  "MD5" : "936d7e85cb039db7aa0a6a751dd6abe4",
+                  "SHA256" : "b7d1581572dddf55329d7d20bd9908fc2d22e84953ac53189c529ea30156aaf2",
+                  "size" : 2017691,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/mods/linring-zombie-0.3.0.jar"
                },
-               "id" : "kr.chacademi.build:linring-zombie:0.2.0@jar",
-               "name" : "mods/linring-zombie-0.2.0.jar",
+               "id" : "kr.chacademi.build:linring-zombie:0.3.0@jar",
+               "name" : "mods/linring-zombie-0.3.0.jar",
                "type" : "FabricMod"
             },
             {
