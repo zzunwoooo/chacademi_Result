@@ -1019,10 +1019,10 @@
             },
             {
                "artifact" : {
-                  "MD5" : "ee6a46fc6e8e4b8d03483e42ae8a694f",
-                  "SHA256" : "4e47bfc0a68a15f98f3629f0c5634a7eae063aff5dc774891212a1469948936c",
+                  "MD5" : "1d5168b8de00d133a367849cd0778ba4",
+                  "SHA256" : "3a004fb64d58830b30ec67b3d03202a27002c00f274ee2984deb8de10da7c0e8",
                   "path" : "config/magiccodex/launcher/client-defaults.json",
-                  "size" : 1682,
+                  "size" : 419,
                   "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/camp-launcher-distro/realism/files/config/magiccodex/launcher/client-defaults.json"
                },
                "id" : "config/magiccodex/launcher/client-defaults.json",
@@ -1136,10 +1136,10 @@
             },
             {
                "artifact" : {
-                  "MD5" : "a9962bafe6a0825e55e67a854afadd32",
-                  "SHA256" : "43b9473f0a04e47fc4282566edc00bd1c393d73e20d27cf1c5197fee9489ba42",
+                  "MD5" : "d3a24dc387e491b673e891c39f6b05b7",
+                  "SHA256" : "120196d21dfa763d1f035db0bd5c091ca45c8fef2621be300b8f61c8794ef69c",
                   "path" : "shaderpacks/Bliss_v2.1.2.zip.txt",
-                  "size" : 1267,
+                  "size" : 37,
                   "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/camp-launcher-distro/realism/files/shaderpacks/Bliss_v2.1.2.zip.txt"
                },
                "id" : "shaderpacks/Bliss_v2.1.2.zip.txt",
