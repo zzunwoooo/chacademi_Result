@@ -1,7 +1,7 @@
 # Custom Language File for Launcher Customizer
 
 [ejs.app]
-title = "나니 다이아서버"
+title = "말왕 제3회 건축 콘테스트"
 
 [ejs.landing]
 mediaGitHubURL = "#"
@@ -18,6 +18,6 @@ sourceGithubLink = "#"
 supportLink = "#"
 
 [ejs.welcome]
-welcomeHeader = "나니 다이아서버"
+welcomeHeader = "말왕 제3회 건축 콘테스트"
 welcomeDescription = ""
 welcomeDescCTA = "[계속] 버튼을 눌러 계속 진행하여 주세요."

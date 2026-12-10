@@ -1,8 +1,8 @@
 {
-  "name": "endrun-launcher",
+  "name": "malwang-launcher",
   "version": "1.0.0",
-  "productName": "EnderRun",
-  "description": "데미지 공유 엔더런 런처",
+  "productName": "MalwangBuild",
+  "description": "말왕 제3회 건축 콘테스트 런처",
   "author": "gotiger (https://github.com/mchlauncher/)",
   "license": "UNLICENSED",
   "homepage": "https://github.com/zzunwoooo/chacademi_Result",

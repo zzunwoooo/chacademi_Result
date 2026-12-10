@@ -372,7 +372,7 @@ class ProcessBuilder {
 
         // Java Arguments
         if(process.platform === 'darwin'){
-            args.push('-Xdock:name=EnderRun')
+            args.push('-Xdock:name=MalwangBuild')
             args.push('-Xdock:icon=' + path.join(__dirname, '..', 'images', 'minecraft.icns'))
         }
         args.push('-Xmx' + ConfigManager.getMaxRAM(this.server.rawServer.id))
@@ -423,7 +423,7 @@ class ProcessBuilder {
 
         // Java Arguments
         if(process.platform === 'darwin'){
-            args.push('-Xdock:name=EnderRun')
+            args.push('-Xdock:name=MalwangBuild')
             args.push('-Xdock:icon=' + path.join(__dirname, '..', 'images', 'minecraft.icns'))
         }
         args.push('-Xmx' + ConfigManager.getMaxRAM(this.server.rawServer.id))
@@ -525,7 +525,7 @@ class ProcessBuilder {
                             val = args[i].replace(argDiscovery, tempNativePath)
                             break
                         case 'launcher_name':
-                            val = args[i].replace(argDiscovery, 'EnderRun-Launcher')
+                            val = args[i].replace(argDiscovery, 'MalwangBuild-Launcher')
                             break
                         case 'launcher_version':
                             val = args[i].replace(argDiscovery, this.launcherVersion)
@@ -719,6 +719,9 @@ class ProcessBuilder {
 
         const libArr = this.vanillaManifest.libraries
         fs.ensureDirSync(tempNativePath)
+        if(mcVersionAtLeast('26.1', this.server.rawServer.minecraftVersion)) {
+            for(const sub of ['java', 'jna', 'lwjgl', 'netty']) fs.ensureDirSync(path.join(tempNativePath, sub))
+        }
         for(let i=0; i<libArr.length; i++){
             const lib = libArr[i]
             if(isLibraryCompatible(lib.rules, lib.natives)){
@@ -767,6 +770,12 @@ class ProcessBuilder {
                     const arch = regexTest[2] ?? 'x64'
 
                     if(arch != process.arch) {
+                        continue
+                    }
+
+                    // 26.x: 게임이 네이티브 파일을 jar 에서 직접 꺼내 쓰므로 실행 목록에 넣기만 한다.
+                    if(mcVersionAtLeast('26.1', this.server.rawServer.minecraftVersion)) {
+                        libs[lib.name] = path.join(this.libPath, lib.downloads.artifact.path)
                         continue
                     }
 

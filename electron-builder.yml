@@ -1,5 +1,5 @@
-appId: 'endrun.launcher'
-productName: 'EnderRun'
+appId: 'malwang.build.launcher'
+productName: 'MalwangBuild'
 artifactName: '${productName}-setup-${version}.${ext}'
 
 copyright: 'Copyright © 2025-2026 gotiger (original author: © 2018-2026 Daniel Scalzi)'
@@ -25,8 +25,8 @@ nsis:
   perMachine: false
   allowElevation: true
   allowToChangeInstallationDirectory: true
-  shortcutName: '데미지 공유 엔더런'
-  uninstallDisplayName: '데미지 공유 엔더런 런처'
+  shortcutName: '말왕 제3회 건축 콘테스트'
+  uninstallDisplayName: '말왕 제3회 건축 콘테스트 런처'
 
 # macOS Configuration
 mac:
@@ -52,7 +52,7 @@ directories:
   buildResources: 'build'
   output: 'dist'
 
-# 데미지 공유 엔더런 런처 전용 업데이트 목록 (같은 저장소의 다른 런처와 겹치지 않게 따로 둠)
+# 말왕 제3회 건축 콘테스트 런처 전용 업데이트 목록 (같은 저장소의 다른 런처와 겹치지 않게 따로 둠)
 publish:
   provider: generic
-  url: https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/endrun-launcher-distro/launcher
+  url: https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/malwang-launcher-distro/launcher
