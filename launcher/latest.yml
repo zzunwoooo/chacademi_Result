@@ -1,8 +1,8 @@
-version: 1.0.2
+version: 1.0.3
 files:
-  - url: https://github.com/zzunwoooo/chacademi_Result/releases/download/siren-launcher-1.0.2/Siren-Launcher-setup-1.0.2.exe
-    sha512: XphOr4RWnBGpSUBop9rcSy720JxH4yy6z+0TS31CtBjqRY9nPI8unEsgue7nlGddNV8kUZy0NCwMNZ8MaHHEpA==
-    size: 100873781
-path: https://github.com/zzunwoooo/chacademi_Result/releases/download/siren-launcher-1.0.2/Siren-Launcher-setup-1.0.2.exe
-sha512: XphOr4RWnBGpSUBop9rcSy720JxH4yy6z+0TS31CtBjqRY9nPI8unEsgue7nlGddNV8kUZy0NCwMNZ8MaHHEpA==
-releaseDate: '2026-11-27T12:08:31.254Z'
+  - url: https://github.com/zzunwoooo/chacademi_Result/releases/download/siren-launcher-1.0.3/Siren-Launcher-setup-1.0.3.exe
+    sha512: 13cGvD2ArS046p2HYdNLbS+jvYf11Z34aQGqH6UZsQIeqNybkziVcpWNzkZbOApvhwDqxj9ohZKVP1BuiHOdsQ==
+    size: 100874459
+path: https://github.com/zzunwoooo/chacademi_Result/releases/download/siren-launcher-1.0.3/Siren-Launcher-setup-1.0.3.exe
+sha512: 13cGvD2ArS046p2HYdNLbS+jvYf11Z34aQGqH6UZsQIeqNybkziVcpWNzkZbOApvhwDqxj9ohZKVP1BuiHOdsQ==
+releaseDate: '2026-12-10T02:26:29.373Z'

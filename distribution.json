@@ -2,7 +2,7 @@
    "rss" : "",
    "servers" : [
       {
-         "address" : "211.53.196.235:25690",
+         "address" : "211.53.196.231:25830",
          "autoconnect" : true,
          "description" : "Minecraft 1.21.11 (Fabric)",
          "icon" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/server-icon.png",
