@@ -1,87 +1,37 @@
 #!/usr/bin/env perl
-# 데미지 공유 엔더런 런처용 distribution.json 만들기.
-# - 기본은 원래 통합런처 배포 정보(tools/base-distribution.json)를 그대로 쓰고
-# - 서버 id/이름/주소만 바꾸고, 엔더런 UI 모드를 추가하고,
-# - options.txt / servers.dat 는 우리 것으로 바꾼다 (MD5 를 비워서 처음 한 번만 깔림 → 유저가 바꾼 설정을 덮어쓰지 않음)
-# 사용: perl tools/build_distro.pl   (주소 바꿀 땐 tools/endrun.json 의 address 만 고치고 다시 실행)
-use strict; use warnings;
-use JSON::PP; use Digest::MD5; use File::Basename; use File::Spec; use Cwd 'abs_path';
-
+# 말왕 제3회 건축 콘테스트 런처용 distribution.json 만들기.
+# 사용: perl tools/build_distro.pl   (cache/ 에 받아 둔 모드·Fabric 파일로 크기와 MD5 를 잰다. cache 는 올리지 않음)
+use strict; use warnings; use utf8;
+use JSON::PP; use Digest::MD5; use File::Basename; use Cwd 'abs_path';
 my $ROOT = dirname(dirname(abs_path($0)));
+sub slurp { open(my $h,'<:raw',$_[0]) or die "$_[0]: $!"; local $/; <$h> }
+sub md5 { Digest::MD5::md5_hex(slurp($_[0])) }
 my $json = JSON::PP->new->utf8->canonical->pretty;
-sub slurp { my $p = shift; open(my $h, '<:raw', $p) or die "$p: $!"; local $/; my $s = <$h>; close $h; return $s; }
-sub md5 { my $p = shift; open(my $h, '<:raw', $p) or die "$p: $!"; my $d = Digest::MD5->new->addfile($h)->hexdigest; close $h; return $d; }
-
-my $cfg  = $json->decode(slurp("$ROOT/tools/endrun.json"));
-my $base = $json->decode(slurp("$ROOT/tools/base-distribution.json"));
-my $RAW  = $cfg->{rawBase};
-
-sub artifact {
-    my ($rel, $with_md5) = @_;
-    my $p = "$ROOT/$rel";
-    my $a = { size => (-s $p) + 0, url => $RAW . $rel };
-    $a->{MD5} = md5($p) if $with_md5;
-    return $a;
+my $c = $json->decode(slurp("$ROOT/tools/server.json"));
+sub art { my ($file,$url)=@_; return { size => (-s "$ROOT/$file")+0, MD5 => md5("$ROOT/$file"), url => $url } }
+sub own { my $f=shift; return art($f, $c->{rawBase}.$f) }
+my $M='https://maven.fabricmc.net/';
+my @sub = ({ id=>'fabric-loader-0.20.1-26.3', name=>'Fabric (version.json)', type=>'VersionManifest', artifact=>own('fabric/fabric-loader-0.20.1-26.3.json') });
+for my $l (['org.ow2.asm','asm','9.10.1'],['org.ow2.asm','asm-analysis','9.10.1'],['org.ow2.asm','asm-commons','9.10.1'],['org.ow2.asm','asm-tree','9.10.1'],['org.ow2.asm','asm-util','9.10.1'],['net.fabricmc','sponge-mixin','0.17.5+mixin.0.8.7']) {
+    my ($g,$a,$v)=@$l; (my $p=$g)=~tr|.|/|;
+    push @sub, { id=>"$g:$a:$v", name=>"Fabric ($a)", type=>'Library', artifact=>art("cache/$a-$v.jar","$M$p/$a/$v/$a-$v.jar") };
 }
-
-# servers.dat (NBT, 압축 없음): 서버 하나 + 리소스팩 자동 허용(acceptTextures=1)
-sub nbt_str { my $b = shift; utf8::encode($b) if utf8::is_utf8($b); return pack('n', length($b)) . $b; }
-sub write_servers_dat {
-    my ($path, $name, $ip) = @_;
-    my $entry = "\x08" . nbt_str('name') . nbt_str($name)
-              . "\x08" . nbt_str('ip') . nbt_str($ip)
-              . "\x01" . nbt_str('acceptTextures') . "\x01"
-              . "\x00";
-    my $data = "\x0a" . nbt_str('')
-             . "\x09" . nbt_str('servers') . "\x0a" . pack('N', 1) . $entry
-             . "\x00";
-    open(my $h, '>:raw', $path) or die "$path: $!"; print $h $data; close $h;
+my @mods = ({ id=>'net.fabricmc:fabric-loader:0.20.1', name=>'Fabric (fabric-loader)', type=>'Fabric', subModules=>\@sub,
+    artifact=>art('cache/fabric-loader-0.20.1.jar',$M.'net/fabricmc/fabric-loader/0.20.1/fabric-loader-0.20.1.jar') });
+my $R='https://cdn.modrinth.com/data/';
+for my $m (['org.modrinth:fabric-api:0.169.0@jar','Fabric API','cache/fabric-api-0.169.0-26.3.jar',$R.'P7dR8mSH/versions/nhe4QKNC/fabric-api-0.169.0%2B26.3.jar'],
+           ['org.modrinth:axiom:6.2.0@jar','Axiom','cache/Axiom-6.2.0-for-MC26.3.jar',$R.'N6n5dqoA/versions/6TeiqRRk/Axiom-6.2.0-for-MC26.3.jar'],
+           ['org.modrinth:sodium:0.9.4@jar','Sodium','cache/sodium-fabric-0.9.4-mc26.3.jar',$R.'AANobbMI/versions/WpLMZKBh/sodium-fabric-0.9.4%2Bmc26.3.jar'],
+           ['org.modrinth:iris:1.12.3@jar','Iris','cache/iris-fabric-1.12.3-mc26.3.jar',$R.'YL57xq9U/versions/fvZhQOqk/iris-fabric-1.12.3%2Bmc26.3.jar'],
+           ['org.modrinth:plasmo-voice:2.2.0@jar','Plasmo Voice','cache/plasmovoice-fabric-26.3-2.2.0.jar',$R.'1bZhdhsH/versions/JDDFU2Hm/plasmovoice-fabric-26.3-2.2.0.jar']) {
+    push @mods, { id=>$m->[0], name=>$m->[1], type=>'FabricMod', required=>{value=>JSON::PP::true}, artifact=>art($m->[2],$m->[3]) };
 }
-write_servers_dat("$ROOT/files/servers.dat", $cfg->{serverListName}, $cfg->{address});
-
-my $d = $base;
-$d->{version} = '1.0.0';
-delete $d->{rss}; delete $d->{discord};
-my $s = $d->{servers}[0];
-$s->{id} = $cfg->{serverId};
-$s->{name} = $cfg->{name};
-$s->{description} = $cfg->{description};
-$s->{address} = $cfg->{address};
-delete $s->{discord};
-$s->{mainServer} = JSON::PP::true;
-$s->{autoconnect} = JSON::PP::true;
-
-my %replace = map { $_ => 1 } ('options.txt', 'servers.dat', 'iris.properties', 'ComplementaryUnbound_r5.5.1.zip.txt');
-my @mods = grep { !($_->{type} eq 'File' && $replace{$_->{id}}) } @{ $s->{modules} };
-
-# 서버 UI 모드 (엔더런 UI)
-opendir(my $dh, "$ROOT/mods") or die $!;
-for my $fn (sort grep { /\.jar$/ } readdir($dh)) {
-    (my $ver = $fn) =~ s/^dragonhc-ui-//; $ver =~ s/\.jar$//;
-    push @mods, { id => "com.dragonhc:dragonhc-ui:$ver\@jar", name => "\x{c5d4}\x{b354}\x{b7f0} UI", type => 'FabricMod',
-                  required => { value => JSON::PP::true }, artifact => artifact("mods/$fn", 1) };
-}
-closedir($dh);
-
-# 플레이어 모션 라이브러리 — 차카데미 런처와 같은 파일
-push @mods, { id => 'org.modrinth:playeranimator:2.0.5+1.21.4@jar', name => 'Player Animator', type => 'FabricMod',
-              required => { value => JSON::PP::true },
-              artifact => { size => 202859, MD5 => '4298800d4a528daa4df8135b1a37721d',
-                            url => 'https://cdn.modrinth.com/data/gedNE4y2/versions/ZTeZ33xQ/player-animation-lib-fabric-2.0.5%2B1.21.4.jar' } };
-
-# 설정 파일: MD5 없음 = 없을 때만 깔고, 이미 있으면 유저 설정 유지
-for my $pair (['files/options.txt', 'options.txt'], ['files/servers.dat', 'servers.dat'],
-              ['files/config/iris.properties', 'config/iris.properties'],
-              ['files/shaderpacks/ComplementaryUnbound_r5.5.1.zip.txt', 'shaderpacks/ComplementaryUnbound_r5.5.1.zip.txt']) {
-    my ($rel, $path) = @$pair;
-    my $a = artifact($rel, 0); $a->{path} = $path;
-    push @mods, { id => basename($path), name => basename($path), type => 'File', artifact => $a };
-}
-# 기본 리소스팩 (오너 11/23: Ginko 판타지 바닐라 GUI). MD5 있음 = 바뀌면 다시 받음. 켜 두는 것은 options.txt(새 설치) / 모드 DefaultSettings 2판(기존 설치)
-{
-    my $a = artifact('files/resourcepacks/ginko_fantasy_gui.zip', 1); $a->{path} = 'resourcepacks/ginko_fantasy_gui.zip';
-    push @mods, { id => 'ginko_fantasy_gui.zip', name => 'Ginko Fantasy GUI', type => 'File', artifact => $a };
-}
-$s->{modules} = \@mods;
-open(my $o, '>:raw', "$ROOT/distribution.json") or die $!; print $o $json->encode($d); close $o;
-print "ok $s->{address} ", scalar(@mods), " modules\n";
+my ($bm) = map { basename($_) } glob("$ROOT/mods/build-mini-*.jar"); my ($bv) = $bm =~ /build-mini-(.+)\.jar/;
+push @mods, { id=>"com.geoncon:build-mini:$bv\@jar", name=>'건축 콘테스트', type=>'FabricMod', required=>{value=>JSON::PP::true}, artifact=>own("mods/$bm") };
+for my $f ("options.txt","servers.dat") { push @mods, { id=>$f, name=>$f, type=>"File", artifact=>{ size=>(-s "$ROOT/files/$f")+0, url=>$c->{rawBase}."files/$f", path=>$f } } } # MD5 없음 = 없을 때만 깔림
+my $d = { version=>'1.0.0', servers=>[{ id=>$c->{serverId}, name=>$c->{name}, description=>$c->{description}, address=>$c->{address},
+    icon=>$c->{rawBase}.'server-icon.png', version=>'1.0.0', minecraftVersion=>'26.3', mainServer=>JSON::PP::true, autoconnect=>JSON::PP::true,
+    javaOptions=>{ supported=>'>=25.x', suggestedMajor=>25, ram=>{recommended=>6144,minimum=>4096}, platformOptions=>[{platform=>'win32',architecture=>'x64',distribution=>'TEMURIN'}] },
+    modules=>\@mods }] };
+open(my $o,'>:raw',"$ROOT/distribution.json") or die $!; print $o $json->encode($d); close $o;
+print "ok $c->{address} ".scalar(@mods)."\n";

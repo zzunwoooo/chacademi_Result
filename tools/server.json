@@ -1,0 +1,7 @@
+{
+  "serverId": "malwang-build-26.3",
+  "name": "말왕 제3회 건축 콘테스트",
+  "description": "말왕 제3회 건축 콘테스트 (Minecraft 26.3)",
+  "address": "211.53.196.231:25880",
+  "rawBase": "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/malwang-launcher-distro/"
+}

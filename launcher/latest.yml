@@ -1,8 +1,8 @@
 version: 1.0.0
 files:
-  - url: https://github.com/zzunwoooo/chacademi_Result/releases/download/endrun-launcher-1.0.0/EnderRun-setup-1.0.0.exe
-    sha512: 9CicBED46HeBvnS48ytjkZXgKj2aDJ1s3JnI5ziPp5iVMTRm8g//2nSYtOdJLMf+YhBDp1IakhkIxEJ2op5l+Q==
-    size: 99386288
-path: https://github.com/zzunwoooo/chacademi_Result/releases/download/endrun-launcher-1.0.0/EnderRun-setup-1.0.0.exe
-sha512: 9CicBED46HeBvnS48ytjkZXgKj2aDJ1s3JnI5ziPp5iVMTRm8g//2nSYtOdJLMf+YhBDp1IakhkIxEJ2op5l+Q==
-releaseDate: '2026-12-07T01:17:09.964Z'
+  - url: https://github.com/zzunwoooo/chacademi_Result/releases/download/malwang-launcher-1.0.0/MalwangBuild-setup-1.0.0.exe
+    sha512: TN5MwnL2sRTi6oHJ1GY9heU1Gl2dZ2VC9t/PnRSAfcxSyY3DogxWPGEkIMYDNLF8Nfz7hPlqs4wuiq1kBV1rrg==
+    size: 99257429
+path: https://github.com/zzunwoooo/chacademi_Result/releases/download/malwang-launcher-1.0.0/MalwangBuild-setup-1.0.0.exe
+sha512: TN5MwnL2sRTi6oHJ1GY9heU1Gl2dZ2VC9t/PnRSAfcxSyY3DogxWPGEkIMYDNLF8Nfz7hPlqs4wuiq1kBV1rrg==
+releaseDate: '2026-12-10T19:16:11.676Z'
