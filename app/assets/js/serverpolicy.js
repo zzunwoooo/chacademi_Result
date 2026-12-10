@@ -46,8 +46,72 @@ function parse(buffer){
     }
     return {named, string, take, payload, get offset(){ return offset }, set offset(v){ offset = v }}
 }
+// [기능:서버 목록 시작] 12/10 사이렌: 멀티플레이 서버 목록에 이 런처의 서버를 보이게 넣음.
+// 같은 주소 항목이 있으면 숨김(hidden)만 풀고, 없으면 끝에 하나 더함. 다른 항목·태그는 바이트 그대로. 바뀐 게 없으면 안 씀.
+function listServer(root, name, connectionAddress){
+    const want = String(connectionAddress).toLowerCase()
+    const host = want.endsWith(':25565') ? want.slice(0, -6) : null
+    const same = ip => { const a = String(ip || '').trim().toLowerCase(); return a === want || (host !== null && a === host) }
+    const target = path.join(root, 'servers.dat')
+    if(fs.existsSync(target) && (!fs.lstatSync(target).isFile() || fs.lstatSync(target).isSymbolicLink())){ return false }
+    let bytes = fs.existsSync(target) ? fs.readFileSync(target) : tag(10, '', compound([]))
+    const gzip = bytes[0] === 31 && bytes[1] === 139
+    if(gzip){ bytes = zlib.gunzipSync(bytes, {maxOutputLength: 8 * 1024 * 1024}) }
+    if(bytes.length > 8 * 1024 * 1024){ return false }
+    const p = parse(bytes), rootTag = p.named()
+    if(rootTag.type !== 10 || rootTag.end !== bytes.length){ return false }
+    p.offset = rootTag.body
+    const rootTags = [], entries = []
+    let found = false, changed = false, foundList = false
+    while(bytes[p.offset] !== 0){
+        const t = p.named()
+        if(t.name !== 'servers'){ rootTags.push(t.raw); continue }
+        if(foundList || t.type !== 9){ return false }
+        foundList = true
+        const end = p.offset
+        p.offset = t.body
+        const itemType = p.take(1)[0], count = p.take(4).readInt32BE()
+        if(count > 0 && itemType !== 10){ return false }
+        if(count < 0 || count > 10000){ return false }
+        for(let i = 0; i < count; i++){
+            const tags = [], start = p.offset
+            let address
+            while(bytes[p.offset] !== 0){
+                const field = p.named()
+                if(field.name === 'ip' && field.type === 8){ const saved = p.offset; p.offset = field.body; address = p.string(); p.offset = saved }
+                tags.push(field)
+            }
+            p.take(1)
+            if(same(address)){
+                found = true
+                if(tags.some(f => f.name === 'hidden')){ changed = true; entries.push(compound([...tags.filter(f => !['hidden', 'name'].includes(f.name)).map(f => f.raw), tag(8, 'name', str(name))])); continue }
+            }
+            entries.push(bytes.subarray(start, p.offset))
+        }
+        if(p.offset !== t.end){ return false }
+        p.offset = end
+    }
+    if(!found){ changed = true; entries.push(compound([tag(8, 'name', str(name)), tag(8, 'ip', str(connectionAddress)), tag(1, 'acceptTextures', Buffer.from([1]))])) }
+    if(!changed){ return false }
+    const count = Buffer.alloc(4); count.writeInt32BE(entries.length)
+    const output = tag(10, '', compound([...rootTags, tag(9, 'servers', Buffer.concat([Buffer.from([10]), count, ...entries]))]))
+    fs.mkdirSync(root, {recursive: true})
+    if(fs.existsSync(target) && !fs.existsSync(target + '.launcher-backup')){ fs.copyFileSync(target, target + '.launcher-backup', fs.constants.COPYFILE_EXCL) }
+    const temp = target + '.launcher-tmp'
+    if(fs.existsSync(temp)){ fs.unlinkSync(temp) }
+    fs.writeFileSync(temp, gzip ? zlib.gzipSync(output) : output, {flag: 'wx'})
+    fs.renameSync(temp, target)
+    return true
+}
+exports.listServer = listServer
+// [기능:서버 목록 끝]
 exports.prepare = (root, server, connectionAddress = ADDRESS + ':25565') => {
-    if(!exports.isChacademi(server)){ return false }
+    if(!exports.isChacademi(server)){
+        // [기능:서버 목록 시작] 차카데미가 아닌 서버: 목록에 넣기만, 실패해도 게임 실행은 안 막음
+        if(!server || !server.address){ return false }
+        try { return listServer(root, server.name || server.address, connectionAddress) } catch(e){ return false }
+        // [기능:서버 목록 끝]
+    }
     if(![ADDRESS, ADDRESS + ':25565', ASCII_ADDRESS, ASCII_ADDRESS + ':25565'].includes(connectionAddress)){
         throw new Error('Unexpected Chacademi connection address')
     }
