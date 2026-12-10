@@ -1,0 +1,11 @@
+{
+   "note" : "camp realism",
+   "revision" : "camp-realism-20261210",
+   "shader" : {
+      "pack" : "Bliss_v2.1.2.zip",
+      "packSha256" : "f41db92acc585fe9ffe0cc124d6ecaea27cef9ded91129ebc2a8e60226947b2c",
+      "presetSha256" : "43b9473f0a04e47fc4282566edc00bd1c393d73e20d27cf1c5197fee9489ba42",
+      "presetText" : "shadowDistance=128.0\nSHARPENING=40\nCloudLayer0_coverage=0.6\nEMISSIVE_TYPE=3\nEvening_Uniform_Fog=0.01\nBLEND_FACTOR_DURING_MOVEMENT=0.1\nNOISE_INTENSITY=14.0\nAO_Strength=0.5\nSCREENSPACE_DIRECT_SSS_BLENDING=0.4\nOVERDRAW_MAX_DISTANCE=256\nWater_Absorb_R=0.38\nVL_SAMPLES=12\nCURVATURE_AMOUNT=0.3\nTRANSLUCENT_COLORED_SHADOWS=true\nWater_Absorb_G=0.46\nWater_Top_Layer=21.90\nWAVY_SPEED=0.8\nsss_density_multiplier=0.5\nWater_Absorb_B=1.46\nCloudLayer1_height=380.0\nHaze_amount=0.4\nTRANSLUCENT_ENTITIES=false\nMINIMUM_WATER_ABSORBANCE=6\nCROSSTALK=0.16\nNOISE_RESOLUTION=32\nambientsss_brightness=0.5\nsunPathRotation=-42\nmaxRayMarchSteps=35\nambientOcclusionLevel=0.05\nsss_absorbance_multiplier=0.5\nTONEMAP=ToneMap_Hejl2015\nPLANET_CURVATURE=true\nmoon_illuminance=50.0\nWATER_CAUSTICS_POWER=0.55\nWATER_WAVE_STRENGTH=0.9\nTOD_Fog_mult=0.25\nDirt_Scatter_B=0.2\nBorderFog=false\nDirt_Scatter_G=0.15\nWHITE_BALANCE=7000\nSun_temp=6200\nOLD_CAVE_DETECTION=false\nDISABLE_VANILLA_EMISSIVES=true\nWATER_CAUSTICS_BRIGHTNESS=0.6\nCLOUDS_QUALITY=1.0\nCloudLayer0_height=180.0\nDirt_Scatter_R=0.11\nAmbientLight_B=0.9\nBLOOMY_FOG=0.25\nCloudLayer2_coverage=0.8\nRESOURCEPACK_SKY=2\nMIN_LIGHT_AMOUNT=1.0\nWAVY_STRENGTH=0.75\nMISC_BLOCK_SSS=true\nBLOOM_STRENGTH=0.25\nBLOOMY_PARTICLES=true\nSATURATION=-0.28\nDirt_Amount=2.0\n",
+      "replace" : true
+   }
+}

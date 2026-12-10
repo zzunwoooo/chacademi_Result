@@ -395,6 +395,761 @@
          ],
          "name" : "무인도 캠핑",
          "version" : "1.0.0"
+      },
+      {
+         "address" : "211.53.196.231:25870",
+         "autoconnect" : true,
+         "description" : "Minecraft 1.21.1 (Fabric) Conquest Reforged",
+         "icon" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/camp-launcher-distro/server-icon.png",
+         "id" : "camp-realism-1.21.1",
+         "javaOptions" : {
+            "platformOptions" : [
+               {
+                  "architecture" : "x64",
+                  "distribution" : "TEMURIN",
+                  "platform" : "win32"
+               }
+            ],
+            "ram" : {
+               "minimum" : 4096,
+               "recommended" : 8192
+            },
+            "suggestedMajor" : 21,
+            "supported" : "=>21"
+         },
+         "mainServer" : false,
+         "minecraftVersion" : "1.21.1",
+         "modules" : [
+            {
+               "artifact" : {
+                  "MD5" : "881e0e9f53a11b9ad468b47afd678bfd",
+                  "SHA256" : "73eed8c34bbad0320a2a3cba5346351e822f74f82b3f3c060574068474132958",
+                  "size" : 1976502,
+                  "url" : "https://maven.fabricmc.net/net/fabricmc/fabric-loader/0.19.3/fabric-loader-0.19.3.jar"
+               },
+               "id" : "net.fabricmc:fabric-loader:0.19.3",
+               "name" : "Fabric Loader",
+               "subModules" : [
+                  {
+                     "artifact" : {
+                        "MD5" : "4df19379f8b908448ca1f39a78ce72e2",
+                        "SHA256" : "47a2c49a959b786ab8d6140b173fb60339cd787e416753878f50a1f7b88fc11c",
+                        "size" : 2922,
+                        "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/camp-launcher-distro/realism/fabric-loader-0.19.3-1.21.1.json"
+                     },
+                     "id" : "fabric-loader-0.19.3-1.21.1",
+                     "name" : "Official Fabric profile",
+                     "type" : "VersionManifest"
+                  },
+                  {
+                     "artifact" : {
+                        "MD5" : "9cb72080438acf27f2607002e1444a7b",
+                        "SHA256" : "ed825d10ab1399c8c0cb669e688cf0c8c82629b4c8399b58352b68e92ca10fcb",
+                        "size" : 126151,
+                        "url" : "https://maven.fabricmc.net/org/ow2/asm/asm/9.10.1/asm-9.10.1.jar"
+                     },
+                     "id" : "org.ow2.asm:asm:9.10.1",
+                     "name" : "asm",
+                     "type" : "Library"
+                  },
+                  {
+                     "artifact" : {
+                        "MD5" : "6dd9011ec87f65e4b2e14e938c4118e4",
+                        "SHA256" : "dede75a21306b65974ecd8f87114ff6970f09fb794157a4ca09ab25c888c2bfc",
+                        "size" : 35140,
+                        "url" : "https://maven.fabricmc.net/org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar"
+                     },
+                     "id" : "org.ow2.asm:asm-analysis:9.10.1",
+                     "name" : "asm-analysis",
+                     "type" : "Library"
+                  },
+                  {
+                     "artifact" : {
+                        "MD5" : "8eee0b1bdd046baf472eb83dd5e6bb44",
+                        "SHA256" : "6d0abefb7cbf972ea16edb37ec14835372505063a45f976ab7ea889ed9497895",
+                        "size" : 74840,
+                        "url" : "https://maven.fabricmc.net/org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar"
+                     },
+                     "id" : "org.ow2.asm:asm-commons:9.10.1",
+                     "name" : "asm-commons",
+                     "type" : "Library"
+                  },
+                  {
+                     "artifact" : {
+                        "MD5" : "62541e1dc62331408ef31317555bf4fa",
+                        "SHA256" : "3dfb0d5b6a106cd40b5b250e39935fbf2f927f4477546a5369a3ac609cf0506b",
+                        "size" : 51958,
+                        "url" : "https://maven.fabricmc.net/org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar"
+                     },
+                     "id" : "org.ow2.asm:asm-tree:9.10.1",
+                     "name" : "asm-tree",
+                     "type" : "Library"
+                  },
+                  {
+                     "artifact" : {
+                        "MD5" : "d0892ecb209867805e7d2418e5dc6c42",
+                        "SHA256" : "1bb99d091fba2597dc6d51193e9bbcf0d8447e7ed96bd8f0198b18152f09655c",
+                        "size" : 95628,
+                        "url" : "https://maven.fabricmc.net/org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar"
+                     },
+                     "id" : "org.ow2.asm:asm-util:9.10.1",
+                     "name" : "asm-util",
+                     "type" : "Library"
+                  },
+                  {
+                     "artifact" : {
+                        "MD5" : "87002a5fc9faa1543bf4204f8d5876fb",
+                        "SHA256" : "9e90efec71d2bad5b96c9089f019d14a8603227d3c5f408d12f53fae89d99d41",
+                        "size" : 1540060,
+                        "url" : "https://maven.fabricmc.net/net/fabricmc/sponge-mixin/0.17.3+mixin.0.8.7/sponge-mixin-0.17.3+mixin.0.8.7.jar"
+                     },
+                     "id" : "net.fabricmc:sponge-mixin:0.17.3+mixin.0.8.7",
+                     "name" : "sponge-mixin",
+                     "type" : "Library"
+                  },
+                  {
+                     "artifact" : {
+                        "MD5" : "850be48a3406b9efdf8e64b1c2db97f8",
+                        "SHA256" : "6059157dfb4a536ec151697004f74f6004b7d346b289c2f89849e0e585aa36fa",
+                        "size" : 657725,
+                        "url" : "https://maven.fabricmc.net/net/fabricmc/intermediary/1.21.1/intermediary-1.21.1.jar"
+                     },
+                     "id" : "net.fabricmc:intermediary:1.21.1",
+                     "name" : "intermediary",
+                     "type" : "Library"
+                  }
+               ],
+               "type" : "Fabric"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "2125706ddca0d2fed8998b9e9c62a4bf",
+                  "SHA256" : "30b98e15080a1dc675da52fcae3e18f5189c2550ef0cd4ae19222d6393726596",
+                  "size" : 247051941,
+                  "url" : "https://cdn.modrinth.com/data/s93iojuG/versions/WdpT5thD/ConquestReforged-fabric-1.21.1-1.7.0.jar"
+               },
+               "id" : "kr.camp.realism:conquest-reforged:1.7.0@jar",
+               "name" : "conquest-reforged",
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "b66525f1766280f5460c9536b08a243e",
+                  "SHA256" : "dd46dd3e1d78e5874ad8723b177c4b1f7bf19cb5954e47c1021f388e6104947c",
+                  "size" : 71502,
+                  "url" : "https://cdn.modrinth.com/data/PRN43VSY/versions/LHBm6fEV/animatica-0.6.1%2B1.21.jar"
+               },
+               "id" : "kr.camp.realism:animatica:0.6.1@jar",
+               "name" : "animatica",
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "c13c79ed8deeee39d7174aa5cbcbdd67",
+                  "SHA256" : "352f8e3cb3b434b6732f4877c9fe07ecd109efd55cdf8ed878538e7224b4f666",
+                  "size" : 44469,
+                  "url" : "https://cdn.modrinth.com/data/90wM2vXN/versions/h9edmsZu/ArdaGrass-1.3.3-1.21.1.jar"
+               },
+               "id" : "kr.camp.realism:ardagrass:1.3.3@jar",
+               "name" : "ardagrass",
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "f24afd4c832b150f303d0059dcc3e621",
+                  "SHA256" : "579fd01922e731666c07acda4168272a842e25f5524f4dd04f5ed57b0a06b7fb",
+                  "size" : 892447,
+                  "url" : "https://cdn.modrinth.com/data/7zlUOZvb/versions/9iKX3SwF/azurelib-fabric-1.21.1-3.1.11.jar"
+               },
+               "id" : "kr.camp.realism:azurelib:3.1.11@jar",
+               "name" : "azurelib",
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "a2c091b027ad6ba8e54b07020fd45884",
+                  "SHA256" : "33894e95da3af59014b39d126586d5241e07ea39f8618763e30dab637405f95f",
+                  "size" : 1157166,
+                  "url" : "https://cdn.modrinth.com/data/9s6osm5g/versions/HpMb5wGb/cloth-config-15.0.140-fabric.jar"
+               },
+               "id" : "kr.camp.realism:cloth-config:15.0.140@jar",
+               "name" : "cloth-config",
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "91f3be98f2f2cd76d3ad68525f76ff79",
+                  "SHA256" : "3c3f800b4bf911a158435c36dac0cf4176bec36d837c0696fdfae39d7ec5f976",
+                  "size" : 565280,
+                  "url" : "https://cdn.modrinth.com/data/4I1XuqiY/versions/NLDNY8vg/entity_model_features-3.2.4-1.21-fabric.jar"
+               },
+               "id" : "kr.camp.realism:entity-model-features:3.2.4@jar",
+               "name" : "entity-model-features",
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "ae33b3cdbe2d7b431e5d36c41efb34c9",
+                  "SHA256" : "d1b54ad6fd34eaf7187fb62556f2c5cacdc2ea3023a6217e3b2d823285aea148",
+                  "size" : 745421,
+                  "url" : "https://cdn.modrinth.com/data/BVzZfTc1/versions/udcdeUXw/entity_texture_features_1.21-fabric-7.1.jar"
+               },
+               "id" : "kr.camp.realism:entity-texture-features:7.1@jar",
+               "name" : "entity-texture-features",
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "7fe2076a73d05ff53624485d43a31618",
+                  "SHA256" : "b2f5a46590e87fb115a43fcd8a5ce84b7195be1436abb05c51aac2d35719c40c",
+                  "size" : 1594188,
+                  "url" : "https://cdn.modrinth.com/data/NNAgCjsB/versions/WQdwjoRP/entityculling-fabric-1.10.3-mc1.21.1.jar"
+               },
+               "id" : "kr.camp.realism:entityculling:1.10.3@jar",
+               "name" : "entityculling",
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "f85c049c10c2240f89abe287ba0882d4",
+                  "SHA256" : "b872f8c6de3a49cb2f01482830552b4e9fa246ca2274e99f393caefa4a121ff2",
+                  "size" : 2427037,
+                  "url" : "https://cdn.modrinth.com/data/P7dR8mSH/versions/Lwt6YYHL/fabric-api-0.116.12%2B1.21.1.jar"
+               },
+               "id" : "kr.camp.realism:fabric-api:0.116.12@jar",
+               "name" : "fabric-api",
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "b8513c8c3eef01ea1117ed8d8cba060d",
+                  "SHA256" : "98c3ab1d5aab8f14b5d082d3f1a467727fd335f02d124555c94339761c4c18f2",
+                  "size" : 123450,
+                  "url" : "https://cdn.modrinth.com/data/uXXizFIs/versions/sOzRw3CG/ferritecore-7.0.3-fabric.jar"
+               },
+               "id" : "kr.camp.realism:ferritecore:7.0.3@jar",
+               "name" : "ferritecore",
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "15a2eafb373bf55d7db6b45971110825",
+                  "SHA256" : "211a6784185e9a5e7f631c38de35c580a8b88b2f30eb6850216497bbaefc7cf9",
+                  "size" : 342770,
+                  "url" : "https://cdn.modrinth.com/data/5ZwdcRci/versions/yHztKxR5/ImmediatelyFast-Fabric-1.6.10%2B1.21.1.jar"
+               },
+               "id" : "kr.camp.realism:immediatelyfast:1.6.10@jar",
+               "name" : "immediatelyfast",
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "1179fe09b9ba970e84ed59259adfe65a",
+                  "SHA256" : "b5ad39a6cb113ca0a1765f06689f9f4b29ccd0c81247de90b06c42f5da1092f5",
+                  "size" : 2690177,
+                  "url" : "https://cdn.modrinth.com/data/YL57xq9U/versions/zsoi0dso/iris-fabric-1.8.8%2Bmc1.21.1.jar"
+               },
+               "id" : "kr.camp.realism:iris:1.8.8@jar",
+               "name" : "iris",
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "469d5a220904850809f35f92f53854f1",
+                  "SHA256" : "a1eb3b150b559b0c0976f628ffd5f791458b98891634211b2727ff7857d157b8",
+                  "size" : 797398,
+                  "url" : "https://cdn.modrinth.com/data/gvQqBUqZ/versions/XQJtuOTA/lithium-fabric-0.15.3%2Bmc1.21.1.jar"
+               },
+               "id" : "kr.camp.realism:lithium:0.15.3@jar",
+               "name" : "lithium",
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "b3d573aebe7ed2fb12818f17a404cef1",
+                  "SHA256" : "930fd88bf675df8f7258d588f1adbef40267d21316ab7c38e0efc5fd667c97b5",
+                  "size" : 1305254,
+                  "url" : "https://cdn.modrinth.com/data/fYcVkuT5/versions/FqQjwWmZ/MedievalArmsCR-fabric-2.1.0.jar"
+               },
+               "id" : "kr.camp.realism:medievalarmscr:2.1.0@jar",
+               "name" : "medievalarmscr",
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "422e8f303bbfa71f65025059a21d947f",
+                  "SHA256" : "ec05a4c29789cc7fd44489eecc368bc3993b95182f2028cefbed705804a27433",
+                  "size" : 58781,
+                  "url" : "https://cdn.modrinth.com/data/codAaoxh/versions/as2ZKoB1/midnightlib-fabric-1.9.3%2B1.21.1.jar"
+               },
+               "id" : "kr.camp.realism:midnightlib:1.9.3@jar",
+               "name" : "midnightlib",
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "b2b9c53a887c100f780708c4f36db6c4",
+                  "SHA256" : "a88e0d67c82b0434cbf56776c482587c275ed660f635d33f53ba485dfa30dcc3",
+                  "size" : 973059,
+                  "url" : "https://cdn.modrinth.com/data/mOgUt4GM/versions/v6Xx3fbU/modmenu-11.0.4.jar"
+               },
+               "id" : "kr.camp.realism:modmenu:11.0.4@jar",
+               "name" : "modmenu",
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "4de8568a088a276c94168514d625413d",
+                  "SHA256" : "c0187ee299527ac7a3e0b1e83601dcdc0de631e286fe41e6be1a75958ea8e443",
+                  "size" : 232325,
+                  "url" : "https://cdn.modrinth.com/data/eXts2L7r/versions/U5bhVym2/placeholder-api-2.4.2%2B1.21.jar"
+               },
+               "id" : "kr.camp.realism:placeholder-api:2.4.2@jar",
+               "name" : "placeholder-api",
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "d95c82a37335906aa29e06ee52ab828b",
+                  "SHA256" : "65a915b4b635dff0477338150079e0486710768fae7106efa15af671d5dd5b6c",
+                  "size" : 820271,
+                  "url" : "https://cdn.modrinth.com/data/3qAYkBMB/versions/jeNTdDVS/polytone-1.21-3.5.5-fabric.jar"
+               },
+               "id" : "kr.camp.realism:polytone:3.5.5@jar",
+               "name" : "polytone",
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "fdca13570cabd8d4158b549a3b210a88",
+                  "SHA256" : "aa94f2c52d7bc45ed4e3260eaf054b5a014f0942be9c571686a04d823cf6cef6",
+                  "size" : 144462,
+                  "url" : "https://cdn.modrinth.com/data/3IuO68q1/versions/DuV4z8Sp/puzzle-fabric-2.3.0%2B1.21.1.jar"
+               },
+               "id" : "kr.camp.realism:puzzle:2.3.0@jar",
+               "name" : "puzzle",
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "85f69ebd3bde2559ee53c01daa8e361e",
+                  "SHA256" : "b42fc0424050f076c8e1f77b7549e48ec6e07605fbf868ed5d0ef47848665dd2",
+                  "size" : 81067,
+                  "url" : "https://cdn.modrinth.com/data/Bh37bMuy/versions/KoUrx3jJ/reeses-sodium-options-fabric-1.8.3%2Bmc1.21.4.jar"
+               },
+               "id" : "kr.camp.realism:reeses-sodium-options:1.8.3@jar",
+               "name" : "reeses-sodium-options",
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "aa37ba0048a1af6b554b137088cad484",
+                  "SHA256" : "e04599514d88e41765f710eeba59e3814909833396bc11b977f48fc2e7e50353",
+                  "size" : 1297761,
+                  "url" : "https://cdn.modrinth.com/data/AANobbMI/versions/u1OEbNKx/sodium-fabric-0.6.13%2Bmc1.21.1.jar"
+               },
+               "id" : "kr.camp.realism:sodium:0.6.13@jar",
+               "name" : "sodium",
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "28afd8e790895c36deaa8ed0a751821c",
+                  "SHA256" : "9f0af573b1ec20499c18f25057f82151edcc998a6f02cee4fb37810e955e2c8b",
+                  "size" : 1018619,
+                  "url" : "https://cdn.modrinth.com/data/djj6SN9J/versions/NA53TDsd/westeros-continuity-3.0.6%2B1.21.jar"
+               },
+               "id" : "kr.camp.realism:westeros-continuity:3.0.6@jar",
+               "name" : "westeros-continuity",
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "aadf11f5a793296be7c195e1ca388492",
+                  "SHA256" : "6ab420b7d1326fc9851b96a8967504bd644da421ed6438ceb9a9d9c993a408b1",
+                  "size" : 1131265,
+                  "url" : "https://cdn.modrinth.com/data/1eAoo2KR/versions/o3cDn8Vp/yet_another_config_lib_v3-3.8.2%2B1.21.1-fabric.jar"
+               },
+               "id" : "kr.camp.realism:yacl:3.8.2@jar",
+               "name" : "yacl",
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "e42a8d053936e1574944080e89915858",
+                  "SHA256" : "4fea8c935cd82226b976bb43c5f79931cc9bd9128e77f49e1a046f7be1161847",
+                  "size" : 14499756,
+                  "url" : "https://cdn.modrinth.com/data/1bZhdhsH/versions/QNs5Yt0q/plasmovoice-fabric-1.21.1-2.2.0.jar"
+               },
+               "id" : "kr.camp.realism:plasmovoice:2.2.0@jar",
+               "name" : "plasmovoice",
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "498787e220b534a2cba9283a5ecf5895",
+                  "SHA256" : "fa258bf3eb8459ea2cba6cc768007e7dfed864bcc3078df7958a85ae4fe7d0e5",
+                  "size" : 208729,
+                  "url" : "https://cdn.modrinth.com/data/qyVF9oeo/versions/6O6AtcYQ/sound-physics-remastered-fabric-1.21.1-1.5.5.jar"
+               },
+               "id" : "kr.camp.realism:sound-physics-remastered:1.5.5@jar",
+               "name" : "sound-physics-remastered",
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "11288e50e45acd4a8f463051c26840d8",
+                  "SHA256" : "cd7af450fbc5612674149476b8142392a8040f3961c222c653ecfd6f13f81615",
+                  "size" : 16176,
+                  "url" : "https://cdn.modrinth.com/data/K1y8brkJ/versions/kmyhU2jp/pv-addon-soundphysics-1.1.2.jar"
+               },
+               "id" : "kr.camp.realism:pv-addon-soundphysics:1.1.2@jar",
+               "name" : "pv-addon-soundphysics",
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "e227f20fc6397af94060a694bbc97e88",
+                  "SHA256" : "8ddd5faafa0a66edb2f52205eaaa1a21332719c5b98ce6851a756f6b6856fba8",
+                  "size" : 84824008,
+                  "url" : "https://cdn.modrinth.com/data/fM515JnW/versions/54u7eI2t/AmbientSounds_FABRIC_v6.3.11_mc1.21.1.jar"
+               },
+               "id" : "kr.camp.realism:ambientsounds:6.3.11@jar",
+               "name" : "ambientsounds",
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "b8fbec3c06d3fb4ba31d724a137983c4",
+                  "SHA256" : "810f00498accd2e95ff2263055b1e86c7ef1e93ab778cdc48eb91e7113b1e2ba",
+                  "size" : 1257310,
+                  "url" : "https://cdn.modrinth.com/data/OsZiaDHq/versions/Ise84NW9/CreativeCore_FABRIC_v2.13.54_mc1.21.1.jar"
+               },
+               "id" : "kr.camp.realism:creativecore:2.13.54@jar",
+               "name" : "creativecore",
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "cf94f9107e5717c9af4fe21b28254df0",
+                  "SHA256" : "0108e0df22f395bed4053b20d05663f98ea89db760c0cf0b7fb2d0edecb5af49",
+                  "size" : 5694024,
+                  "url" : "https://cdn.modrinth.com/data/rcTfTZr3/versions/CrvsDgLW/PresenceFootsteps-1.11.2%2B1.21.jar"
+               },
+               "id" : "kr.camp.realism:presence-footsteps:1.11.2@jar",
+               "name" : "presence-footsteps",
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "2dce5b67904bc681b1a166b49e66efdc",
+                  "SHA256" : "413c3952cbbf641b492bb2e47763ed7e48d1d72db0863d9d2274a74ce5269849",
+                  "size" : 309410,
+                  "url" : "https://cdn.modrinth.com/data/qQyHxfxd/versions/D8K0KJXM/NoChatReports-FABRIC-1.21.1-v2.9.1.jar"
+               },
+               "id" : "kr.camp.realism:no-chat-reports:2.9.1@jar",
+               "name" : "no-chat-reports",
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "31dfd9ed8f516f519c0e05b6265aaf3c",
+                  "SHA256" : "207cb48e2568afb108b21d8d07a8c3a46018eb89ba9e40176b7b11464ebe3bb9",
+                  "size" : 11165,
+                  "url" : "https://cdn.modrinth.com/data/559boQnq/versions/B3hnPPlR/blurserveraddress-fabric-1.2.0%2Bmc1.21.1.jar"
+               },
+               "id" : "kr.camp.realism:blurserveraddress:1.2.0@jar",
+               "name" : "blurserveraddress",
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "73eac5d017a268ea8175c2025c2863ad",
+                  "SHA256" : "f41db92acc585fe9ffe0cc124d6ecaea27cef9ded91129ebc2a8e60226947b2c",
+                  "path" : "shaderpacks/Bliss_v2.1.2.zip",
+                  "size" : 1791406,
+                  "url" : "https://cdn.modrinth.com/data/ZvMtQlho/versions/kC2Y8q1P/Bliss_v2.1.2_%28Chocapic13_Shaders_edit%29.zip"
+               },
+               "id" : "shaderpacks/Bliss_v2.1.2.zip",
+               "name" : "Bliss",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "d41d8cd98f00b204e9800998ecf8427e",
+                  "SHA256" : "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                  "path" : "config/animatica.properties",
+                  "size" : 0,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/camp-launcher-distro/realism/files/config/animatica.properties"
+               },
+               "id" : "config/animatica.properties",
+               "name" : "config/animatica.properties",
+               "type" : "File",
+               "updatePolicy" : "seed"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "b8d8d908de3f6293fcfa48de72eea553",
+                  "SHA256" : "9f136b36f13fb0f7d0de277ecf6d933914c7dcc3f646136cd09a68e904659109",
+                  "path" : "config/azurelib.json",
+                  "size" : 509,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/camp-launcher-distro/realism/files/config/azurelib.json"
+               },
+               "id" : "config/azurelib.json",
+               "name" : "config/azurelib.json",
+               "type" : "File",
+               "updatePolicy" : "seed"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "8870daf16912c2e1c933dee2ef67b4c5",
+                  "SHA256" : "f3f51e26b787aca9d10002be8e1884b7373bd21094dee8013e54d7936368b5f1",
+                  "path" : "config/conquest.json",
+                  "size" : 174,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/camp-launcher-distro/realism/files/config/conquest.json"
+               },
+               "id" : "config/conquest.json",
+               "name" : "config/conquest.json",
+               "type" : "File",
+               "updatePolicy" : "seed"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "16114edbb9460c49373bb12561ddf7c3",
+                  "SHA256" : "00267a602028cbb037dcb0b5f803db31bed284235ca9c1ea189ad4179311a2f4",
+                  "path" : "config/continuity.json",
+                  "size" : 122,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/camp-launcher-distro/realism/files/config/continuity.json"
+               },
+               "id" : "config/continuity.json",
+               "name" : "config/continuity.json",
+               "type" : "File",
+               "updatePolicy" : "seed"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "ab2385e25be6c3cfde23d6535b2809a6",
+                  "SHA256" : "c633e3370aa256a71ab45aec68683a2ec4b29b6c5c2dfd430f9788a854ccf920",
+                  "path" : "config/entity_model_features.json",
+                  "size" : 1207,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/camp-launcher-distro/realism/files/config/entity_model_features.json"
+               },
+               "id" : "config/entity_model_features.json",
+               "name" : "config/entity_model_features.json",
+               "type" : "File",
+               "updatePolicy" : "seed"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "0c487b43d5f6178f8888d0337c72ecf8",
+                  "SHA256" : "d8d72a9ac49bbe45921f1ace5a22c30b65802c5e70829343cf7acfd25f79b8dc",
+                  "path" : "config/entity_texture_features.json",
+                  "size" : 1421,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/camp-launcher-distro/realism/files/config/entity_texture_features.json"
+               },
+               "id" : "config/entity_texture_features.json",
+               "name" : "config/entity_texture_features.json",
+               "type" : "File",
+               "updatePolicy" : "seed"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "30f10b2fe4ff087806f3e63250b38365",
+                  "SHA256" : "b03bb7b9c6103d1324f93e0382bddf258616e9b88e3b880e9e1011f88e499c65",
+                  "path" : "config/entityculling.json",
+                  "size" : 2003,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/camp-launcher-distro/realism/files/config/entityculling.json"
+               },
+               "id" : "config/entityculling.json",
+               "name" : "config/entityculling.json",
+               "type" : "File",
+               "updatePolicy" : "seed"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "b49b5603d2df29fa132f89ec91974572",
+                  "SHA256" : "a5ba22e63061c1fb67f0f895f17681351eaeccc225faef966c29ee630593275e",
+                  "path" : "config/etf_warnings.json",
+                  "size" : 28,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/camp-launcher-distro/realism/files/config/etf_warnings.json"
+               },
+               "id" : "config/etf_warnings.json",
+               "name" : "config/etf_warnings.json",
+               "type" : "File",
+               "updatePolicy" : "seed"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "8c5364d78b0f6f9c1461f88ca38e8d84",
+                  "SHA256" : "a6c9d147a51c9e432c5c74c00285cfc5ba8b6fa4a0c6686051a7168b158d0d7a",
+                  "path" : "config/immediatelyfast.json",
+                  "size" : 1114,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/camp-launcher-distro/realism/files/config/immediatelyfast.json"
+               },
+               "id" : "config/immediatelyfast.json",
+               "name" : "config/immediatelyfast.json",
+               "type" : "File",
+               "updatePolicy" : "seed"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "670592b1394f12ab96d8432f14ac8dd9",
+                  "SHA256" : "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb",
+                  "path" : "config/iris-excluded.json",
+                  "size" : 31,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/camp-launcher-distro/realism/files/config/iris-excluded.json"
+               },
+               "id" : "config/iris-excluded.json",
+               "name" : "config/iris-excluded.json",
+               "type" : "File",
+               "updatePolicy" : "seed"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "65a61a8f2201e0a571d48a7f0295da19",
+                  "SHA256" : "6cf6f83720071fd1657c8e79b357caf68d40f410ae123e5f922483eb1d1d25be",
+                  "path" : "config/lithium.properties",
+                  "size" : 267,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/camp-launcher-distro/realism/files/config/lithium.properties"
+               },
+               "id" : "config/lithium.properties",
+               "name" : "config/lithium.properties",
+               "type" : "File",
+               "updatePolicy" : "seed"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "ee6a46fc6e8e4b8d03483e42ae8a694f",
+                  "SHA256" : "4e47bfc0a68a15f98f3629f0c5634a7eae063aff5dc774891212a1469948936c",
+                  "path" : "config/magiccodex/launcher/client-defaults.json",
+                  "size" : 1682,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/camp-launcher-distro/realism/files/config/magiccodex/launcher/client-defaults.json"
+               },
+               "id" : "config/magiccodex/launcher/client-defaults.json",
+               "name" : "config/magiccodex/launcher/client-defaults.json",
+               "type" : "File",
+               "updatePolicy" : "managed"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "96bc8c4809d1b71f3fb24d7b83aaa56e",
+                  "SHA256" : "9bcdd9f5ae6c9fecc3a0dfee7507bf17c56702f14e40db9cdde90148f1d3b387",
+                  "path" : "config/midnightlib.json",
+                  "size" : 34,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/camp-launcher-distro/realism/files/config/midnightlib.json"
+               },
+               "id" : "config/midnightlib.json",
+               "name" : "config/midnightlib.json",
+               "type" : "File",
+               "updatePolicy" : "seed"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "6f801fc101c146e1c993f05544858c34",
+                  "SHA256" : "16d20c40cc6c114faff5493b561873fe160a65047720bc19fb3a3dd64aa67f3b",
+                  "path" : "config/modmenu.json",
+                  "size" : 840,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/camp-launcher-distro/realism/files/config/modmenu.json"
+               },
+               "id" : "config/modmenu.json",
+               "name" : "config/modmenu.json",
+               "type" : "File",
+               "updatePolicy" : "seed"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "f9b78ee79624f5492a26fa83e867490e",
+                  "SHA256" : "45ce0f0b227d11ae4e130214c14e7ce0cd78437066e95cb67f5227edda8da561",
+                  "path" : "config/puzzle.json",
+                  "size" : 405,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/camp-launcher-distro/realism/files/config/puzzle.json"
+               },
+               "id" : "config/puzzle.json",
+               "name" : "config/puzzle.json",
+               "type" : "File",
+               "updatePolicy" : "seed"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "31ba5caa4bcc56c2527e5d001e4f0f07",
+                  "SHA256" : "60420a41571a4658b91babfa2b47d6fefb7c1766eeea969f51ff98ab34c2431c",
+                  "path" : "config/transition.json",
+                  "size" : 97,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/camp-launcher-distro/realism/files/config/transition.json"
+               },
+               "id" : "config/transition.json",
+               "name" : "config/transition.json",
+               "type" : "File",
+               "updatePolicy" : "seed"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "c449ad0a8d190858ec253ed1bc75e05d",
+                  "SHA256" : "0a282f3623f7f9443a1d10b5768865f69e58b74e000dcfb4f40399626b7a6124",
+                  "path" : "config/trender.json",
+                  "size" : 47,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/camp-launcher-distro/realism/files/config/trender.json"
+               },
+               "id" : "config/trender.json",
+               "name" : "config/trender.json",
+               "type" : "File",
+               "updatePolicy" : "seed"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "9378f7cef65c5208431350700cf83a11",
+                  "SHA256" : "121b93764159be6fb7dab523b29a844e2bb78400ce8c48f52135a097e9b0006e",
+                  "path" : "config/yacl.json5",
+                  "size" : 250,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/camp-launcher-distro/realism/files/config/yacl.json5"
+               },
+               "id" : "config/yacl.json5",
+               "name" : "config/yacl.json5",
+               "type" : "File",
+               "updatePolicy" : "seed"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "cdb1d76495e3c78d386e3d334051e6d3",
+                  "SHA256" : "36016dc921db70f45851c5defc207b49103a2dc81993d5d192f20a4bd989d75b",
+                  "path" : "options.txt",
+                  "size" : 4078,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/camp-launcher-distro/realism/files/options.txt"
+               },
+               "id" : "options.txt",
+               "name" : "options.txt",
+               "seedVersion" : "20261210a",
+               "type" : "File",
+               "updatePolicy" : "seed"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "2f6deb8ccd602aa8ca25c35e1ef2accd",
+                  "SHA256" : "8d49b0d2d54abaf3e194495fe0f3eb2a0fb457a541d043938a29652412f39225",
+                  "path" : "servers.dat",
+                  "size" : 72,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/camp-launcher-distro/realism/files/servers.dat"
+               },
+               "id" : "servers.dat",
+               "name" : "servers.dat",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "a9962bafe6a0825e55e67a854afadd32",
+                  "SHA256" : "43b9473f0a04e47fc4282566edc00bd1c393d73e20d27cf1c5197fee9489ba42",
+                  "path" : "shaderpacks/Bliss_v2.1.2.zip.txt",
+                  "size" : 1267,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/camp-launcher-distro/realism/files/shaderpacks/Bliss_v2.1.2.zip.txt"
+               },
+               "id" : "shaderpacks/Bliss_v2.1.2.zip.txt",
+               "name" : "shaderpacks/Bliss_v2.1.2.zip.txt",
+               "type" : "File",
+               "updatePolicy" : "seed"
+            }
+         ],
+         "name" : "무인도 캠핑 (현실 모드 시험)",
+         "version" : "1.0.0"
       }
    ],
    "version" : "1.0.0"
