@@ -4010,3 +4010,10 @@ input:checked + .toggleSwitchSlider:before {
 .rotating {
     animation: rotating 10s linear infinite;
 }
+/* 배경 그림에 제목이 이미 있으므로 첫 화면·로그인 화면의 아이콘과 이름은 자리만 두고 감춘다 */
+#welcomeImageSeal, #welcomeHeader, #loginImageSeal, .loginOptionsMainContent h2 {
+    visibility: hidden;
+}
+.loginOptionsMainContent {
+    margin-top: 110px;
+}
