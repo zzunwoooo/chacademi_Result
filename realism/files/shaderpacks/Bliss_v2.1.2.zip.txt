@@ -1,2 +1,5 @@
 SHARPENING=0.35
 shadowDistance=128.0
+AmbientLight_B=0.75
+AmbientLight_G=0.92
+Haze_amount=0.6

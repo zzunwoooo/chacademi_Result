@@ -1,11 +1,11 @@
 {
-   "note" : "camp realism: Bliss 2.1.2 defaults",
-   "revision" : "camp-realism-20261210b",
+   "note" : "camp realism: Bliss 2.1.2, less blue ambient and haze",
+   "revision" : "camp-realism-20261211a",
    "shader" : {
       "pack" : "Bliss_v2.1.2.zip",
       "packSha256" : "f41db92acc585fe9ffe0cc124d6ecaea27cef9ded91129ebc2a8e60226947b2c",
-      "presetSha256" : "120196d21dfa763d1f035db0bd5c091ca45c8fef2621be300b8f61c8794ef69c",
-      "presetText" : "SHARPENING=0.35\nshadowDistance=128.0\n",
+      "presetSha256" : "a495db36495253adc2e931ce4dfc574f4cca6b2293edfa48f143dc966ee7984d",
+      "presetText" : "SHARPENING=0.35\nshadowDistance=128.0\nAmbientLight_B=0.75\nAmbientLight_G=0.92\nHaze_amount=0.6\n",
       "replace" : true
    }
 }

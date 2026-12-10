@@ -864,6 +864,17 @@
             },
             {
                "artifact" : {
+                  "MD5" : "209e6fb40ea475ed06f7c17e39d1204b",
+                  "SHA256" : "5e4f979abb8de2b712b37298497b98a8721c0540e22169f3a18552e1d879707a",
+                  "size" : 4363,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/camp-launcher-distro/realism/mods/camp-outline-0.1.0.jar"
+               },
+               "id" : "kr.camp.realism:camp-outline:0.1.0@jar",
+               "name" : "camp-outline",
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
                   "MD5" : "73eac5d017a268ea8175c2025c2863ad",
                   "SHA256" : "f41db92acc585fe9ffe0cc124d6ecaea27cef9ded91129ebc2a8e60226947b2c",
                   "path" : "shaderpacks/Bliss_v2.1.2.zip",
@@ -1019,10 +1030,10 @@
             },
             {
                "artifact" : {
-                  "MD5" : "1d5168b8de00d133a367849cd0778ba4",
-                  "SHA256" : "3a004fb64d58830b30ec67b3d03202a27002c00f274ee2984deb8de10da7c0e8",
+                  "MD5" : "36f84a252f008c33be14df289fd18d67",
+                  "SHA256" : "18e5d48f84283f3dd74c69dd16c4926d42a4d78e211c4cae01d7257efee49d20",
                   "path" : "config/magiccodex/launcher/client-defaults.json",
-                  "size" : 419,
+                  "size" : 497,
                   "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/camp-launcher-distro/realism/files/config/magiccodex/launcher/client-defaults.json"
                },
                "id" : "config/magiccodex/launcher/client-defaults.json",
@@ -1136,10 +1147,10 @@
             },
             {
                "artifact" : {
-                  "MD5" : "d3a24dc387e491b673e891c39f6b05b7",
-                  "SHA256" : "120196d21dfa763d1f035db0bd5c091ca45c8fef2621be300b8f61c8794ef69c",
+                  "MD5" : "15726a7c67e9e07ff6fef7309534a49f",
+                  "SHA256" : "a495db36495253adc2e931ce4dfc574f4cca6b2293edfa48f143dc966ee7984d",
                   "path" : "shaderpacks/Bliss_v2.1.2.zip.txt",
-                  "size" : 37,
+                  "size" : 93,
                   "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/camp-launcher-distro/realism/files/shaderpacks/Bliss_v2.1.2.zip.txt"
                },
                "id" : "shaderpacks/Bliss_v2.1.2.zip.txt",

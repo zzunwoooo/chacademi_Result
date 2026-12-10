@@ -55,6 +55,11 @@ my @mods;
     push @mods, { %$main, name => 'Fabric Loader', type => 'Fabric', subModules => \@sub };
 }
 push @mods, map { my ($n, $v, $u) = @$_; { id => "kr.camp.realism:$n:$v\@jar", name => $n, type => 'FabricMod', artifact => { r_sums(r_get($u)), url => $u } } } @MODS;
+# 우리가 만든 현실 모드 전용 모드 (realism/mods/이름-버전.jar)
+for my $jar (sort glob('realism/mods/*.jar')) {
+    my ($art, $ver) = $jar =~ m{realism/mods/(.+)-([\d.]+)\.jar$} or die "이름-버전.jar 아님: $jar\n";
+    push @mods, { id => "kr.camp.realism:$art:$ver\@jar", name => $art, type => 'FabricMod', artifact => { r_sums($jar), url => "$RAW_R/$jar" } };
+}
 my $bl = "$M/ZvMtQlho/versions/kC2Y8q1P/Bliss_v2.1.2_%28Chocapic13_Shaders_edit%29.zip";
 push @mods, { id => 'shaderpacks/Bliss_v2.1.2.zip', name => 'Bliss', type => 'File', artifact => { r_sums(r_get($bl)), path => 'shaderpacks/Bliss_v2.1.2.zip', url => $bl } };
 for my $f (sort grep { -f } map { glob("realism/files/$_") } qw(* */* */*/* */*/*/*)) {
