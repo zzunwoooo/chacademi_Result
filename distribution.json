@@ -160,19 +160,6 @@
             },
             {
                "artifact" : {
-                  "MD5" : "10569d92d9b6c289f976cffdd4614325",
-                  "size" : 14401080,
-                  "url" : "https://cdn.modrinth.com/data/1bZhdhsH/versions/JDDFU2Hm/plasmovoice-fabric-26.3-2.2.0.jar"
-               },
-               "id" : "org.modrinth:plasmo-voice:2.2.0@jar",
-               "name" : "Plasmo Voice",
-               "required" : {
-                  "value" : true
-               },
-               "type" : "FabricMod"
-            },
-            {
-               "artifact" : {
                   "MD5" : "f13def9eeac958aba5ae762283e9defd",
                   "size" : 867268,
                   "url" : "https://cdn.modrinth.com/data/M08ruV16/versions/J7YnfCss/bobby-5.2.16%2Bmc26.3.jar"

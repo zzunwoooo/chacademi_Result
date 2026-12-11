@@ -23,7 +23,6 @@ for my $m (['org.modrinth:fabric-api:0.169.0@jar','Fabric API','cache/fabric-api
            ['org.modrinth:axiom:6.2.0@jar','Axiom','cache/Axiom-6.2.0-for-MC26.3.jar',$R.'N6n5dqoA/versions/6TeiqRRk/Axiom-6.2.0-for-MC26.3.jar'],
            ['org.modrinth:sodium:0.9.4@jar','Sodium','cache/sodium-fabric-0.9.4-mc26.3.jar',$R.'AANobbMI/versions/WpLMZKBh/sodium-fabric-0.9.4%2Bmc26.3.jar'],
            ['org.modrinth:iris:1.12.3@jar','Iris','cache/iris-fabric-1.12.3-mc26.3.jar',$R.'YL57xq9U/versions/fvZhQOqk/iris-fabric-1.12.3%2Bmc26.3.jar'],
-           ['org.modrinth:plasmo-voice:2.2.0@jar','Plasmo Voice','cache/plasmovoice-fabric-26.3-2.2.0.jar',$R.'1bZhdhsH/versions/JDDFU2Hm/plasmovoice-fabric-26.3-2.2.0.jar'],
            ['org.modrinth:bobby:5.2.16@jar','Bobby','cache/bobby-5.2.16-mc26.3.jar',$R.'M08ruV16/versions/J7YnfCss/bobby-5.2.16%2Bmc26.3.jar'],
            ['org.modrinth:replaymod:2.6.28@jar','Replay Mod','cache/replaymod-26.3-2.6.28.jar',$R.'Nv2fQJo5/versions/7c5mnPyr/replaymod-26.3-2.6.28.jar']) {
     push @mods, { id=>$m->[0], name=>$m->[1], type=>'FabricMod', required=>{value=>JSON::PP::true}, artifact=>art($m->[2],$m->[3]) };
