@@ -205,24 +205,24 @@
             },
             {
                "artifact" : {
-                  "MD5" : "8aba623c4d3c314de2272fb112159668",
-                  "SHA256" : "1170a2bbf6f5bc0f320622e6b78bc4b60f43a50755987af2c34d38c48d85ac78",
-                  "size" : 11211513,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/mods/linring-ui-0.35.0.jar"
+                  "MD5" : "dafcb017360859db7e83273a91e181f7",
+                  "SHA256" : "52ed8adc6a45765fbb81a9185bc3af437d270d68224ae6bf01c4921eb4cdd1c1",
+                  "size" : 11213299,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/mods/linring-ui-0.36.0.jar"
                },
-               "id" : "kr.chacademi.build:linring-ui:0.35.0@jar",
-               "name" : "mods/linring-ui-0.35.0.jar",
+               "id" : "kr.chacademi.build:linring-ui:0.36.0@jar",
+               "name" : "mods/linring-ui-0.36.0.jar",
                "type" : "FabricMod"
             },
             {
                "artifact" : {
-                  "MD5" : "936d7e85cb039db7aa0a6a751dd6abe4",
-                  "SHA256" : "b7d1581572dddf55329d7d20bd9908fc2d22e84953ac53189c529ea30156aaf2",
-                  "size" : 2017691,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/mods/linring-zombie-0.3.0.jar"
+                  "MD5" : "cf5cf118d13f2b7416435e238133c005",
+                  "SHA256" : "3b8bc2899b44e6b17e199345298602bdf8865f834b22e09bdab1990cf3a547c1",
+                  "size" : 2020505,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/mods/linring-zombie-0.3.1.jar"
                },
-               "id" : "kr.chacademi.build:linring-zombie:0.3.0@jar",
-               "name" : "mods/linring-zombie-0.3.0.jar",
+               "id" : "kr.chacademi.build:linring-zombie:0.3.1@jar",
+               "name" : "mods/linring-zombie-0.3.1.jar",
                "type" : "FabricMod"
             },
             {
