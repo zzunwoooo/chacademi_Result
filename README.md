@@ -1,4 +1,4 @@
-# 데미지 공유 엔더런 런처 배포 정보 (distribution)
+# 하드코어 엔더런 런처 배포 정보 (distribution)
 
 런처가 읽는 주소: `https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/endrun-launcher-distro/distribution.json`
 

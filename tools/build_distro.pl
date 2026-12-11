@@ -1,5 +1,5 @@
 #!/usr/bin/env perl
-# 데미지 공유 엔더런 런처용 distribution.json 만들기.
+# 하드코어 엔더런 런처용 distribution.json 만들기.
 # - 기본은 원래 통합런처 배포 정보(tools/base-distribution.json)를 그대로 쓰고
 # - 서버 id/이름/주소만 바꾸고, 엔더런 UI 모드를 추가하고,
 # - options.txt / servers.dat 는 우리 것으로 바꾼다 (MD5 를 비워서 처음 한 번만 깔림 → 유저가 바꾼 설정을 덮어쓰지 않음)

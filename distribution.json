@@ -3,7 +3,7 @@
       {
          "address" : "211.53.196.231:25840",
          "autoconnect" : true,
-         "description" : "데미지 공유 엔더런 (Minecraft 1.21.4 Fabric)",
+         "description" : "하드코어 엔더런 (Minecraft 1.21.4 Fabric)",
          "icon" : "https://github.com/mchdistro/zzunwoo/raw/main/server-icon.png",
          "id" : "endrun-1.21.4",
          "javaOptions" : {
@@ -286,7 +286,7 @@
             {
                "artifact" : {
                   "path" : "servers.dat",
-                  "size" : 100,
+                  "size" : 96,
                   "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/endrun-launcher-distro/files/servers.dat"
                },
                "id" : "servers.dat",
@@ -325,7 +325,7 @@
                "type" : "File"
             }
          ],
-         "name" : "데미지 공유 엔더런",
+         "name" : "하드코어 엔더런",
          "version" : "1.0.0"
       }
    ],
