@@ -25,8 +25,8 @@ nsis:
   perMachine: false
   allowElevation: true
   allowToChangeInstallationDirectory: true
-  shortcutName: '데미지 공유 엔더런'
-  uninstallDisplayName: '데미지 공유 엔더런 런처'
+  shortcutName: '하드코어 엔더런'
+  uninstallDisplayName: '하드코어 엔더런 런처'
 
 # macOS Configuration
 mac:
@@ -52,7 +52,7 @@ directories:
   buildResources: 'build'
   output: 'dist'
 
-# 데미지 공유 엔더런 런처 전용 업데이트 목록 (같은 저장소의 다른 런처와 겹치지 않게 따로 둠)
+# 하드코어 엔더런 런처 전용 업데이트 목록 (같은 저장소의 다른 런처와 겹치지 않게 따로 둠)
 publish:
   provider: generic
   url: https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/endrun-launcher-distro/launcher
