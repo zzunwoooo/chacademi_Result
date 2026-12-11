@@ -173,11 +173,11 @@
             },
             {
                "artifact" : {
-                  "MD5" : "df4236cc42366bf4345e27a75cd267af",
-                  "size" : 32395,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/malwang-launcher-distro/mods/build-mini-0.3.0.jar"
+                  "MD5" : "87d0a0460e1be3eeb5d30f52df422674",
+                  "size" : 34047,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/malwang-launcher-distro/mods/build-mini-0.4.0.jar"
                },
-               "id" : "com.geoncon:build-mini:0.3.0@jar",
+               "id" : "com.geoncon:build-mini:0.4.0@jar",
                "name" : "건축 콘테스트",
                "required" : {
                   "value" : true
