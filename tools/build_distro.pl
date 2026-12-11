@@ -90,7 +90,7 @@ my $server = {
 };
 our ($RAW_R, $JAVA_R) = ($RAW, $from->{javaOptions});
 my $realism = do './tools/realism.pl' or die "현실 모드 항목: $@ $!\n";
-my $out = { version => '1.0.0', rss => '', servers => [$server, $realism] };
+my $out = { version => '1.0.0', rss => '', servers => [{ %$realism, mainServer => JSON::PP::true }] };   # 12/12 오너: 현실 모드 시험만 남기고 기본으로
 open my $o, '>:raw', 'distribution.json' or die $!;
 print $o JSON::PP->new->utf8->canonical->pretty->encode($out); close $o;
 my $bytes = 0; $bytes += ($_->{artifact}{size} // 0) for @mods, @files;
