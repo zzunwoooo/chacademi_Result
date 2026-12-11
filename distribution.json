@@ -173,6 +173,32 @@
             },
             {
                "artifact" : {
+                  "MD5" : "f13def9eeac958aba5ae762283e9defd",
+                  "size" : 867268,
+                  "url" : "https://cdn.modrinth.com/data/M08ruV16/versions/J7YnfCss/bobby-5.2.16%2Bmc26.3.jar"
+               },
+               "id" : "org.modrinth:bobby:5.2.16@jar",
+               "name" : "Bobby",
+               "required" : {
+                  "value" : true
+               },
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "6ced2eda80d7f023247ba4104544ef85",
+                  "size" : 15762969,
+                  "url" : "https://cdn.modrinth.com/data/Nv2fQJo5/versions/7c5mnPyr/replaymod-26.3-2.6.28.jar"
+               },
+               "id" : "org.modrinth:replaymod:2.6.28@jar",
+               "name" : "Replay Mod",
+               "required" : {
+                  "value" : true
+               },
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
                   "MD5" : "87d0a0460e1be3eeb5d30f52df422674",
                   "size" : 34047,
                   "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/malwang-launcher-distro/mods/build-mini-0.4.0.jar"
@@ -187,7 +213,7 @@
             {
                "artifact" : {
                   "path" : "options.txt",
-                  "size" : 120,
+                  "size" : 138,
                   "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/malwang-launcher-distro/files/options.txt"
                },
                "id" : "options.txt",
