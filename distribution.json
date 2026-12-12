@@ -123,11 +123,11 @@
             },
             {
                "artifact" : {
-                  "MD5" : "f95ba577f139f28c837779386a68e277",
-                  "size" : 46078644,
-                  "url" : "https://cdn.modrinth.com/data/N6n5dqoA/versions/6TeiqRRk/Axiom-6.2.0-for-MC26.3.jar"
+                  "MD5" : "d4e14b0c184483e6825be7667ff8ce5e",
+                  "size" : 46092397,
+                  "url" : "https://cdn.modrinth.com/data/N6n5dqoA/versions/B3UTri0l/Axiom-6.2.1-for-MC26.3.jar"
                },
-               "id" : "org.modrinth:axiom:6.2.0@jar",
+               "id" : "org.modrinth:axiom:6.2.1@jar",
                "name" : "Axiom",
                "required" : {
                   "value" : true

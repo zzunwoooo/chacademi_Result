@@ -20,7 +20,7 @@ my @mods = ({ id=>'net.fabricmc:fabric-loader:0.20.1', name=>'Fabric (fabric-loa
     artifact=>art('cache/fabric-loader-0.20.1.jar',$M.'net/fabricmc/fabric-loader/0.20.1/fabric-loader-0.20.1.jar') });
 my $R='https://cdn.modrinth.com/data/';
 for my $m (['org.modrinth:fabric-api:0.169.0@jar','Fabric API','cache/fabric-api-0.169.0-26.3.jar',$R.'P7dR8mSH/versions/nhe4QKNC/fabric-api-0.169.0%2B26.3.jar'],
-           ['org.modrinth:axiom:6.2.0@jar','Axiom','cache/Axiom-6.2.0-for-MC26.3.jar',$R.'N6n5dqoA/versions/6TeiqRRk/Axiom-6.2.0-for-MC26.3.jar'],
+           ['org.modrinth:axiom:6.2.1@jar','Axiom','cache/Axiom-6.2.1-for-MC26.3.jar',$R.'N6n5dqoA/versions/B3UTri0l/Axiom-6.2.1-for-MC26.3.jar'],
            ['org.modrinth:sodium:0.9.4@jar','Sodium','cache/sodium-fabric-0.9.4-mc26.3.jar',$R.'AANobbMI/versions/WpLMZKBh/sodium-fabric-0.9.4%2Bmc26.3.jar'],
            ['org.modrinth:iris:1.12.3@jar','Iris','cache/iris-fabric-1.12.3-mc26.3.jar',$R.'YL57xq9U/versions/fvZhQOqk/iris-fabric-1.12.3%2Bmc26.3.jar'],
            ['org.modrinth:bobby:5.2.16@jar','Bobby','cache/bobby-5.2.16-mc26.3.jar',$R.'M08ruV16/versions/J7YnfCss/bobby-5.2.16%2Bmc26.3.jar'],
