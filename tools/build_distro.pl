@@ -30,6 +30,8 @@ for my $m (['org.modrinth:fabric-api:0.169.0@jar','Fabric API','cache/fabric-api
 my ($bm) = map { basename($_) } glob("$ROOT/mods/build-mini-*.jar"); my ($bv) = $bm =~ /build-mini-(.+)\.jar/;
 push @mods, { id=>"com.geoncon:build-mini:$bv\@jar", name=>'건축 콘테스트', type=>'FabricMod', required=>{value=>JSON::PP::true}, artifact=>own("mods/$bm") };
 for my $f ("options.txt","servers.dat") { push @mods, { id=>$f, name=>$f, type=>"File", artifact=>{ size=>(-s "$ROOT/files/$f")+0, url=>$c->{rawBase}."files/$f", path=>$f } } } # MD5 없음 = 없을 때만 깔림
+# Bobby 렌더 거리 상한 (MD5 있음 = 이미 설치한 사람도 맞춰 줌)
+push @mods, { id=>"config/bobby.conf", name=>"bobby.conf", type=>"File", artifact=>{ size=>(-s "$ROOT/files/config/bobby.conf")+0, MD5=>md5("$ROOT/files/config/bobby.conf"), url=>$c->{rawBase}."files/config/bobby.conf", path=>"config/bobby.conf" } };
 my $d = { version=>'1.0.0', servers=>[{ id=>$c->{serverId}, name=>$c->{name}, description=>$c->{description}, address=>$c->{address},
     icon=>$c->{rawBase}.'server-icon.png', version=>'1.0.0', minecraftVersion=>'26.3', mainServer=>JSON::PP::true, autoconnect=>JSON::PP::true,
     javaOptions=>{ supported=>'>=25.x', suggestedMajor=>25, ram=>{recommended=>6144,minimum=>4096}, platformOptions=>[{platform=>'win32',architecture=>'x64',distribution=>'TEMURIN',supported=>'>=25.x',suggestedMajor=>25}] },

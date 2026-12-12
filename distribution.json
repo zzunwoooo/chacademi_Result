@@ -218,6 +218,17 @@
                "id" : "servers.dat",
                "name" : "servers.dat",
                "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "41f63d7670a76d5275bd893b59ed29ac",
+                  "path" : "config/bobby.conf",
+                  "size" : 301,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/malwang-launcher-distro/files/config/bobby.conf"
+               },
+               "id" : "config/bobby.conf",
+               "name" : "bobby.conf",
+               "type" : "File"
             }
          ],
          "name" : "말왕 제3회 건축 콘테스트",
