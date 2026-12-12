@@ -11,7 +11,9 @@
                {
                   "architecture" : "x64",
                   "distribution" : "TEMURIN",
-                  "platform" : "win32"
+                  "platform" : "win32",
+                  "suggestedMajor" : 25,
+                  "supported" : ">=25.x"
                }
             ],
             "ram" : {

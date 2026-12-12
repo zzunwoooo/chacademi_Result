@@ -32,7 +32,7 @@ push @mods, { id=>"com.geoncon:build-mini:$bv\@jar", name=>'건축 콘테스트'
 for my $f ("options.txt","servers.dat") { push @mods, { id=>$f, name=>$f, type=>"File", artifact=>{ size=>(-s "$ROOT/files/$f")+0, url=>$c->{rawBase}."files/$f", path=>$f } } } # MD5 없음 = 없을 때만 깔림
 my $d = { version=>'1.0.0', servers=>[{ id=>$c->{serverId}, name=>$c->{name}, description=>$c->{description}, address=>$c->{address},
     icon=>$c->{rawBase}.'server-icon.png', version=>'1.0.0', minecraftVersion=>'26.3', mainServer=>JSON::PP::true, autoconnect=>JSON::PP::true,
-    javaOptions=>{ supported=>'>=25.x', suggestedMajor=>25, ram=>{recommended=>6144,minimum=>4096}, platformOptions=>[{platform=>'win32',architecture=>'x64',distribution=>'TEMURIN'}] },
+    javaOptions=>{ supported=>'>=25.x', suggestedMajor=>25, ram=>{recommended=>6144,minimum=>4096}, platformOptions=>[{platform=>'win32',architecture=>'x64',distribution=>'TEMURIN',supported=>'>=25.x',suggestedMajor=>25}] },
     modules=>\@mods }] };
 open(my $o,'>:raw',"$ROOT/distribution.json") or die $!; print $o $json->encode($d); close $o;
 print "ok $c->{address} ".scalar(@mods)."\n";
