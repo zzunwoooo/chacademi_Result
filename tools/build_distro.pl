@@ -1,9 +1,9 @@
 #!/usr/bin/env perl
-# 케쿠의 놀이터 런처용 distribution.json 만들기.
+# 연주아 산타공방 런처용 distribution.json 만들기.
 # - 기본은 원래 통합런처 배포 정보(tools/base-distribution.json)를 그대로 쓰고
 # - 서버 id/이름/주소만 바꾸고, 엔더런 UI 모드를 추가하고,
 # - options.txt / servers.dat 는 우리 것으로 바꾼다 (MD5 를 비워서 처음 한 번만 깔림 → 유저가 바꾼 설정을 덮어쓰지 않음)
-# 사용: perl tools/build_distro.pl   (주소 바꿀 땐 tools/endrun.json 의 address 만 고치고 다시 실행)
+# 사용: perl tools/build_distro.pl   (주소 바꿀 땐 tools/santa.json 의 address 만 고치고 다시 실행)
 use strict; use warnings;
 use JSON::PP; use Digest::MD5; use File::Basename; use File::Spec; use Cwd 'abs_path';
 
@@ -12,7 +12,7 @@ my $json = JSON::PP->new->utf8->canonical->pretty;
 sub slurp { my $p = shift; open(my $h, '<:raw', $p) or die "$p: $!"; local $/; my $s = <$h>; close $h; return $s; }
 sub md5 { my $p = shift; open(my $h, '<:raw', $p) or die "$p: $!"; my $d = Digest::MD5->new->addfile($h)->hexdigest; close $h; return $d; }
 
-my $cfg  = $json->decode(slurp("$ROOT/tools/endrun.json"));
+my $cfg  = $json->decode(slurp("$ROOT/tools/santa.json"));
 my $base = $json->decode(slurp("$ROOT/tools/base-distribution.json"));
 my $RAW  = $cfg->{rawBase};
 
@@ -54,21 +54,6 @@ $s->{autoconnect} = JSON::PP::true;
 my %replace = map { $_ => 1 } ('options.txt', 'servers.dat', 'iris.properties', 'ComplementaryUnbound_r5.5.1.zip.txt');
 my @mods = grep { !($_->{type} eq 'File' && $replace{$_->{id}}) } @{ $s->{modules} };
 
-# 서버 UI 모드 (엔더런 UI)
-opendir(my $dh, "$ROOT/mods") or die $!;
-for my $fn (sort grep { /\.jar$/ } readdir($dh)) {
-    (my $ver = $fn) =~ s/^dragonhc-ui-//; $ver =~ s/\.jar$//;
-    push @mods, { id => "com.dragonhc:dragonhc-ui:$ver\@jar", name => "\x{c5d4}\x{b354}\x{b7f0} UI", type => 'FabricMod',
-                  required => { value => JSON::PP::true }, artifact => artifact("mods/$fn", 1) };
-}
-closedir($dh);
-
-# 플레이어 모션 라이브러리 — 차카데미 런처와 같은 파일
-push @mods, { id => 'org.modrinth:playeranimator:2.0.5+1.21.4@jar', name => 'Player Animator', type => 'FabricMod',
-              required => { value => JSON::PP::true },
-              artifact => { size => 202859, MD5 => '4298800d4a528daa4df8135b1a37721d',
-                            url => 'https://cdn.modrinth.com/data/gedNE4y2/versions/ZTeZ33xQ/player-animation-lib-fabric-2.0.5%2B1.21.4.jar' } };
-
 # 설정 파일: MD5 없음 = 없을 때만 깔고, 이미 있으면 유저 설정 유지
 for my $pair (['files/options.txt', 'options.txt'], ['files/servers.dat', 'servers.dat'],
               ['files/config/iris.properties', 'config/iris.properties'],
@@ -76,11 +61,6 @@ for my $pair (['files/options.txt', 'options.txt'], ['files/servers.dat', 'serve
     my ($rel, $path) = @$pair;
     my $a = artifact($rel, 0); $a->{path} = $path;
     push @mods, { id => basename($path), name => basename($path), type => 'File', artifact => $a };
-}
-# 기본 리소스팩 (오너 11/23: Ginko 판타지 바닐라 GUI). MD5 있음 = 바뀌면 다시 받음. 켜 두는 것은 options.txt(새 설치) / 모드 DefaultSettings 2판(기존 설치)
-{
-    my $a = artifact('files/resourcepacks/ginko_fantasy_gui.zip', 1); $a->{path} = 'resourcepacks/ginko_fantasy_gui.zip';
-    push @mods, { id => 'ginko_fantasy_gui.zip', name => 'Ginko Fantasy GUI', type => 'File', artifact => $a };
 }
 $s->{modules} = \@mods;
 open(my $o, '>:raw', "$ROOT/distribution.json") or die $!; print $o $json->encode($d); close $o;

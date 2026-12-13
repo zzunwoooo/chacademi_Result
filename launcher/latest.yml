@@ -1,8 +1,8 @@
-version: 1.0.2
+version: 1.0.0
 files:
-  - url: https://github.com/zzunwoooo/chacademi_Result/releases/download/endrun-launcher-1.0.2/EnderRun-setup-1.0.2.exe
-    sha512: fhglZvrpfVCvuSTbiDV1mmQpqMWgVFAeM7l5FM6bfMRH0cN3vPahoTD7qDXQJ30JCivj3k0ChOiPCsVK2/YhDQ==
-    size: 99383503
-path: https://github.com/zzunwoooo/chacademi_Result/releases/download/endrun-launcher-1.0.2/EnderRun-setup-1.0.2.exe
-sha512: fhglZvrpfVCvuSTbiDV1mmQpqMWgVFAeM7l5FM6bfMRH0cN3vPahoTD7qDXQJ30JCivj3k0ChOiPCsVK2/YhDQ==
-releaseDate: '2026-12-12T04:29:49.625Z'
+  - url: https://github.com/zzunwoooo/chacademi_Result/releases/download/santa-launcher-1.0.0/SantaWorkshop-setup-1.0.0.exe
+    sha512: XVf0hdIzl7ViiRBwR8dWZWTP/ddLmOr1gb16TiAWkUZBMfh2iPPfiMTYfUMB0UOer+kb08V/+d3Y1tceZchWDQ==
+    size: 99299066
+path: https://github.com/zzunwoooo/chacademi_Result/releases/download/santa-launcher-1.0.0/SantaWorkshop-setup-1.0.0.exe
+sha512: XVf0hdIzl7ViiRBwR8dWZWTP/ddLmOr1gb16TiAWkUZBMfh2iPPfiMTYfUMB0UOer+kb08V/+d3Y1tceZchWDQ==
+releaseDate: '2026-12-13T09:23:28.551Z'

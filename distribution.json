@@ -1,11 +1,11 @@
 {
    "servers" : [
       {
-         "address" : "211.53.196.231:25840",
+         "address" : "211.53.196.231:25850",
          "autoconnect" : true,
-         "description" : "케쿠의 놀이터 (Minecraft 1.21.4 Fabric)",
+         "description" : "연주아 산타공방 (Minecraft 1.21.4 Fabric)",
          "icon" : "https://github.com/mchdistro/zzunwoo/raw/main/server-icon.png",
-         "id" : "endrun-1.21.4",
+         "id" : "santa-1.21.4",
          "javaOptions" : {
             "platformOptions" : [
                {
@@ -249,35 +249,9 @@
             },
             {
                "artifact" : {
-                  "MD5" : "0d61ec8ced9a958682bc394f788f08b8",
-                  "size" : 164676,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/endrun-launcher-distro/mods/dragonhc-ui-0.6.2+mc1.21.4.jar"
-               },
-               "id" : "com.dragonhc:dragonhc-ui:0.6.2+mc1.21.4@jar",
-               "name" : "엔더런 UI",
-               "required" : {
-                  "value" : true
-               },
-               "type" : "FabricMod"
-            },
-            {
-               "artifact" : {
-                  "MD5" : "4298800d4a528daa4df8135b1a37721d",
-                  "size" : 202859,
-                  "url" : "https://cdn.modrinth.com/data/gedNE4y2/versions/ZTeZ33xQ/player-animation-lib-fabric-2.0.5%2B1.21.4.jar"
-               },
-               "id" : "org.modrinth:playeranimator:2.0.5+1.21.4@jar",
-               "name" : "Player Animator",
-               "required" : {
-                  "value" : true
-               },
-               "type" : "FabricMod"
-            },
-            {
-               "artifact" : {
                   "path" : "options.txt",
-                  "size" : 5179,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/endrun-launcher-distro/files/options.txt"
+                  "size" : 5150,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/santa-launcher-distro/files/options.txt"
                },
                "id" : "options.txt",
                "name" : "options.txt",
@@ -286,8 +260,8 @@
             {
                "artifact" : {
                   "path" : "servers.dat",
-                  "size" : 93,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/endrun-launcher-distro/files/servers.dat"
+                  "size" : 96,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/santa-launcher-distro/files/servers.dat"
                },
                "id" : "servers.dat",
                "name" : "servers.dat",
@@ -297,7 +271,7 @@
                "artifact" : {
                   "path" : "config/iris.properties",
                   "size" : 312,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/endrun-launcher-distro/files/config/iris.properties"
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/santa-launcher-distro/files/config/iris.properties"
                },
                "id" : "iris.properties",
                "name" : "iris.properties",
@@ -307,25 +281,14 @@
                "artifact" : {
                   "path" : "shaderpacks/ComplementaryUnbound_r5.5.1.zip.txt",
                   "size" : 278,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/endrun-launcher-distro/files/shaderpacks/ComplementaryUnbound_r5.5.1.zip.txt"
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/santa-launcher-distro/files/shaderpacks/ComplementaryUnbound_r5.5.1.zip.txt"
                },
                "id" : "ComplementaryUnbound_r5.5.1.zip.txt",
                "name" : "ComplementaryUnbound_r5.5.1.zip.txt",
                "type" : "File"
-            },
-            {
-               "artifact" : {
-                  "MD5" : "be31415fc8364ec77dda6d413b821677",
-                  "path" : "resourcepacks/ginko_fantasy_gui.zip",
-                  "size" : 1015334,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/endrun-launcher-distro/files/resourcepacks/ginko_fantasy_gui.zip"
-               },
-               "id" : "ginko_fantasy_gui.zip",
-               "name" : "Ginko Fantasy GUI",
-               "type" : "File"
             }
          ],
-         "name" : "케쿠의 놀이터",
+         "name" : "연주아 산타공방",
          "version" : "1.0.0"
       }
    ],
