@@ -1,8 +1,8 @@
 {
-  "name": "endrun-launcher",
-  "version": "1.0.2",
-  "productName": "EnderRun",
-  "description": "케쿠의 놀이터 런처",
+  "name": "santa-launcher",
+  "version": "1.0.0",
+  "productName": "SantaWorkshop",
+  "description": "연주아 산타공방 런처",
   "author": "gotiger (https://github.com/mchlauncher/)",
   "license": "UNLICENSED",
   "homepage": "https://github.com/zzunwoooo/chacademi_Result",
