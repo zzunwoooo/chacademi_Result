@@ -175,6 +175,32 @@
             },
             {
                "artifact" : {
+                  "MD5" : "0a699de3d7d3314b1d7362c6224a8bc0",
+                  "size" : 8344584,
+                  "url" : "https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar"
+               },
+               "id" : "org.modrinth:fabric-language-kotlin:1.14.4@jar",
+               "name" : "Fabric Language Kotlin",
+               "required" : {
+                  "value" : true
+               },
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "2c5d1f0fab3733d144edde3790b741ea",
+                  "size" : 58005,
+                  "url" : "https://cdn.modrinth.com/data/KtwO5TWA/versions/xahR8GQO/no-fog-perfected-26.3-fabric-1.1.1.jar"
+               },
+               "id" : "org.modrinth:no-fog-perfected:1.1.1@jar",
+               "name" : "No Fog Perfected",
+               "required" : {
+                  "value" : true
+               },
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
                   "MD5" : "6ced2eda80d7f023247ba4104544ef85",
                   "size" : 15762969,
                   "url" : "https://cdn.modrinth.com/data/Nv2fQJo5/versions/7c5mnPyr/replaymod-26.3-2.6.28.jar"

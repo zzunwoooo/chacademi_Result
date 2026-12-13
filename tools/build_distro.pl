@@ -24,6 +24,8 @@ for my $m (['org.modrinth:fabric-api:0.169.0@jar','Fabric API','cache/fabric-api
            ['org.modrinth:sodium:0.9.4@jar','Sodium','cache/sodium-fabric-0.9.4-mc26.3.jar',$R.'AANobbMI/versions/WpLMZKBh/sodium-fabric-0.9.4%2Bmc26.3.jar'],
            ['org.modrinth:iris:1.12.3@jar','Iris','cache/iris-fabric-1.12.3-mc26.3.jar',$R.'YL57xq9U/versions/fvZhQOqk/iris-fabric-1.12.3%2Bmc26.3.jar'],
            ['org.modrinth:bobby:5.2.16@jar','Bobby','cache/bobby-5.2.16-mc26.3.jar',$R.'M08ruV16/versions/J7YnfCss/bobby-5.2.16%2Bmc26.3.jar'],
+           ['org.modrinth:fabric-language-kotlin:1.14.4@jar','Fabric Language Kotlin','cache/fabric-language-kotlin-1.14.4-kotlin.2.5.0.jar',$R.'Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar'],
+           ['org.modrinth:no-fog-perfected:1.1.1@jar','No Fog Perfected','cache/no-fog-perfected-26.3-fabric-1.1.1.jar',$R.'KtwO5TWA/versions/xahR8GQO/no-fog-perfected-26.3-fabric-1.1.1.jar'],
            ['org.modrinth:replaymod:2.6.28@jar','Replay Mod','cache/replaymod-26.3-2.6.28.jar',$R.'Nv2fQJo5/versions/7c5mnPyr/replaymod-26.3-2.6.28.jar']) {
     push @mods, { id=>$m->[0], name=>$m->[1], type=>'FabricMod', required=>{value=>JSON::PP::true}, artifact=>art($m->[2],$m->[3]) };
 }
