@@ -1,0 +1,8 @@
+version: 1.0.0
+files:
+  - url: https://github.com/zzunwoooo/chacademi_Result/releases/download/zsurvival-launcher-1.0.0/ZSurvival-Launcher-setup-1.0.0.exe
+    sha512: TQFSl0HKUHqlDKZn0vvwMgSKyULK1+LJ5XxB/7cT1Oay0PYGM8PcXG3mDp3yT3zJgfiemmEsGzuW6bXpjjnWAQ==
+    size: 104669382
+path: https://github.com/zzunwoooo/chacademi_Result/releases/download/zsurvival-launcher-1.0.0/ZSurvival-Launcher-setup-1.0.0.exe
+sha512: TQFSl0HKUHqlDKZn0vvwMgSKyULK1+LJ5XxB/7cT1Oay0PYGM8PcXG3mDp3yT3zJgfiemmEsGzuW6bXpjjnWAQ==
+releaseDate: '2026-12-13T07:41:35.135Z'
