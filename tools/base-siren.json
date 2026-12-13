@@ -1,0 +1,385 @@
+{
+   "rss" : "",
+   "servers" : [
+      {
+         "address" : "211.53.196.231:25830",
+         "autoconnect" : true,
+         "description" : "Minecraft 1.21.11 (Fabric)",
+         "icon" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/server-icon.png",
+         "id" : "build-1.21.4",
+         "javaOptions" : {
+            "platformOptions" : [
+               {
+                  "architecture" : "x64",
+                  "distribution" : "TEMURIN",
+                  "platform" : "win32"
+               }
+            ],
+            "ram" : {
+               "minimum" : 4096,
+               "recommended" : 8192
+            },
+            "suggestedMajor" : 21,
+            "supported" : "=>21"
+         },
+         "mainServer" : true,
+         "minecraftVersion" : "1.21.11",
+         "modules" : [
+            {
+               "artifact" : {
+                  "MD5" : "56c00fa22e0452e8567be1feae73c3b9",
+                  "SHA256" : "ea300b841949a290641db8c137e3da205462a089a7472d8f1657179fd23bcf4a",
+                  "size" : 1944518,
+                  "url" : "https://maven.fabricmc.net/net/fabricmc/fabric-loader/0.18.4/fabric-loader-0.18.4.jar"
+               },
+               "id" : "net.fabricmc:fabric-loader:0.18.4",
+               "name" : "Fabric Loader",
+               "subModules" : [
+                  {
+                     "artifact" : {
+                        "MD5" : "3b9868a1c9f02eb55f51223250c90a06",
+                        "SHA256" : "962b46a03bb768aef96e2e97d536cbac4d869709deb2f9ee194baa40efa9b3a3",
+                        "size" : 2910,
+                        "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/fabric/fabric-loader-0.18.4-1.21.11.json"
+                     },
+                     "id" : "fabric-loader-0.18.4-1.21.11",
+                     "name" : "Official Fabric profile",
+                     "type" : "VersionManifest"
+                  },
+                  {
+                     "artifact" : {
+                        "MD5" : "6d1dd0482c03a6dc1807d9d004456021",
+                        "SHA256" : "03d99a74ad1ee5c71334ef67437f4ef4fe3488caa7c96d8645abc73c8e2017d4",
+                        "size" : 126122,
+                        "url" : "https://maven.fabricmc.net/org/ow2/asm/asm/9.9/asm-9.9.jar"
+                     },
+                     "id" : "org.ow2.asm:asm:9.9",
+                     "name" : "asm",
+                     "type" : "Library"
+                  },
+                  {
+                     "artifact" : {
+                        "MD5" : "f07383cfbd50f097558341a03b8871e1",
+                        "SHA256" : "6a15d28e8bd29ba4fd5bca4baf9b50e8fba2d7b51fbf78cfa0c875a7214c678b",
+                        "size" : 35149,
+                        "url" : "https://maven.fabricmc.net/org/ow2/asm/asm-analysis/9.9/asm-analysis-9.9.jar"
+                     },
+                     "id" : "org.ow2.asm:asm-analysis:9.9",
+                     "name" : "asm-analysis",
+                     "type" : "Library"
+                  },
+                  {
+                     "artifact" : {
+                        "MD5" : "8103b3de8f48fb4c7f97efdaa46ce809",
+                        "SHA256" : "db2f6f26150bbe7c126606b4a1151836bcc22a1e05a423b3585698bece995ff8",
+                        "size" : 74348,
+                        "url" : "https://maven.fabricmc.net/org/ow2/asm/asm-commons/9.9/asm-commons-9.9.jar"
+                     },
+                     "id" : "org.ow2.asm:asm-commons:9.9",
+                     "name" : "asm-commons",
+                     "type" : "Library"
+                  },
+                  {
+                     "artifact" : {
+                        "MD5" : "912eeaba1a63d574ffc66c651c7c6725",
+                        "SHA256" : "42178f3775c9c63f9e5e1446747d29b4eca4d91bd6e75e5c43cfa372a47d38c6",
+                        "size" : 51947,
+                        "url" : "https://maven.fabricmc.net/org/ow2/asm/asm-tree/9.9/asm-tree-9.9.jar"
+                     },
+                     "id" : "org.ow2.asm:asm-tree:9.9",
+                     "name" : "asm-tree",
+                     "type" : "Library"
+                  },
+                  {
+                     "artifact" : {
+                        "MD5" : "ef5e90e736cd09bc407c1d46a3faba0f",
+                        "SHA256" : "3842e13cfe324ee9ab7cdc4914be9943541ead397c17e26daf0b8a755bede717",
+                        "size" : 94565,
+                        "url" : "https://maven.fabricmc.net/org/ow2/asm/asm-util/9.9/asm-util-9.9.jar"
+                     },
+                     "id" : "org.ow2.asm:asm-util:9.9",
+                     "name" : "asm-util",
+                     "type" : "Library"
+                  },
+                  {
+                     "artifact" : {
+                        "MD5" : "d27dcb910788a0bd4bea72942a714093",
+                        "SHA256" : "e7889fcd185e4199052dcbcf0fe2128581cbf8630aea7feb37429667b1ba49a9",
+                        "size" : 1505269,
+                        "url" : "https://maven.fabricmc.net/net/fabricmc/sponge-mixin/0.17.0+mixin.0.8.7/sponge-mixin-0.17.0+mixin.0.8.7.jar"
+                     },
+                     "id" : "net.fabricmc:sponge-mixin:0.17.0+mixin.0.8.7",
+                     "name" : "sponge-mixin",
+                     "type" : "Library"
+                  },
+                  {
+                     "artifact" : {
+                        "MD5" : null,
+                        "SHA256" : null,
+                        "size" : null,
+                        "url" : "https://maven.fabricmc.net/net/fabricmc/intermediary/1.21.11/intermediary-1.21.11.jar"
+                     },
+                     "id" : "net.fabricmc:intermediary:1.21.11",
+                     "name" : "intermediary",
+                     "type" : "Library"
+                  }
+               ],
+               "type" : "Fabric"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "aafe45adf49d5888efb061928c5449cc",
+                  "SHA256" : "eebb1e42305d918342617edd4d333352ff91a6ca222c7b8acbee4b02a2e3ee51",
+                  "size" : 716367,
+                  "url" : "https://cdn.modrinth.com/data/qyulnpBL/versions/XVQhHGk3/koreanpatch-fabric-1.9.6%2Bmc1.21.11.jar"
+               },
+               "id" : "org.modrinth:koreanpatch:1.9.6+mc1.21.11@jar",
+               "name" : "mods/koreanpatch-1.9.6+mc1.21.11.jar",
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "d16a96ba9b0797054a012cfb1f5fd6a8",
+                  "SHA256" : "bdff7fd7e220085cfad2ff9b1f40dde6534ae0b96cf378f97a374bc54cb9ed0f",
+                  "size" : 2426039,
+                  "url" : "https://cdn.modrinth.com/data/P7dR8mSH/versions/6qAuTtLR/fabric-api-0.141.6%2B1.21.11.jar"
+               },
+               "id" : "org.modrinth:fabric-api:0.141.6+1.21.11@jar",
+               "name" : "mods/fabric-api-0.141.6+1.21.11.jar",
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "ecb9537a4d3ad512c602b36e32399baa",
+                  "SHA256" : "5b6b5124c74407ffe4945f8da61491731cbf697f0bba4b14257e0ff977dac087",
+                  "size" : 2807718,
+                  "url" : "https://cdn.modrinth.com/data/YL57xq9U/versions/ka9PDlsN/iris-fabric-1.10.8%2Bmc1.21.11.jar"
+               },
+               "id" : "org.modrinth:iris:1.10.8+mc1.21.11@jar",
+               "name" : "mods/iris-1.10.8+mc1.21.11.jar",
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "f2422b7d7a0635b6594a661717965fb3",
+                  "SHA256" : "fd2619eff5da6b9ba6304b8b72ac3fe132c30e0bd5d675e4581eda417a272f5d",
+                  "size" : 1909150,
+                  "url" : "https://cdn.modrinth.com/data/AANobbMI/versions/rkdTcxoT/sodium-fabric-0.8.14%2Bmc1.21.11.jar"
+               },
+               "id" : "org.modrinth:sodium:0.8.14+mc1.21.11@jar",
+               "name" : "mods/sodium-0.8.14+mc1.21.11.jar",
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "d0011d547cfb5428b25071a2b518a776",
+                  "SHA256" : "1d4d4e86fb20bd0b078fcc518f4641d21985cc8bfaefa6dd49cfa1beff52ac83",
+                  "size" : 997125,
+                  "url" : "https://cdn.modrinth.com/data/1IjD5062/versions/mX1iknM1/continuity-3.0.1-beta.1%2B1.21.11.jar"
+               },
+               "id" : "org.modrinth:continuity:3.0.1-beta.1+1.21.11@jar",
+               "name" : "mods/continuity-3.0.1-beta.1+1.21.11.jar",
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "3e86bb71f184223e2d0ff1f6a32b46b2",
+                  "SHA256" : "2164c96b93110b237b2eb14bbc06e0d7743908505cfb14eb77f8166ad039013d",
+                  "size" : 5111,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/mods/chacademi-axiom-me-dye-compat-1.1.0.jar"
+               },
+               "id" : "kr.chacademi.build:chacademi-axiom-me-dye-compat:1.1.0@jar",
+               "name" : "mods/chacademi-axiom-me-dye-compat-1.1.0.jar",
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "2bb955120079f2272f9da51b74482c1f",
+                  "SHA256" : "df9854e8b50a51ec776b7f995e6d92e0d63b09c30d5e54e55e0cefbe48160aed",
+                  "size" : 25109,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/mods/linring-opt-0.2.0.jar"
+               },
+               "id" : "kr.chacademi.build:linring-opt:0.2.0@jar",
+               "name" : "mods/linring-opt-0.2.0.jar",
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "dafcb017360859db7e83273a91e181f7",
+                  "SHA256" : "52ed8adc6a45765fbb81a9185bc3af437d270d68224ae6bf01c4921eb4cdd1c1",
+                  "size" : 11213299,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/mods/linring-ui-0.36.0.jar"
+               },
+               "id" : "kr.chacademi.build:linring-ui:0.36.0@jar",
+               "name" : "mods/linring-ui-0.36.0.jar",
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "cf5cf118d13f2b7416435e238133c005",
+                  "SHA256" : "3b8bc2899b44e6b17e199345298602bdf8865f834b22e09bdab1990cf3a547c1",
+                  "size" : 2020505,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/mods/linring-zombie-0.3.1.jar"
+               },
+               "id" : "kr.chacademi.build:linring-zombie:0.3.1@jar",
+               "name" : "mods/linring-zombie-0.3.1.jar",
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "94fcdb003126fb45f25d80d7ef8b0e1a",
+                  "SHA256" : "8ffb540ef8d747f01cb2573a33555cc1e959f7a2fb117d30a2c821582627f4b4",
+                  "size" : 47207446,
+                  "url" : "https://cdn.modrinth.com/data/N6n5dqoA/versions/Q2kpeC5q/Axiom-6.1.5-for-MC1.21.11.jar"
+               },
+               "id" : "com.moulberry:axiom:6.1.5@jar",
+               "name" : "mods/Axiom-6.1.5-for-MC1.21.11.jar",
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "576ef06da170458879f3a03e685d487a",
+                  "SHA256" : "61d133b24b6a92e46a3d7df791bb2ff163bbba10eed59df979b9bd727c24fbaf",
+                  "path" : "shaderpacks/ComplementaryUnbound_r5.5.1.zip",
+                  "size" : 456332,
+                  "url" : "https://github.com/zzunwoooo/chacademi-launcher/releases/download/v0.1.0/ComplementaryUnbound_r5.5.1.zip"
+               },
+               "id" : "shaderpacks/ComplementaryUnbound_r5.5.1.zip",
+               "name" : "shaderpacks/ComplementaryUnbound_r5.5.1.zip",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "670592b1394f12ab96d8432f14ac8dd9",
+                  "SHA256" : "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb",
+                  "path" : "config/iris-excluded.json",
+                  "size" : 31,
+                  "url" : "https://github.com/zzunwoooo/chacademi-launcher/releases/download/v0.1.0/iris-excluded.json"
+               },
+               "id" : "config/iris-excluded.json",
+               "name" : "config/iris-excluded.json",
+               "type" : "File",
+               "updatePolicy" : "seed"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "6b0a86937c994275598923efaece6077",
+                  "SHA256" : "d1b0050b3955f6823a7a42d88896dc71d1935260789b4b39334dab19be2da584",
+                  "path" : "config/iris.properties",
+                  "size" : 312,
+                  "url" : "https://github.com/zzunwoooo/chacademi-launcher/releases/download/v0.1.22/iris.properties"
+               },
+               "id" : "config/iris.properties",
+               "name" : "config/iris.properties",
+               "type" : "File",
+               "updatePolicy" : "seed"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "db57d63145cae2aa9d67e8b160151008",
+                  "SHA256" : "0b9f2cbe0343ff078bc1966257f6e30d5ef1a13b77e1ef4e19762d1dd4671dcc",
+                  "path" : "config/koreanpatch.json5",
+                  "size" : 1513,
+                  "url" : "https://github.com/zzunwoooo/chacademi-launcher/releases/download/v0.1.0/koreanpatch.json5"
+               },
+               "id" : "config/koreanpatch.json5",
+               "name" : "config/koreanpatch.json5",
+               "type" : "File",
+               "updatePolicy" : "seed"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "a5b6a84e034d60be869ae33f2dba4e2b",
+                  "SHA256" : "b627c4456e6fa0bc4b5f85e2f1cd949faedae3cb9afdaf2a5f52e6f3b6ae1f01",
+                  "path" : "config/sodium-mixins.properties",
+                  "size" : 258,
+                  "url" : "https://github.com/zzunwoooo/chacademi-launcher/releases/download/v0.1.0/sodium-mixins.properties"
+               },
+               "id" : "config/sodium-mixins.properties",
+               "name" : "config/sodium-mixins.properties",
+               "type" : "File",
+               "updatePolicy" : "seed"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "aa01ef19d7217fbb88ed03f737384c66",
+                  "SHA256" : "00c7dd465e12693baeb0f9844848eb087f627d98827df51111b080af462d7d73",
+                  "path" : "config/sodium-options.json",
+                  "size" : 685,
+                  "url" : "https://github.com/zzunwoooo/chacademi-launcher/releases/download/v0.1.0/sodium-options.json"
+               },
+               "id" : "config/sodium-options.json",
+               "name" : "config/sodium-options.json",
+               "type" : "File",
+               "updatePolicy" : "seed"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "61b5a3410a9f503b4d90371770a53732",
+                  "SHA256" : "931b52d3fd50e4a7aee5a8ea3484b4b1176e084d5bc1e474ff45e68b68147674",
+                  "path" : "shaderpacks/ComplementaryUnbound_r5.5.1.zip.txt",
+                  "size" : 417,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/files/ComplementaryUnbound_r5.5.1-931b52d3fd50.zip.txt"
+               },
+               "id" : "shaderpacks/ComplementaryUnbound_r5.5.1.zip.txt",
+               "name" : "shaderpacks/ComplementaryUnbound_r5.5.1.zip.txt",
+               "type" : "File",
+               "updatePolicy" : "seed"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "b37769b9aabf51b22c6855d76832272b",
+                  "SHA256" : "04a374aacf2c49267c3f82132a74f2593a17bb1142d00241b6c726e8a34f072f",
+                  "path" : "options.txt",
+                  "size" : 11,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/files/options.txt"
+               },
+               "id" : "options.txt",
+               "name" : "options.txt",
+               "type" : "File",
+               "updatePolicy" : "seed"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "b5bd312b7f6b1365f272efcfbb9873d5",
+                  "SHA256" : "ac6af0d10e53b7c298d2fd6ca15a3f03a65f0f40f5724b428f9244a7c4967594",
+                  "path" : "resourcepacks/chacademia-integrated-20261023.zip",
+                  "size" : 87539256,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/pack/linring-ac6af0d10e53.zip"
+               },
+               "id" : "chacademia-integrated-20261023.zip",
+               "name" : "resourcepacks/chacademia-integrated-20261023.zip",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "b1a3abe95ffd3f2b66aa60909b51ba41",
+                  "SHA256" : "e2173884474ae7ea3625d365d13cc2c24ddabdacf61ec636a0a5457d7a9aaca2",
+                  "path" : "resourcepacks/Yuushya_0.20.0_1.21.11.zip",
+                  "size" : 9462004,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/pack/yuushya-0.20.0-1.21.11-e2173884474a.zip"
+               },
+               "id" : "resourcepacks/Yuushya_0.20.0_1.21.11.zip",
+               "name" : "resourcepacks/Yuushya_0.20.0_1.21.11.zip",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "8a283d284e6ff18f91bf4c2864d5c597",
+                  "SHA256" : "7be16eba453b073c73918c284261a66d3232482eddd50d7c54fef96643368138",
+                  "path" : "config/magiccodex/launcher/client-defaults.json",
+                  "size" : 1311,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/files/client-defaults-7be16eba453b.json"
+               },
+               "id" : "config/magiccodex/launcher/client-defaults.json",
+               "name" : "config/magiccodex/launcher/client-defaults.json",
+               "type" : "File",
+               "updatePolicy" : "managed"
+            }
+         ],
+         "name" : "사이렌 : 세상의 마지막 경고",
+         "version" : "1.1.0"
+      }
+   ],
+   "version" : "1.0.0"
+}

@@ -2,11 +2,11 @@
    "rss" : "",
    "servers" : [
       {
-         "address" : "211.53.196.231:25830",
+         "address" : "211.53.196.235:25870",
          "autoconnect" : true,
-         "description" : "Minecraft 1.21.11 (Fabric)",
-         "icon" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/server-icon.png",
-         "id" : "build-1.21.4",
+         "description" : "Minecraft 1.21.11 (Fabric) Â· ì¿¼í°ë·° ì¢ë¹ ìë°ì´ë²",
+         "icon" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/zomboid-launcher-distro/server-icon.png",
+         "id" : "zsurvival-1.21.11",
          "javaOptions" : {
             "platformOptions" : [
                {
@@ -183,57 +183,13 @@
             },
             {
                "artifact" : {
-                  "MD5" : "3e86bb71f184223e2d0ff1f6a32b46b2",
-                  "SHA256" : "2164c96b93110b237b2eb14bbc06e0d7743908505cfb14eb77f8166ad039013d",
-                  "size" : 5111,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/mods/chacademi-axiom-me-dye-compat-1.1.0.jar"
+                  "MD5" : "cc9065aa8c0351552c7634665587076b",
+                  "SHA256" : "8bdd191c0e81d6e8f3001d3b3d8351b04965d6d2c3716be325f0dff1d2b59844",
+                  "size" : 1489908,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/zomboid-launcher-distro/mods/zsurvival-client-0.9.0.jar"
                },
-               "id" : "kr.chacademi.build:chacademi-axiom-me-dye-compat:1.1.0@jar",
-               "name" : "mods/chacademi-axiom-me-dye-compat-1.1.0.jar",
-               "type" : "FabricMod"
-            },
-            {
-               "artifact" : {
-                  "MD5" : "2bb955120079f2272f9da51b74482c1f",
-                  "SHA256" : "df9854e8b50a51ec776b7f995e6d92e0d63b09c30d5e54e55e0cefbe48160aed",
-                  "size" : 25109,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/mods/linring-opt-0.2.0.jar"
-               },
-               "id" : "kr.chacademi.build:linring-opt:0.2.0@jar",
-               "name" : "mods/linring-opt-0.2.0.jar",
-               "type" : "FabricMod"
-            },
-            {
-               "artifact" : {
-                  "MD5" : "dafcb017360859db7e83273a91e181f7",
-                  "SHA256" : "52ed8adc6a45765fbb81a9185bc3af437d270d68224ae6bf01c4921eb4cdd1c1",
-                  "size" : 11213299,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/mods/linring-ui-0.36.0.jar"
-               },
-               "id" : "kr.chacademi.build:linring-ui:0.36.0@jar",
-               "name" : "mods/linring-ui-0.36.0.jar",
-               "type" : "FabricMod"
-            },
-            {
-               "artifact" : {
-                  "MD5" : "cf5cf118d13f2b7416435e238133c005",
-                  "SHA256" : "3b8bc2899b44e6b17e199345298602bdf8865f834b22e09bdab1990cf3a547c1",
-                  "size" : 2020505,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/mods/linring-zombie-0.3.1.jar"
-               },
-               "id" : "kr.chacademi.build:linring-zombie:0.3.1@jar",
-               "name" : "mods/linring-zombie-0.3.1.jar",
-               "type" : "FabricMod"
-            },
-            {
-               "artifact" : {
-                  "MD5" : "94fcdb003126fb45f25d80d7ef8b0e1a",
-                  "SHA256" : "8ffb540ef8d747f01cb2573a33555cc1e959f7a2fb117d30a2c821582627f4b4",
-                  "size" : 47207446,
-                  "url" : "https://cdn.modrinth.com/data/N6n5dqoA/versions/Q2kpeC5q/Axiom-6.1.5-for-MC1.21.11.jar"
-               },
-               "id" : "com.moulberry:axiom:6.1.5@jar",
-               "name" : "mods/Axiom-6.1.5-for-MC1.21.11.jar",
+               "id" : "kr.dabi.zsurvival:zsurvival-client:0.9.0@jar",
+               "name" : "mods/zsurvival-client-0.9.0.jar",
                "type" : "FabricMod"
             },
             {
@@ -315,24 +271,11 @@
             },
             {
                "artifact" : {
-                  "MD5" : "61b5a3410a9f503b4d90371770a53732",
-                  "SHA256" : "931b52d3fd50e4a7aee5a8ea3484b4b1176e084d5bc1e474ff45e68b68147674",
-                  "path" : "shaderpacks/ComplementaryUnbound_r5.5.1.zip.txt",
-                  "size" : 417,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/files/ComplementaryUnbound_r5.5.1-931b52d3fd50.zip.txt"
-               },
-               "id" : "shaderpacks/ComplementaryUnbound_r5.5.1.zip.txt",
-               "name" : "shaderpacks/ComplementaryUnbound_r5.5.1.zip.txt",
-               "type" : "File",
-               "updatePolicy" : "seed"
-            },
-            {
-               "artifact" : {
                   "MD5" : "b37769b9aabf51b22c6855d76832272b",
                   "SHA256" : "04a374aacf2c49267c3f82132a74f2593a17bb1142d00241b6c726e8a34f072f",
                   "path" : "options.txt",
                   "size" : 11,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/files/options.txt"
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/zomboid-launcher-distro/files/h/options-04a374aacf2c.txt"
                },
                "id" : "options.txt",
                "name" : "options.txt",
@@ -341,35 +284,24 @@
             },
             {
                "artifact" : {
-                  "MD5" : "b5bd312b7f6b1365f272efcfbb9873d5",
-                  "SHA256" : "ac6af0d10e53b7c298d2fd6ca15a3f03a65f0f40f5724b428f9244a7c4967594",
-                  "path" : "resourcepacks/chacademia-integrated-20261023.zip",
-                  "size" : 87539256,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/pack/linring-ac6af0d10e53.zip"
+                  "MD5" : "61b5a3410a9f503b4d90371770a53732",
+                  "SHA256" : "931b52d3fd50e4a7aee5a8ea3484b4b1176e084d5bc1e474ff45e68b68147674",
+                  "path" : "shaderpacks/ComplementaryUnbound_r5.5.1.zip.txt",
+                  "size" : 417,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/zomboid-launcher-distro/files/h/ComplementaryUnbound_r5.5.1.zip-931b52d3fd50.txt"
                },
-               "id" : "chacademia-integrated-20261023.zip",
-               "name" : "resourcepacks/chacademia-integrated-20261023.zip",
-               "type" : "File"
+               "id" : "shaderpacks/ComplementaryUnbound_r5.5.1.zip.txt",
+               "name" : "shaderpacks/ComplementaryUnbound_r5.5.1.zip.txt",
+               "type" : "File",
+               "updatePolicy" : "seed"
             },
             {
                "artifact" : {
-                  "MD5" : "b1a3abe95ffd3f2b66aa60909b51ba41",
-                  "SHA256" : "e2173884474ae7ea3625d365d13cc2c24ddabdacf61ec636a0a5457d7a9aaca2",
-                  "path" : "resourcepacks/Yuushya_0.20.0_1.21.11.zip",
-                  "size" : 9462004,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/pack/yuushya-0.20.0-1.21.11-e2173884474a.zip"
-               },
-               "id" : "resourcepacks/Yuushya_0.20.0_1.21.11.zip",
-               "name" : "resourcepacks/Yuushya_0.20.0_1.21.11.zip",
-               "type" : "File"
-            },
-            {
-               "artifact" : {
-                  "MD5" : "8a283d284e6ff18f91bf4c2864d5c597",
-                  "SHA256" : "7be16eba453b073c73918c284261a66d3232482eddd50d7c54fef96643368138",
+                  "MD5" : "934e123c9b081b930dcb379282101757",
+                  "SHA256" : "e5c974db959c383aa9d50fe13ef7c6a2275140d4e4f96bd9f3d585b9ab908234",
                   "path" : "config/magiccodex/launcher/client-defaults.json",
-                  "size" : 1311,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/files/client-defaults-7be16eba453b.json"
+                  "size" : 1025,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/zomboid-launcher-distro/files/h/client-defaults-e5c974db959c.json"
                },
                "id" : "config/magiccodex/launcher/client-defaults.json",
                "name" : "config/magiccodex/launcher/client-defaults.json",
@@ -377,8 +309,8 @@
                "updatePolicy" : "managed"
             }
          ],
-         "name" : "사이렌 : 세상의 마지막 경고",
-         "version" : "1.1.0"
+         "name" : "ë¤ë¹ ì¢ë¹ ìë°ì´ë²",
+         "version" : "1.0.0"
       }
    ],
    "version" : "1.0.0"
