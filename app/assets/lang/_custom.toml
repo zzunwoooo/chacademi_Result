@@ -1,5 +1,5 @@
 [ejs.app]
-title = "사이렌 : 세상의 마지막 경고"
+title = "다비 좀비 서바이벌"
 [ejs.landing]
 mediaGitHubURL = "#"
 mediaXURL = "#"
@@ -10,6 +10,6 @@ mediaDiscordURL = "#"
 sourceGithubLink = "https://github.com/zzunwoooo/chacademi_Result/tree/claude/rinko-launcher"
 supportLink = "#"
 [ejs.welcome]
-welcomeHeader = "사이렌 : 세상의 마지막 경고"
+welcomeHeader = "다비 좀비 서바이벌"
 welcomeDescription = ""
 welcomeDescCTA = ""

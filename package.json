@@ -1,8 +1,8 @@
 {
-  "name": "build-temp-launcher",
-  "version": "1.0.5",
-  "productName": "사이렌 세상의 마지막 경고",
-  "description": "사이렌 : 세상의 마지막 경고 마인크래프트 1.21.4 런처",
+  "name": "zsurvival-launcher",
+  "version": "1.0.0",
+  "productName": "다비 좀비 서바이벌",
+  "description": "다비 좀비 서바이벌 마인크래프트 1.21.11 런처",
   "author": "Daniel Scalzi (https://github.com/dscalzi/)",
   "license": "UNLICENSED",
   "homepage": "https://github.com/zzunwoooo/chacademi_Result/tree/claude/build-launcher",
