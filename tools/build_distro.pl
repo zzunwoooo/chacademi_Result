@@ -27,7 +27,8 @@ for my $m (['org.modrinth:fabric-api:0.169.0@jar','Fabric API','cache/fabric-api
            ['org.modrinth:fabric-language-kotlin:1.14.4@jar','Fabric Language Kotlin','cache/fabric-language-kotlin-1.14.4-kotlin.2.5.0.jar',$R.'Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar'],
            ['org.modrinth:no-fog-perfected:1.1.1@jar','No Fog Perfected','cache/no-fog-perfected-26.3-fabric-1.1.1.jar',$R.'KtwO5TWA/versions/xahR8GQO/no-fog-perfected-26.3-fabric-1.1.1.jar'],
            ['org.modrinth:replaymod:2.6.28@jar','Replay Mod','cache/replaymod-26.3-2.6.28.jar',$R.'Nv2fQJo5/versions/7c5mnPyr/replaymod-26.3-2.6.28.jar']) {
-    push @mods, { id=>$m->[0], name=>$m->[1], type=>'FabricMod', required=>{value=>JSON::PP::true}, artifact=>art($m->[2],$m->[3]) };
+    my $opt = $m->[0] =~ /no-fog-perfected/;   # 12/13 오너: 런처에서 켜고 끌 수 있게 (기본 켜짐)
+    push @mods, { id=>$m->[0], name=>$m->[1], type=>'FabricMod', required=>($opt ? {value=>JSON::PP::false, def=>JSON::PP::true} : {value=>JSON::PP::true}), artifact=>art($m->[2],$m->[3]) };
 }
 my ($bm) = map { basename($_) } glob("$ROOT/mods/build-mini-*.jar"); my ($bv) = $bm =~ /build-mini-(.+)\.jar/;
 push @mods, { id=>"com.geoncon:build-mini:$bv\@jar", name=>'건축 콘테스트', type=>'FabricMod', required=>{value=>JSON::PP::true}, artifact=>own("mods/$bm") };

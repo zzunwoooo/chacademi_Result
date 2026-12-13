@@ -195,7 +195,8 @@
                "id" : "org.modrinth:no-fog-perfected:1.1.1@jar",
                "name" : "No Fog Perfected",
                "required" : {
-                  "value" : true
+                  "def" : true,
+                  "value" : false
                },
                "type" : "FabricMod"
             },
