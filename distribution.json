@@ -270,7 +270,7 @@
             {
                "artifact" : {
                   "path" : "config/iris.properties",
-                  "size" : 312,
+                  "size" : 303,
                   "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/santa-launcher-distro/files/config/iris.properties"
                },
                "id" : "iris.properties",
