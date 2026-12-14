@@ -183,13 +183,13 @@
         },
         {
           "artifact" : {
-            "MD5" : null,
+            "MD5" : "3d4f0007631e9dd8fb738419985fec8a",
             "SHA256" : "db0142aa691e52449f75a8e122ab16a40e84209df18bfa740d3d36e7b66a77ca",
-            "size" : 0,
+            "size" : 6551539,
             "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/zomboid-launcher-distro/mods/zsurvival-client-0.12.0.jar"
           },
           "id" : "kr.dabi.zsurvival:zsurvival-client:0.12.0@jar",
-          "name" : "mods/zsurvival-client-0.11.0.jar",
+          "name" : "mods/zsurvival-client-0.12.0.jar",
           "type" : "FabricMod"
         },
         {
