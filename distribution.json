@@ -183,13 +183,13 @@
             },
             {
                "artifact" : {
-                  "MD5" : "4757ee573d352fb2c3b2a81ced2247c4",
-                  "SHA256" : "133efd9e8a3441fc32caa77f7a8038945450a90636ae3579e5012daccba3684b",
-                  "size" : 4421468,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/zomboid-launcher-distro/mods/zsurvival-client-0.10.2.jar"
+                  "MD5" : "913e734356367e6d84c44a4ca1086a25",
+                  "SHA256" : "db0142aa691e52449f75a8e122ab16a40e84209df18bfa740d3d36e7b66a77ca",
+                  "size" : 5009004,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/zomboid-launcher-distro/mods/zsurvival-client-0.11.0.jar"
                },
-               "id" : "kr.dabi.zsurvival:zsurvival-client:0.10.2@jar",
-               "name" : "mods/zsurvival-client-0.10.2.jar",
+               "id" : "kr.dabi.zsurvival:zsurvival-client:0.11.0@jar",
+               "name" : "mods/zsurvival-client-0.11.0.jar",
                "type" : "FabricMod"
             },
             {
