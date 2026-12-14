@@ -54,6 +54,15 @@ $s->{autoconnect} = JSON::PP::true;
 my %replace = map { $_ => 1 } ('options.txt', 'servers.dat', 'iris.properties', 'ComplementaryUnbound_r5.5.1.zip.txt');
 my @mods = grep { !($_->{type} eq 'File' && $replace{$_->{id}}) } @{ $s->{modules} };
 
+# 산타 공방 눈 결정 모드 (레뮤 썰매 눈 그대로)
+opendir(my $dh, "$ROOT/mods") or die $!;
+for my $fn (sort grep { /^santa-snow-.*\.jar$/ } readdir($dh)) {
+    (my $ver = $fn) =~ s/^santa-snow-//; $ver =~ s/\.jar$//;
+    push @mods, { id => "com.santa:santa-snow:$ver\@jar", name => "Santa Snow", type => 'FabricMod',
+                  required => { value => JSON::PP::true }, artifact => artifact("mods/$fn", 1) };
+}
+closedir($dh);
+
 # 설정 파일: MD5 없음 = 없을 때만 깔고, 이미 있으면 유저 설정 유지
 for my $pair (['files/options.txt', 'options.txt'], ['files/servers.dat', 'servers.dat'],
               ['files/config/iris.properties', 'config/iris.properties'],

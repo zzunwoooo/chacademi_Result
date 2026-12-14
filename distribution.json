@@ -249,6 +249,19 @@
             },
             {
                "artifact" : {
+                  "MD5" : "491d76d88d27c3476ce31b6a4c588a41",
+                  "size" : 22288,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/santa-launcher-distro/mods/santa-snow-0.1.0.jar"
+               },
+               "id" : "com.santa:santa-snow:0.1.0@jar",
+               "name" : "Santa Snow",
+               "required" : {
+                  "value" : true
+               },
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
                   "path" : "options.txt",
                   "size" : 5150,
                   "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/santa-launcher-distro/files/options.txt"
