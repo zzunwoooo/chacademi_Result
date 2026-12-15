@@ -36,6 +36,10 @@ push @mods, { id=>"com.geoncon:geoncon-judge:$jv\@jar", name=>'시상자 화면'
 for my $f ("options.txt","servers.dat") { push @mods, { id=>$f, name=>$f, type=>"File", artifact=>{ size=>(-s "$ROOT/files/$f")+0, url=>$c->{rawBase}."files/$f", path=>$f } } } # MD5 없음 = 없을 때만 깔림
 # Bobby 렌더 거리 상한 (MD5 있음 = 이미 설치한 사람도 맞춰 줌)
 push @mods, { id=>"config/bobby.conf", name=>"bobby.conf", type=>"File", artifact=>{ size=>(-s "$ROOT/files/config/bobby.conf")+0, MD5=>md5("$ROOT/files/config/bobby.conf"), url=>$c->{rawBase}."files/config/bobby.conf", path=>"config/bobby.conf" } };
+# 작품별 쉐이더·설정·리소스팩 (MD5 있음 = 켤 때마다 원래 값으로 맞춰 줌). 어느 작품에 무엇을 켤지는 files/config/geonconjudge_looks.properties
+for my $p (map { substr($_, length("$ROOT/files/")) } sort glob("$ROOT/files/shaderpacks/* $ROOT/files/resourcepacks/* $ROOT/files/config/geonconjudge_looks.properties")) {
+    push @mods, { id=>$p, name=>basename($p), type=>"File", artifact=>{ %{own("files/$p")}, path=>$p } };
+}
 my $d = { version=>'1.0.0', servers=>[{ id=>$c->{serverId}, name=>$c->{name}, description=>$c->{description}, address=>$c->{address},
     icon=>$c->{rawBase}.'server-icon.png', version=>'1.0.0', minecraftVersion=>'26.3', mainServer=>JSON::PP::true, autoconnect=>JSON::PP::true,
     javaOptions=>{ supported=>'>=25.x', suggestedMajor=>25, ram=>{recommended=>6144,minimum=>4096}, platformOptions=>[{platform=>'win32',architecture=>'x64',distribution=>'TEMURIN',supported=>'>=25.x',suggestedMajor=>25}] },

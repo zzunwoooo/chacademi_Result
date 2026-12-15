@@ -215,11 +215,11 @@
             },
             {
                "artifact" : {
-                  "MD5" : "dee2045568290a696b821be562d1dbd4",
-                  "size" : 3576918,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/malwang-judge-distro/mods/geoncon-judge-0.1.0.jar"
+                  "MD5" : "8655800dea3843500f138114d846fa35",
+                  "size" : 3582800,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/malwang-judge-distro/mods/geoncon-judge-0.2.0.jar"
                },
-               "id" : "com.geoncon:geoncon-judge:0.1.0@jar",
+               "id" : "com.geoncon:geoncon-judge:0.2.0@jar",
                "name" : "시상자 화면",
                "required" : {
                   "value" : true
@@ -255,6 +255,149 @@
                },
                "id" : "config/bobby.conf",
                "name" : "bobby.conf",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "dda874f46f91346654aa4c96689a3150",
+                  "path" : "config/geonconjudge_looks.properties",
+                  "size" : 383,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/malwang-judge-distro/files/config/geonconjudge_looks.properties"
+               },
+               "id" : "config/geonconjudge_looks.properties",
+               "name" : "geonconjudge_looks.properties",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "aab9730fd6603dbae8f071316630cde3",
+                  "path" : "resourcepacks/aven5-26.3.zip",
+                  "size" : 868731,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/malwang-judge-distro/files/resourcepacks/aven5-26.3.zip"
+               },
+               "id" : "resourcepacks/aven5-26.3.zip",
+               "name" : "aven5-26.3.zip",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "a3cd1a91519a257612de8d23b33d30a5",
+                  "path" : "shaderpacks/Aurora_Shaders_AS.zip",
+                  "size" : 24754,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/malwang-judge-distro/files/shaderpacks/Aurora_Shaders_AS.zip"
+               },
+               "id" : "shaderpacks/Aurora_Shaders_AS.zip",
+               "name" : "Aurora_Shaders_AS.zip",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "944a20f98be769556cde8a664a0026de",
+                  "path" : "shaderpacks/AvengersRide.zip",
+                  "size" : 14778152,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/malwang-judge-distro/files/shaderpacks/AvengersRide.zip"
+               },
+               "id" : "shaderpacks/AvengersRide.zip",
+               "name" : "AvengersRide.zip",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "8e010049b8833e8bc8f91c294e83b828",
+                  "path" : "shaderpacks/BSL_v10.1.9.zip",
+                  "size" : 1137645,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/malwang-judge-distro/files/shaderpacks/BSL_v10.1.9.zip"
+               },
+               "id" : "shaderpacks/BSL_v10.1.9.zip",
+               "name" : "BSL_v10.1.9.zip",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "45e86195077902b27ad6a5f3e01ced2d",
+                  "path" : "shaderpacks/BSL_v10.1.9.zip.txt",
+                  "size" : 169,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/malwang-judge-distro/files/shaderpacks/BSL_v10.1.9.zip.txt"
+               },
+               "id" : "shaderpacks/BSL_v10.1.9.zip.txt",
+               "name" : "BSL_v10.1.9.zip.txt",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "576ef06da170458879f3a03e685d487a",
+                  "path" : "shaderpacks/ComplementaryUnbound_r5.5.1.zip",
+                  "size" : 456332,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/malwang-judge-distro/files/shaderpacks/ComplementaryUnbound_r5.5.1.zip"
+               },
+               "id" : "shaderpacks/ComplementaryUnbound_r5.5.1.zip",
+               "name" : "ComplementaryUnbound_r5.5.1.zip",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "cf46b6bb04cf1f0732772604b2b35f28",
+                  "path" : "shaderpacks/ComplementaryUnbound_r5.5.1.zip.txt",
+                  "size" : 286,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/malwang-judge-distro/files/shaderpacks/ComplementaryUnbound_r5.5.1.zip.txt"
+               },
+               "id" : "shaderpacks/ComplementaryUnbound_r5.5.1.zip.txt",
+               "name" : "ComplementaryUnbound_r5.5.1.zip.txt",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "95f8f5d9f503fb12cc9ee245c981f4c9",
+                  "path" : "shaderpacks/Photon-Cinematic-DEV.zip",
+                  "size" : 3827649,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/malwang-judge-distro/files/shaderpacks/Photon-Cinematic-DEV.zip"
+               },
+               "id" : "shaderpacks/Photon-Cinematic-DEV.zip",
+               "name" : "Photon-Cinematic-DEV.zip",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "58e312bbb47834db203736036e96e277",
+                  "path" : "shaderpacks/Photon-Cinematic-DEV.zip.txt",
+                  "size" : 434,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/malwang-judge-distro/files/shaderpacks/Photon-Cinematic-DEV.zip.txt"
+               },
+               "id" : "shaderpacks/Photon-Cinematic-DEV.zip.txt",
+               "name" : "Photon-Cinematic-DEV.zip.txt",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "1087f8ad52b975ce3067f18fa8677bec",
+                  "path" : "shaderpacks/Solas_Shader_V3.9.zip",
+                  "size" : 1243081,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/malwang-judge-distro/files/shaderpacks/Solas_Shader_V3.9.zip"
+               },
+               "id" : "shaderpacks/Solas_Shader_V3.9.zip",
+               "name" : "Solas_Shader_V3.9.zip",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "7f9c66fb3149bc26036bc21ecbb99052",
+                  "path" : "shaderpacks/photon_v1.4.zip",
+                  "size" : 3857333,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/malwang-judge-distro/files/shaderpacks/photon_v1.4.zip"
+               },
+               "id" : "shaderpacks/photon_v1.4.zip",
+               "name" : "photon_v1.4.zip",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "929ad462cae421b0fbde96c0d08e52ec",
+                  "path" : "shaderpacks/torotororo.zip",
+                  "size" : 8086169,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/malwang-judge-distro/files/shaderpacks/torotororo.zip"
+               },
+               "id" : "shaderpacks/torotororo.zip",
+               "name" : "torotororo.zip",
                "type" : "File"
             }
          ],
