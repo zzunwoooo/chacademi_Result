@@ -1,8 +1,8 @@
 version: 1.0.0
 files:
-  - url: https://github.com/zzunwoooo/chacademi_Result/releases/download/malwang-launcher-1.0.0/MalwangBuild-setup-1.0.0.exe
-    sha512: TN5MwnL2sRTi6oHJ1GY9heU1Gl2dZ2VC9t/PnRSAfcxSyY3DogxWPGEkIMYDNLF8Nfz7hPlqs4wuiq1kBV1rrg==
-    size: 99257429
-path: https://github.com/zzunwoooo/chacademi_Result/releases/download/malwang-launcher-1.0.0/MalwangBuild-setup-1.0.0.exe
-sha512: TN5MwnL2sRTi6oHJ1GY9heU1Gl2dZ2VC9t/PnRSAfcxSyY3DogxWPGEkIMYDNLF8Nfz7hPlqs4wuiq1kBV1rrg==
-releaseDate: '2026-12-10T19:16:11.676Z'
+  - url: https://github.com/zzunwoooo/chacademi_Result/releases/download/malwang-judge-launcher-1.0.0/MalwangJudge-setup-1.0.0.exe
+    sha512: LqcqAcx9vxaMPhIc4auWqiQNYb9hVi+AYAEvYFmao8YdPS+keOexfCsskuRcQi/pVZNU2VQK9bnKkg4x++ihbw==
+    size: 99257360
+path: https://github.com/zzunwoooo/chacademi_Result/releases/download/malwang-judge-launcher-1.0.0/MalwangJudge-setup-1.0.0.exe
+sha512: LqcqAcx9vxaMPhIc4auWqiQNYb9hVi+AYAEvYFmao8YdPS+keOexfCsskuRcQi/pVZNU2VQK9bnKkg4x++ihbw==
+releaseDate: '2026-12-15T08:17:41.526Z'

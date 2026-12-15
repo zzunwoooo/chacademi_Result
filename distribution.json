@@ -3,9 +3,9 @@
       {
          "address" : "211.53.196.231:25880",
          "autoconnect" : true,
-         "description" : "말왕 제3회 건축 콘테스트 (Minecraft 26.3)",
-         "icon" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/malwang-launcher-distro/server-icon.png",
-         "id" : "malwang-build-26.3",
+         "description" : "말왕 제3회 건축 콘테스트 시상자 (Minecraft 26.3)",
+         "icon" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/malwang-judge-distro/server-icon.png",
+         "id" : "malwang-judge-26.3",
          "javaOptions" : {
             "platformOptions" : [
                {
@@ -39,7 +39,7 @@
                      "artifact" : {
                         "MD5" : "578827ebb18a06369174cf774f80cf28",
                         "size" : 2838,
-                        "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/malwang-launcher-distro/fabric/fabric-loader-0.20.1-26.3.json"
+                        "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/malwang-judge-distro/fabric/fabric-loader-0.20.1-26.3.json"
                      },
                      "id" : "fabric-loader-0.20.1-26.3",
                      "name" : "Fabric (version.json)",
@@ -123,19 +123,6 @@
             },
             {
                "artifact" : {
-                  "MD5" : "d4e14b0c184483e6825be7667ff8ce5e",
-                  "size" : 46092397,
-                  "url" : "https://cdn.modrinth.com/data/N6n5dqoA/versions/B3UTri0l/Axiom-6.2.1-for-MC26.3.jar"
-               },
-               "id" : "org.modrinth:axiom:6.2.1@jar",
-               "name" : "Axiom",
-               "required" : {
-                  "value" : true
-               },
-               "type" : "FabricMod"
-            },
-            {
-               "artifact" : {
                   "MD5" : "78f9fe3ce3ab0b5a27631b76cc8f4712",
                   "size" : 1918734,
                   "url" : "https://cdn.modrinth.com/data/AANobbMI/versions/WpLMZKBh/sodium-fabric-0.9.4%2Bmc26.3.jar"
@@ -202,12 +189,12 @@
             },
             {
                "artifact" : {
-                  "MD5" : "6ced2eda80d7f023247ba4104544ef85",
-                  "size" : 15762969,
-                  "url" : "https://cdn.modrinth.com/data/Nv2fQJo5/versions/7c5mnPyr/replaymod-26.3-2.6.28.jar"
+                  "MD5" : "6f112929c8762c4b112728c9a9a253ea",
+                  "size" : 201058728,
+                  "url" : "https://cdn.modrinth.com/data/4das1Fjq/versions/U1mfuj15/Flashback-0.50.0-for-MC26.3.jar"
                },
-               "id" : "org.modrinth:replaymod:2.6.28@jar",
-               "name" : "Replay Mod",
+               "id" : "org.modrinth:flashback:0.50.0@jar",
+               "name" : "Flashback",
                "required" : {
                   "value" : true
                },
@@ -217,7 +204,7 @@
                "artifact" : {
                   "MD5" : "cca095908222ff30cc003594937d7312",
                   "size" : 37610,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/malwang-launcher-distro/mods/build-mini-0.4.2.jar"
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/malwang-judge-distro/mods/build-mini-0.4.2.jar"
                },
                "id" : "com.geoncon:build-mini:0.4.2@jar",
                "name" : "건축 콘테스트",
@@ -228,9 +215,22 @@
             },
             {
                "artifact" : {
+                  "MD5" : "dee2045568290a696b821be562d1dbd4",
+                  "size" : 3576918,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/malwang-judge-distro/mods/geoncon-judge-0.1.0.jar"
+               },
+               "id" : "com.geoncon:geoncon-judge:0.1.0@jar",
+               "name" : "시상자 화면",
+               "required" : {
+                  "value" : true
+               },
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
                   "path" : "options.txt",
-                  "size" : 138,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/malwang-launcher-distro/files/options.txt"
+                  "size" : 166,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/malwang-judge-distro/files/options.txt"
                },
                "id" : "options.txt",
                "name" : "options.txt",
@@ -240,7 +240,7 @@
                "artifact" : {
                   "path" : "servers.dat",
                   "size" : 108,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/malwang-launcher-distro/files/servers.dat"
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/malwang-judge-distro/files/servers.dat"
                },
                "id" : "servers.dat",
                "name" : "servers.dat",
@@ -248,17 +248,17 @@
             },
             {
                "artifact" : {
-                  "MD5" : "41f63d7670a76d5275bd893b59ed29ac",
+                  "MD5" : "8e9c25714c52e47d4ff58e924117ac44",
                   "path" : "config/bobby.conf",
-                  "size" : 301,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/malwang-launcher-distro/files/config/bobby.conf"
+                  "size" : 310,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/malwang-judge-distro/files/config/bobby.conf"
                },
                "id" : "config/bobby.conf",
                "name" : "bobby.conf",
                "type" : "File"
             }
          ],
-         "name" : "말왕 제3회 건축 콘테스트",
+         "name" : "말왕 제3회 건축 콘테스트 시상자",
          "version" : "1.0.0"
       }
    ],
