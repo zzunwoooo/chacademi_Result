@@ -292,9 +292,9 @@
             },
             {
                "artifact" : {
-                  "MD5" : "c5d62c131a5d520642d00431ba4fae0f",
+                  "MD5" : "a80921ce55a108c2d51a9b51a83bcab0",
                   "path" : "shaderpacks/AvengersRide.zip",
-                  "size" : 14778831,
+                  "size" : 14778827,
                   "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/malwang-judge-distro/files/shaderpacks/AvengersRide.zip"
                },
                "id" : "shaderpacks/AvengersRide.zip",
