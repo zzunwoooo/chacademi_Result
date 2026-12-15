@@ -391,6 +391,17 @@
             },
             {
                "artifact" : {
+                  "MD5" : "ea7e604d9b8ebe1d4d70e75e29b47fa7",
+                  "path" : "shaderpacks/photon_v1.4.zip.txt",
+                  "size" : 503,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/malwang-judge-distro/files/shaderpacks/photon_v1.4.zip.txt"
+               },
+               "id" : "shaderpacks/photon_v1.4.zip.txt",
+               "name" : "photon_v1.4.zip.txt",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
                   "MD5" : "929ad462cae421b0fbde96c0d08e52ec",
                   "path" : "shaderpacks/torotororo.zip",
                   "size" : 8086169,
