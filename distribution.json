@@ -215,11 +215,11 @@
             },
             {
                "artifact" : {
-                  "MD5" : "8655800dea3843500f138114d846fa35",
-                  "size" : 3582800,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/malwang-judge-distro/mods/geoncon-judge-0.2.0.jar"
+                  "MD5" : "1284d832f9ac7089dbc9b6084dd109d3",
+                  "size" : 3583080,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/malwang-judge-distro/mods/geoncon-judge-0.2.1.jar"
                },
-               "id" : "com.geoncon:geoncon-judge:0.2.0@jar",
+               "id" : "com.geoncon:geoncon-judge:0.2.1@jar",
                "name" : "시상자 화면",
                "required" : {
                   "value" : true
