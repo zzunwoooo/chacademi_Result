@@ -229,7 +229,7 @@
             {
                "artifact" : {
                   "path" : "options.txt",
-                  "size" : 166,
+                  "size" : 159,
                   "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/malwang-judge-distro/files/options.txt"
                },
                "id" : "options.txt",
@@ -248,9 +248,9 @@
             },
             {
                "artifact" : {
-                  "MD5" : "8e9c25714c52e47d4ff58e924117ac44",
+                  "MD5" : "41f63d7670a76d5275bd893b59ed29ac",
                   "path" : "config/bobby.conf",
-                  "size" : 310,
+                  "size" : 301,
                   "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/malwang-judge-distro/files/config/bobby.conf"
                },
                "id" : "config/bobby.conf",
