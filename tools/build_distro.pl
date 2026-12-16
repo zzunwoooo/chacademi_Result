@@ -55,6 +55,15 @@ my %replace = map { $_ => 1 } ('options.txt', 'servers.dat', 'iris.properties', 
 my @mods = grep { !($_->{type} eq 'File' && $replace{$_->{id}}) && $_->{id} !~ /^journeymap:/ } @{ $s->{modules} };
 
 
+# 퀴즈쇼 화면 모드 (닉네임 창·이름표)
+opendir(my $dh, "$ROOT/mods") or die $!;
+for my $fn (sort grep { /^ssangquiz-ui-.*\.jar$/ } readdir($dh)) {
+    (my $ver = $fn) =~ s/^ssangquiz-ui-//; $ver =~ s/\.jar$//;
+    push @mods, { id => "com.ssangquiz:ssangquiz-ui:$ver\@jar", name => "SsangQuiz UI", type => "FabricMod",
+                  required => { value => JSON::PP::true }, artifact => artifact("mods/$fn", 1) };
+}
+closedir($dh);
+
 # 설정 파일: MD5 없음 = 없을 때만 깔고, 이미 있으면 유저 설정 유지
 for my $pair (['files/options.txt', 'options.txt'], ['files/servers.dat', 'servers.dat'],
               ['files/config/iris.properties', 'config/iris.properties'],
