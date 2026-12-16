@@ -205,13 +205,13 @@
             },
             {
                "artifact" : {
-                  "MD5" : "e46b18495a5d6b980b274baa9001bcc0",
-                  "SHA256" : "5469a391e136d742b7f3e1387ab501d3f6c6f361f44bf5ea0fed72603bba974b",
-                  "size" : 54467354,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/mods/linring-ui-0.43.0.jar"
+                  "MD5" : "96fe291d47fae9948cbb7d8a9d91019f",
+                  "SHA256" : "78cd9fad16da93ca17b0bd4b59509bf7671ebb56032aa08520860d3241ab03b4",
+                  "size" : 54499213,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/mods/linring-ui-0.43.1.jar"
                },
-               "id" : "kr.chacademi.build:linring-ui:0.43.0@jar",
-               "name" : "mods/linring-ui-0.43.0.jar",
+               "id" : "kr.chacademi.build:linring-ui:0.43.1@jar",
+               "name" : "mods/linring-ui-0.43.1.jar",
                "type" : "FabricMod"
             },
             {
