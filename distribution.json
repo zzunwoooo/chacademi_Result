@@ -239,11 +239,11 @@
             },
             {
                "artifact" : {
-                  "MD5" : "3446c44ffd02f054365beee3eca5d1b9",
-                  "size" : 266371,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/ssangquiz-launcher-distro/mods/ssangquiz-ui-0.1.0.jar"
+                  "MD5" : "147f27ad8b821d3388c9a581913eaf2c",
+                  "size" : 2643016,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/ssangquiz-launcher-distro/mods/ssangquiz-ui-0.2.0.jar"
                },
-               "id" : "com.ssangquiz:ssangquiz-ui:0.1.0@jar",
+               "id" : "com.ssangquiz:ssangquiz-ui:0.2.0@jar",
                "name" : "SsangQuiz UI",
                "required" : {
                   "value" : true
