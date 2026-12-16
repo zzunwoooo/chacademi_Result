@@ -1,8 +1,8 @@
 version: 1.0.0
 files:
-  - url: https://github.com/zzunwoooo/chacademi_Result/releases/download/santa-launcher-1.0.0/SantaWorkshop-setup-1.0.0.exe
-    sha512: XVf0hdIzl7ViiRBwR8dWZWTP/ddLmOr1gb16TiAWkUZBMfh2iPPfiMTYfUMB0UOer+kb08V/+d3Y1tceZchWDQ==
-    size: 99299066
-path: https://github.com/zzunwoooo/chacademi_Result/releases/download/santa-launcher-1.0.0/SantaWorkshop-setup-1.0.0.exe
-sha512: XVf0hdIzl7ViiRBwR8dWZWTP/ddLmOr1gb16TiAWkUZBMfh2iPPfiMTYfUMB0UOer+kb08V/+d3Y1tceZchWDQ==
-releaseDate: '2026-12-13T09:23:28.551Z'
+  - url: https://github.com/zzunwoooo/chacademi_Result/releases/download/ssangquiz-launcher-1.0.0/SsangQuiz-setup-1.0.0.exe
+    sha512: 6zYSYc0WW2mVciOEhhHnJFhvAjctm3P+t3u0X6H5iVjhoSFrE33lQOxVNvnB94ea+IIoNzfdAMWhm/L06ZC3+A==
+    size: 99394645
+path: https://github.com/zzunwoooo/chacademi_Result/releases/download/ssangquiz-launcher-1.0.0/SsangQuiz-setup-1.0.0.exe
+sha512: 6zYSYc0WW2mVciOEhhHnJFhvAjctm3P+t3u0X6H5iVjhoSFrE33lQOxVNvnB94ea+IIoNzfdAMWhm/L06ZC3+A==
+releaseDate: '2026-12-16T04:12:57.119Z'

@@ -1,0 +1,8 @@
+{
+  "serverId": "ssangquiz-1.21.4",
+  "name": "쌍룡파 O/X 퀴즈쇼",
+  "description": "쌍룡파 O/X 퀴즈쇼 (Minecraft 1.21.4 Fabric)",
+  "address": "211.53.196.235:25840",
+  "serverListName": "쌍룡파 O/X 퀴즈쇼",
+  "rawBase": "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/ssangquiz-launcher-distro/"
+}

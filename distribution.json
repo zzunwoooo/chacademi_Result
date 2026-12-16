@@ -1,11 +1,11 @@
 {
    "servers" : [
       {
-         "address" : "211.53.196.231:25850",
+         "address" : "211.53.196.235:25840",
          "autoconnect" : true,
-         "description" : "연주아 산타공방 (Minecraft 1.21.4 Fabric)",
+         "description" : "쌍룡파 O/X 퀴즈쇼 (Minecraft 1.21.4 Fabric)",
          "icon" : "https://github.com/mchdistro/zzunwoo/raw/main/server-icon.png",
-         "id" : "santa-1.21.4",
+         "id" : "ssangquiz-1.21.4",
          "javaOptions" : {
             "platformOptions" : [
                {
@@ -168,16 +168,6 @@
             },
             {
                "artifact" : {
-                  "MD5" : "8b092f8cca0a96d80eb8eeea24b5ebfd",
-                  "size" : 3514383,
-                  "url" : "https://github.com/mchdistro/zzunwoo/raw/main/servers/launcher_v2-1.21.4/fabricmods/required/journeymap-fabric-1.21.4-6.0.0-beta.47.jar"
-               },
-               "id" : "journeymap:journeymap:1.21.4-6.0.0-beta.47@jar",
-               "name" : "Journeymap",
-               "type" : "FabricMod"
-            },
-            {
-               "artifact" : {
                   "MD5" : "ff7141b1402454eddab71fa974d47614",
                   "size" : 5937,
                   "url" : "https://github.com/mchdistro/zzunwoo/raw/main/servers/launcher_v2-1.21.4/fabricmods/required/KeyChecker-1.21.4.jar"
@@ -249,22 +239,9 @@
             },
             {
                "artifact" : {
-                  "MD5" : "491d76d88d27c3476ce31b6a4c588a41",
-                  "size" : 22288,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/santa-launcher-distro/mods/santa-snow-0.1.0.jar"
-               },
-               "id" : "com.santa:santa-snow:0.1.0@jar",
-               "name" : "Santa Snow",
-               "required" : {
-                  "value" : true
-               },
-               "type" : "FabricMod"
-            },
-            {
-               "artifact" : {
                   "path" : "options.txt",
                   "size" : 5150,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/santa-launcher-distro/files/options.txt"
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/ssangquiz-launcher-distro/files/options.txt"
                },
                "id" : "options.txt",
                "name" : "options.txt",
@@ -273,8 +250,8 @@
             {
                "artifact" : {
                   "path" : "servers.dat",
-                  "size" : 96,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/santa-launcher-distro/files/servers.dat"
+                  "size" : 97,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/ssangquiz-launcher-distro/files/servers.dat"
                },
                "id" : "servers.dat",
                "name" : "servers.dat",
@@ -283,8 +260,8 @@
             {
                "artifact" : {
                   "path" : "config/iris.properties",
-                  "size" : 303,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/santa-launcher-distro/files/config/iris.properties"
+                  "size" : 304,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/ssangquiz-launcher-distro/files/config/iris.properties"
                },
                "id" : "iris.properties",
                "name" : "iris.properties",
@@ -294,14 +271,14 @@
                "artifact" : {
                   "path" : "shaderpacks/ComplementaryUnbound_r5.5.1.zip.txt",
                   "size" : 278,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/santa-launcher-distro/files/shaderpacks/ComplementaryUnbound_r5.5.1.zip.txt"
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/ssangquiz-launcher-distro/files/shaderpacks/ComplementaryUnbound_r5.5.1.zip.txt"
                },
                "id" : "ComplementaryUnbound_r5.5.1.zip.txt",
                "name" : "ComplementaryUnbound_r5.5.1.zip.txt",
                "type" : "File"
             }
          ],
-         "name" : "연주아 산타공방",
+         "name" : "쌍룡파 O/X 퀴즈쇼",
          "version" : "1.0.0"
       }
    ],

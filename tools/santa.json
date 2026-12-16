@@ -1,8 +1,0 @@
-{
-  "serverId": "santa-1.21.4",
-  "name": "연주아 산타공방",
-  "description": "연주아 산타공방 (Minecraft 1.21.4 Fabric)",
-  "address": "211.53.196.231:25850",
-  "serverListName": "연주아 산타공방",
-  "rawBase": "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/santa-launcher-distro/"
-}
