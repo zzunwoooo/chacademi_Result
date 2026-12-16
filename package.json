@@ -1,8 +1,8 @@
 {
-  "name": "santa-launcher",
+  "name": "ssangquiz-launcher",
   "version": "1.0.0",
-  "productName": "SantaWorkshop",
-  "description": "연주아 산타공방 런처",
+  "productName": "SsangQuiz",
+  "description": "쌍룡파 O/X 퀴즈쇼 런처",
   "author": "gotiger (https://github.com/mchlauncher/)",
   "license": "UNLICENSED",
   "homepage": "https://github.com/zzunwoooo/chacademi_Result",
