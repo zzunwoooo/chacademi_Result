@@ -341,11 +341,11 @@
             },
             {
                "artifact" : {
-                  "MD5" : "2caacea438772538a4805de2b16db5d3",
-                  "SHA256" : "9e334e80c36d0790c6a820cdeed2c94651e96164759f723eefb484440b1d7e06",
+                  "MD5" : "1503ca484fa07ae1d10b80c7ab400b2d",
+                  "SHA256" : "04b5075eb167bb096c436804945e233ddae97302bf57317d46f39ac5378eb7ef",
                   "path" : "resourcepacks/chacademia-integrated-20261023.zip",
-                  "size" : 97858805,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/pack/linring-9e334e80c36d.zip"
+                  "size" : 101296962,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/pack/linring-04b5075eb167.zip"
                },
                "id" : "chacademia-integrated-20261023.zip",
                "name" : "resourcepacks/chacademia-integrated-20261023.zip",
