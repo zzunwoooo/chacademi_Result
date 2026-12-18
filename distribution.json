@@ -239,6 +239,19 @@
             },
             {
                "artifact" : {
+                  "MD5" : "696f6a42cd3475d8436119e8aedc0f31",
+                  "size" : 23618,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/belltag-launcher-distro/mods/linring-opt-0.2.0%2Bmc1.21.4.jar"
+               },
+               "id" : "kr.chacademi.belltag:linring-opt:0.2.0+mc1.21.4@jar",
+               "name" : "Linring Opt",
+               "required" : {
+                  "value" : true
+               },
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
                   "path" : "options.txt",
                   "size" : 5322,
                   "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/belltag-launcher-distro/files/options.txt"
