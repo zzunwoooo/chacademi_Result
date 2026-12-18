@@ -59,7 +59,7 @@ ipcMain.on('autoUpdateAction', (event, arg, data) => {
             event.sender.send('autoUpdateNotification', 'ready')
             break
         case 'checkForUpdate':
-            // 쌍룡파 O/X 퀴즈쇼 런처 전용 업데이트 목록 (electron-builder.yml publish, distro 브랜치 launcher/latest.yml)
+            // 도아죠 방울술래잡기 런처 전용 업데이트 목록 (electron-builder.yml publish, distro 브랜치 launcher/latest.yml)
             autoUpdater.checkForUpdates()
                 .catch(err => {
                     event.sender.send('autoUpdateNotification', 'realerror', err)

@@ -1,8 +1,8 @@
 {
-  "name": "ssangquiz-launcher",
+  "name": "belltag-launcher",
   "version": "1.0.0",
-  "productName": "SsangQuiz",
-  "description": "쌍룡파 O/X 퀴즈쇼 런처",
+  "productName": "BellTag",
+  "description": "도아죠 방울술래잡기 런처",
   "author": "gotiger (https://github.com/mchlauncher/)",
   "license": "UNLICENSED",
   "homepage": "https://github.com/zzunwoooo/chacademi_Result",
