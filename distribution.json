@@ -194,6 +194,17 @@
             },
             {
                "artifact" : {
+                  "MD5" : "501eeb57c8ce542399ec8ce89f021ac2",
+                  "SHA256" : "d71b426b22ddafe2f26b54902c1f2c2390d54d50268189688b7f29bc540811a6",
+                  "size" : 1547093,
+                  "url" : "https://cdn.modrinth.com/data/H5XMjpHi/versions/4yaNQd7m/firstperson-fabric-2.8.0-mc1.21.11.jar"
+               },
+               "id" : "org.modrinth:firstperson:2.8.0-mc1.21.11@jar",
+               "name" : "mods/firstperson-fabric-2.8.0-mc1.21.11.jar",
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
                   "MD5" : "3e86bb71f184223e2d0ff1f6a32b46b2",
                   "SHA256" : "2164c96b93110b237b2eb14bbc06e0d7743908505cfb14eb77f8166ad039013d",
                   "size" : 5111,
