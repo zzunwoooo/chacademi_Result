@@ -1,8 +1,8 @@
 version: 1.0.0
 files:
-  - url: https://github.com/zzunwoooo/chacademi_Result/releases/download/ssangquiz-launcher-1.0.0/SsangQuiz-setup-1.0.0.exe
-    sha512: 6zYSYc0WW2mVciOEhhHnJFhvAjctm3P+t3u0X6H5iVjhoSFrE33lQOxVNvnB94ea+IIoNzfdAMWhm/L06ZC3+A==
-    size: 99394645
-path: https://github.com/zzunwoooo/chacademi_Result/releases/download/ssangquiz-launcher-1.0.0/SsangQuiz-setup-1.0.0.exe
-sha512: 6zYSYc0WW2mVciOEhhHnJFhvAjctm3P+t3u0X6H5iVjhoSFrE33lQOxVNvnB94ea+IIoNzfdAMWhm/L06ZC3+A==
-releaseDate: '2026-12-16T04:12:57.119Z'
+  - url: https://github.com/zzunwoooo/chacademi_Result/releases/download/belltag-launcher-1.0.0/BellTag-setup-1.0.0.exe
+    sha512: PqyXZNLN4VSqKRV/FPDpP5DnHvY1E3Qfa9orRu0WYBNjeKPtB8X9xES2yRRnlaM6m9Bj7vIJNC8dvSZ95XZ+8w==
+    size: 99846777
+path: https://github.com/zzunwoooo/chacademi_Result/releases/download/belltag-launcher-1.0.0/BellTag-setup-1.0.0.exe
+sha512: PqyXZNLN4VSqKRV/FPDpP5DnHvY1E3Qfa9orRu0WYBNjeKPtB8X9xES2yRRnlaM6m9Bj7vIJNC8dvSZ95XZ+8w==
+releaseDate: '2026-12-18T09:47:15.025Z'

@@ -1,9 +1,9 @@
 #!/usr/bin/env perl
-# 쌍룡파 O/X 퀴즈쇼 런처용 distribution.json 만들기.
+# 도아죠 방울술래잡기 런처용 distribution.json 만들기.
 # - 기본은 원래 통합런처 배포 정보(tools/base-distribution.json)를 그대로 쓰고
-# - 서버 id/이름/주소만 바꾸고 스튜디오에 필요 없는 미니맵(journeymap)을 빼고,
+# - 서버 id/이름/주소만 바꾸고 필요 없는 미니맵(journeymap)을 빼고,
 # - options.txt / servers.dat 는 우리 것으로 바꾼다 (MD5 를 비워서 처음 한 번만 깔림 → 유저가 바꾼 설정을 덮어쓰지 않음)
-# 사용: perl tools/build_distro.pl   (주소 바꿀 땐 tools/ssangquiz.json 의 address 만 고치고 다시 실행)
+# 사용: perl tools/build_distro.pl   (주소 바꿀 땐 tools/belltag.json 의 address 만 고치고 다시 실행)
 use strict; use warnings;
 use JSON::PP; use Digest::MD5; use File::Basename; use File::Spec; use Cwd 'abs_path';
 
@@ -12,7 +12,7 @@ my $json = JSON::PP->new->utf8->canonical->pretty;
 sub slurp { my $p = shift; open(my $h, '<:raw', $p) or die "$p: $!"; local $/; my $s = <$h>; close $h; return $s; }
 sub md5 { my $p = shift; open(my $h, '<:raw', $p) or die "$p: $!"; my $d = Digest::MD5->new->addfile($h)->hexdigest; close $h; return $d; }
 
-my $cfg  = $json->decode(slurp("$ROOT/tools/ssangquiz.json"));
+my $cfg  = $json->decode(slurp("$ROOT/tools/belltag.json"));
 my $base = $json->decode(slurp("$ROOT/tools/base-distribution.json"));
 my $RAW  = $cfg->{rawBase};
 
@@ -55,12 +55,14 @@ my %replace = map { $_ => 1 } ('options.txt', 'servers.dat', 'iris.properties', 
 my @mods = grep { !($_->{type} eq 'File' && $replace{$_->{id}}) && $_->{id} !~ /^journeymap:/ } @{ $s->{modules} };
 
 
-# 퀴즈쇼 화면 모드 (닉네임 창·이름표)
+# 최적화 모드 (linring-opt 1.21.4 판). mods/ 에 linring-opt-*.jar 가 있을 때만 목록에 들어감
 opendir(my $dh, "$ROOT/mods") or die $!;
-for my $fn (sort grep { /^ssangquiz-ui-.*\.jar$/ } readdir($dh)) {
-    (my $ver = $fn) =~ s/^ssangquiz-ui-//; $ver =~ s/\.jar$//;
-    push @mods, { id => "com.ssangquiz:ssangquiz-ui:$ver\@jar", name => "SsangQuiz UI", type => "FabricMod",
-                  required => { value => JSON::PP::true }, artifact => artifact("mods/$fn", 1) };
+for my $fn (sort grep { /^linring-opt-.*\.jar$/ } readdir($dh)) {
+    (my $ver = $fn) =~ s/^linring-opt-//; $ver =~ s/\.jar$//;
+    my $a = artifact("mods/$fn", 1);
+    $a->{url} =~ s/\+/%2B/g;   # 파일 이름의 + 는 주소에서 %2B 로
+    push @mods, { id => "kr.chacademi.belltag:linring-opt:$ver\@jar", name => "Linring Opt", type => "FabricMod",
+                  required => { value => JSON::PP::true }, artifact => $a };
 }
 closedir($dh);
 

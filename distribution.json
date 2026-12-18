@@ -1,11 +1,11 @@
 {
    "servers" : [
       {
-         "address" : "211.53.196.235:25840",
+         "address" : "211.53.196.235:25860",
          "autoconnect" : true,
-         "description" : "쌍룡파 O/X 퀴즈쇼 (Minecraft 1.21.4 Fabric)",
+         "description" : "도아죠 방울술래잡기 (Minecraft 1.21.4 Fabric)",
          "icon" : "https://github.com/mchdistro/zzunwoo/raw/main/server-icon.png",
-         "id" : "ssangquiz-1.21.4",
+         "id" : "belltag-1.21.4",
          "javaOptions" : {
             "platformOptions" : [
                {
@@ -239,22 +239,9 @@
             },
             {
                "artifact" : {
-                  "MD5" : "147f27ad8b821d3388c9a581913eaf2c",
-                  "size" : 2643016,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/ssangquiz-launcher-distro/mods/ssangquiz-ui-0.2.0.jar"
-               },
-               "id" : "com.ssangquiz:ssangquiz-ui:0.2.0@jar",
-               "name" : "SsangQuiz UI",
-               "required" : {
-                  "value" : true
-               },
-               "type" : "FabricMod"
-            },
-            {
-               "artifact" : {
                   "path" : "options.txt",
-                  "size" : 5150,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/ssangquiz-launcher-distro/files/options.txt"
+                  "size" : 5322,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/belltag-launcher-distro/files/options.txt"
                },
                "id" : "options.txt",
                "name" : "options.txt",
@@ -263,8 +250,8 @@
             {
                "artifact" : {
                   "path" : "servers.dat",
-                  "size" : 97,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/ssangquiz-launcher-distro/files/servers.dat"
+                  "size" : 102,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/belltag-launcher-distro/files/servers.dat"
                },
                "id" : "servers.dat",
                "name" : "servers.dat",
@@ -273,8 +260,8 @@
             {
                "artifact" : {
                   "path" : "config/iris.properties",
-                  "size" : 304,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/ssangquiz-launcher-distro/files/config/iris.properties"
+                  "size" : 313,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/belltag-launcher-distro/files/config/iris.properties"
                },
                "id" : "iris.properties",
                "name" : "iris.properties",
@@ -284,14 +271,14 @@
                "artifact" : {
                   "path" : "shaderpacks/ComplementaryUnbound_r5.5.1.zip.txt",
                   "size" : 278,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/ssangquiz-launcher-distro/files/shaderpacks/ComplementaryUnbound_r5.5.1.zip.txt"
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/belltag-launcher-distro/files/shaderpacks/ComplementaryUnbound_r5.5.1.zip.txt"
                },
                "id" : "ComplementaryUnbound_r5.5.1.zip.txt",
                "name" : "ComplementaryUnbound_r5.5.1.zip.txt",
                "type" : "File"
             }
          ],
-         "name" : "쌍룡파 O/X 퀴즈쇼",
+         "name" : "도아죠 방울술래잡기",
          "version" : "1.0.0"
       }
    ],
