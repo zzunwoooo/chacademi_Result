@@ -183,6 +183,17 @@
             },
             {
                "artifact" : {
+                  "MD5" : "924caf693e93e3baf530180873f06c2d",
+                  "SHA256" : "ff5dc9ae23da307592a7ef1bdb16d63f14f4fed0081d40412c504dd5a7ad204b",
+                  "size" : 1761240,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/mods/mobends-2.0.0-alpha.4-1.21.11-fabric.jar"
+               },
+               "id" : "kr.chacademi.build:mobends:2.0.0-alpha.4-1.21.11@jar",
+               "name" : "mods/mobends-2.0.0-alpha.4-1.21.11-fabric.jar",
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
                   "MD5" : "3e86bb71f184223e2d0ff1f6a32b46b2",
                   "SHA256" : "2164c96b93110b237b2eb14bbc06e0d7743908505cfb14eb77f8166ad039013d",
                   "size" : 5111,
@@ -205,13 +216,13 @@
             },
             {
                "artifact" : {
-                  "MD5" : "a443a42e59bfbdabb4c8da5a9cb86b35",
-                  "SHA256" : "78c64cc8989a7dd1e9b9495359953f70bc8748f3d3a161d703a64b3623626158",
-                  "size" : 58569554,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/mods/linring-ui-0.45.5.jar"
+                  "MD5" : "791a5debef978ac3cfc7961f0155cf26",
+                  "SHA256" : "602f6fd6ebed4d458424deb2d71526e287ce6d89349e2e2598b06ec09c2797eb",
+                  "size" : 58567579,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/mods/linring-ui-0.46.0.jar"
                },
-               "id" : "kr.chacademi.build:linring-ui:0.45.5@jar",
-               "name" : "mods/linring-ui-0.45.5.jar",
+               "id" : "kr.chacademi.build:linring-ui:0.46.0@jar",
+               "name" : "mods/linring-ui-0.46.0.jar",
                "type" : "FabricMod"
             },
             {
