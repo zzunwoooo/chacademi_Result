@@ -183,13 +183,13 @@
             },
             {
                "artifact" : {
-                  "MD5" : "924caf693e93e3baf530180873f06c2d",
-                  "SHA256" : "ff5dc9ae23da307592a7ef1bdb16d63f14f4fed0081d40412c504dd5a7ad204b",
-                  "size" : 1761240,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/mods/mobends-2.0.0-alpha.4-1.21.11-fabric.jar"
+                  "MD5" : "7bbfe96487b6c6c64e7abc409766f56b",
+                  "SHA256" : "b97ddc63ead87d270d97110b21f88473701a840344484fdfaa32ce6675a1c392",
+                  "size" : 1761702,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/mods/mobends-2.0.0-alpha.4-lr1-1.21.11-fabric.jar"
                },
-               "id" : "kr.chacademi.build:mobends:2.0.0-alpha.4-1.21.11@jar",
-               "name" : "mods/mobends-2.0.0-alpha.4-1.21.11-fabric.jar",
+               "id" : "kr.chacademi.build:mobends:2.0.0-alpha.4-lr1-1.21.11@jar",
+               "name" : "mods/mobends-2.0.0-alpha.4-lr1-1.21.11-fabric.jar",
                "type" : "FabricMod"
             },
             {
