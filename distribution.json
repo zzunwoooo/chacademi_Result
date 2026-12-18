@@ -205,6 +205,28 @@
             },
             {
                "artifact" : {
+                  "MD5" : "62b3632b150cc057ce1e1a131448bb02",
+                  "SHA256" : "609842c2fe193bd28a4f6aa6cb05eea87426f5976ee2a735624c307306d56acc",
+                  "size" : 14496290,
+                  "url" : "https://cdn.modrinth.com/data/1bZhdhsH/versions/y1tjWXYx/plasmovoice-fabric-1.21.11-2.2.1.jar"
+               },
+               "id" : "org.modrinth:plasmovoice:fabric-1.21.11-2.2.1@jar",
+               "name" : "mods/plasmovoice-fabric-1.21.11-2.2.1.jar",
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "3246430fea33487e33830bcf95c1bca1",
+                  "SHA256" : "1d05bd811ce6b92659b1cd66ef7610b29dab8e8e83f0d03f763ff8f1620479e2",
+                  "size" : 290011,
+                  "url" : "https://cdn.modrinth.com/data/Os35nfkh/versions/tmY6Y73N/talking-heads-1.1.3%2B1.21.11%2Bfabric.jar"
+               },
+               "id" : "org.modrinth:talkingheads:1.1.3+1.21.11+fabric@jar",
+               "name" : "mods/talking-heads-1.1.3+1.21.11+fabric.jar",
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
                   "MD5" : "3e86bb71f184223e2d0ff1f6a32b46b2",
                   "SHA256" : "2164c96b93110b237b2eb14bbc06e0d7743908505cfb14eb77f8166ad039013d",
                   "size" : 5111,
