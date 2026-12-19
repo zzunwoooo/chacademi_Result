@@ -1,8 +1,8 @@
 version: 1.0.0
 files:
   - url: https://github.com/zzunwoooo/chacademi_Result/releases/download/thieves-launcher-1.0.0/Thieves-setup-1.0.0.exe
-    sha512: PqyXZNLN4VSqKRV/FPDpP5DnHvY1E3Qfa9orRu0WYBNjeKPtB8X9xES2yRRnlaM6m9Bj7vIJNC8dvSZ95XZ+8w==
-    size: 99846777
+    sha512: ZTJ0/X1SgfUy4NyMoceACfXDWUolVLo4oGBKDbGp9m9DFESnkim6PX1JWBBzsEbGv2Xwa2hV0lUkExFLbvJy/A==
+    size: 99940440
 path: https://github.com/zzunwoooo/chacademi_Result/releases/download/thieves-launcher-1.0.0/Thieves-setup-1.0.0.exe
-sha512: PqyXZNLN4VSqKRV/FPDpP5DnHvY1E3Qfa9orRu0WYBNjeKPtB8X9xES2yRRnlaM6m9Bj7vIJNC8dvSZ95XZ+8w==
-releaseDate: '2026-12-18T09:47:15.025Z'
+sha512: ZTJ0/X1SgfUy4NyMoceACfXDWUolVLo4oGBKDbGp9m9DFESnkim6PX1JWBBzsEbGv2Xwa2hV0lUkExFLbvJy/A==
+releaseDate: '2026-12-19T08:22:30.317Z'
