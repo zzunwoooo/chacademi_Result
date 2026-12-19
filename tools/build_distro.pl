@@ -66,6 +66,17 @@ for my $fn (sort grep { /^linring-opt-.*\.jar$/ } readdir($dh)) {
 }
 closedir($dh);
 
+# 나니 래프트 화면 모드. mods/ 에 naniraft-ui-*.jar 가 있을 때만 목록에 들어감
+opendir(my $dh2, "$ROOT/mods") or die $!;
+for my $fn (sort grep { /^naniraft-ui-.*\.jar$/ } readdir($dh2)) {
+    (my $ver = $fn) =~ s/^naniraft-ui-//; $ver =~ s/\.jar$//;
+    my $a = artifact("mods/$fn", 1);
+    $a->{url} =~ s/\+/%2B/g;
+    push @mods, { id => "kr.chacademi.naniraft:naniraft-ui:$ver\@jar", name => "Nani Raft UI", type => "FabricMod",
+                  required => { value => JSON::PP::true }, artifact => $a };
+}
+closedir($dh2);
+
 # 설정 파일: MD5 없음 = 없을 때만 깔고, 이미 있으면 유저 설정 유지
 for my $pair (['files/options.txt', 'options.txt'], ['files/servers.dat', 'servers.dat'],
               ['files/config/iris.properties', 'config/iris.properties'],
