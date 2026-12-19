@@ -1,11 +1,11 @@
 {
    "servers" : [
       {
-         "address" : "211.53.196.235:25860",
+         "address" : "211.53.196.235:25820",
          "autoconnect" : true,
-         "description" : "도아죠 방울술래잡기 (Minecraft 1.21.4 Fabric)",
+         "description" : "꾸한성 도둑들 (Minecraft 1.21.4 Fabric)",
          "icon" : "https://github.com/mchdistro/zzunwoo/raw/main/server-icon.png",
-         "id" : "belltag-1.21.4",
+         "id" : "thieves-1.21.4",
          "javaOptions" : {
             "platformOptions" : [
                {
@@ -239,22 +239,9 @@
             },
             {
                "artifact" : {
-                  "MD5" : "696f6a42cd3475d8436119e8aedc0f31",
-                  "size" : 23618,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/belltag-launcher-distro/mods/linring-opt-0.2.0%2Bmc1.21.4.jar"
-               },
-               "id" : "kr.chacademi.belltag:linring-opt:0.2.0+mc1.21.4@jar",
-               "name" : "Linring Opt",
-               "required" : {
-                  "value" : true
-               },
-               "type" : "FabricMod"
-            },
-            {
-               "artifact" : {
                   "path" : "options.txt",
                   "size" : 5322,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/belltag-launcher-distro/files/options.txt"
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/thieves-launcher-distro/files/options.txt"
                },
                "id" : "options.txt",
                "name" : "options.txt",
@@ -263,8 +250,8 @@
             {
                "artifact" : {
                   "path" : "servers.dat",
-                  "size" : 102,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/belltag-launcher-distro/files/servers.dat"
+                  "size" : 93,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/thieves-launcher-distro/files/servers.dat"
                },
                "id" : "servers.dat",
                "name" : "servers.dat",
@@ -274,7 +261,7 @@
                "artifact" : {
                   "path" : "config/iris.properties",
                   "size" : 313,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/belltag-launcher-distro/files/config/iris.properties"
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/thieves-launcher-distro/files/config/iris.properties"
                },
                "id" : "iris.properties",
                "name" : "iris.properties",
@@ -284,14 +271,14 @@
                "artifact" : {
                   "path" : "shaderpacks/ComplementaryUnbound_r5.5.1.zip.txt",
                   "size" : 278,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/belltag-launcher-distro/files/shaderpacks/ComplementaryUnbound_r5.5.1.zip.txt"
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/thieves-launcher-distro/files/shaderpacks/ComplementaryUnbound_r5.5.1.zip.txt"
                },
                "id" : "ComplementaryUnbound_r5.5.1.zip.txt",
                "name" : "ComplementaryUnbound_r5.5.1.zip.txt",
                "type" : "File"
             }
          ],
-         "name" : "도아죠 방울술래잡기",
+         "name" : "꾸한성 도둑들",
          "version" : "1.0.0"
       }
    ],
