@@ -1,8 +1,8 @@
-# 꾸한성 도둑들 런처 배포 정보 (distribution)
+# 나니 래프트 런처 배포 정보 (distribution)
 
-런처가 읽는 주소: `https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/thieves-launcher-distro/distribution.json`
+런처가 읽는 주소: `https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/naniraft-launcher-distro/distribution.json`
 
-- 서버 주소 바꾸기: `tools/thieves.json` 의 `address` 수정 → `perl tools/build_distro.pl` → 커밋/푸시 (런처 다시 빌드할 필요 없음)
+- 서버 주소 바꾸기: `tools/naniraft.json` 의 `address` 수정 → `perl tools/build_distro.pl` → 커밋/푸시 (런처 다시 빌드할 필요 없음)
 - 처음 한 번만 까는 파일: `files/options.txt`, `files/servers.dat` (서버 하나, 리소스팩 자동 허용)
 - 런처 자동 업데이트 목록: `launcher/latest.yml`
-- 런처 소스: `claude/thieves-launcher` 브랜치
+- 런처 소스: `claude/naniraft-launcher` 브랜치

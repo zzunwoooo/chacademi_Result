@@ -1,11 +1,11 @@
 {
    "servers" : [
       {
-         "address" : "211.53.196.235:25820",
+         "address" : "211.53.196.231:25890",
          "autoconnect" : true,
-         "description" : "꾸한성 도둑들 (Minecraft 1.21.4 Fabric)",
+         "description" : "나니 래프트 (Minecraft 1.21.4 Fabric)",
          "icon" : "https://github.com/mchdistro/zzunwoo/raw/main/server-icon.png",
-         "id" : "thieves-1.21.4",
+         "id" : "naniraft-1.21.4",
          "javaOptions" : {
             "platformOptions" : [
                {
@@ -241,7 +241,7 @@
                "artifact" : {
                   "path" : "options.txt",
                   "size" : 5322,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/thieves-launcher-distro/files/options.txt"
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/naniraft-launcher-distro/files/options.txt"
                },
                "id" : "options.txt",
                "name" : "options.txt",
@@ -250,8 +250,8 @@
             {
                "artifact" : {
                   "path" : "servers.dat",
-                  "size" : 93,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/thieves-launcher-distro/files/servers.dat"
+                  "size" : 90,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/naniraft-launcher-distro/files/servers.dat"
                },
                "id" : "servers.dat",
                "name" : "servers.dat",
@@ -261,7 +261,7 @@
                "artifact" : {
                   "path" : "config/iris.properties",
                   "size" : 313,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/thieves-launcher-distro/files/config/iris.properties"
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/naniraft-launcher-distro/files/config/iris.properties"
                },
                "id" : "iris.properties",
                "name" : "iris.properties",
@@ -271,14 +271,14 @@
                "artifact" : {
                   "path" : "shaderpacks/ComplementaryUnbound_r5.5.1.zip.txt",
                   "size" : 278,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/thieves-launcher-distro/files/shaderpacks/ComplementaryUnbound_r5.5.1.zip.txt"
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/naniraft-launcher-distro/files/shaderpacks/ComplementaryUnbound_r5.5.1.zip.txt"
                },
                "id" : "ComplementaryUnbound_r5.5.1.zip.txt",
                "name" : "ComplementaryUnbound_r5.5.1.zip.txt",
                "type" : "File"
             }
          ],
-         "name" : "꾸한성 도둑들",
+         "name" : "나니 래프트",
          "version" : "1.0.0"
       }
    ],
