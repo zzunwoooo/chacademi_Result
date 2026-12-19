@@ -1,8 +1,8 @@
 {
-  "name": "thieves-launcher",
+  "name": "naniraft-launcher",
   "version": "1.0.0",
-  "productName": "Thieves",
-  "description": "꾸한성 도둑들 런처",
+  "productName": "NaniRaft",
+  "description": "나니 래프트 런처",
   "author": "gotiger (https://github.com/mchlauncher/)",
   "license": "UNLICENSED",
   "homepage": "https://github.com/zzunwoooo/chacademi_Result",

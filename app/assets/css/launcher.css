@@ -4018,40 +4018,40 @@ input:checked + .toggleSwitchSlider:before {
     margin-top: 110px;
 }
 
-/* ===== 꾸한성 도둑들 테마: 감옥 홀(어두운 돌 + 금빛 랜턴 + 붉은 전광판) ===== */
+/* ===== 나니 래프트 테마: 맑은 바다(물빛 청록 + 판자 나무색 + 밧줄 금빛) ===== */
 #landingContainer > #lower {
-    background: linear-gradient(to top, rgba(8, 6, 10, 0.92) 0%, rgba(8, 6, 10, 0.70) 55%, rgba(8, 6, 10, 0) 100%);
+    background: linear-gradient(to top, rgba(4, 34, 58, 0.90) 0%, rgba(6, 60, 96, 0.62) 55%, rgba(6, 60, 96, 0) 100%);
 }
 #launch_button {
-    color: #ffcc4d;
-    text-shadow: 0px 0px 8px rgba(255, 170, 40, 0.55);
+    color: #fff4d6;
+    text-shadow: 0px 0px 8px rgba(64, 200, 255, 0.65);
 }
 #launch_button:hover,
 #launch_button:focus {
-    color: #ffe08a;
-    text-shadow: 0px 0px 18px #ffb52e, 0px 0px 26px rgba(230, 40, 32, 0.8);
+    color: #ffffff;
+    text-shadow: 0px 0px 16px #5fd8ff, 0px 0px 26px rgba(255, 210, 120, 0.75);
 }
 #launch_button:active {
-    color: #e0a93a;
-    text-shadow: 0px 0px 14px #e0a93a;
+    color: #d8f4ff;
+    text-shadow: 0px 0px 12px #3bb8e8;
 }
 .bot_divider {
-    background: rgba(255, 190, 80, 0.55) !important;
+    background: rgba(230, 200, 140, 0.6) !important;
 }
 #server_selection_button:hover,
 #server_selection_button:focus {
-    color: #ffcc4d;
-    text-shadow: 0px 0px 14px rgba(255, 170, 40, 0.8);
+    color: #ffe2a0;
+    text-shadow: 0px 0px 14px rgba(95, 216, 255, 0.85);
 }
 #launch_progress[value]::-webkit-progress-value {
-    background: linear-gradient(to right, #b3261e, #ffb52e) !important;
-    box-shadow: 0px 0px 10px rgba(255, 140, 40, 0.7);
+    background: linear-gradient(to right, #1f8fd1, #5fe0d0) !important;
+    box-shadow: 0px 0px 10px rgba(95, 216, 255, 0.7);
 }
 #launch_progress_label, #launch_details_text {
-    color: #ffe3a3;
+    color: #e6f8ff;
 }
 #welcomeButton:hover, #welcomeButton:focus,
 #loginButton:hover, #loginButton:focus {
-    color: #ffcc4d;
-    text-shadow: 0px 0px 14px rgba(255, 170, 40, 0.8);
+    color: #ffe2a0;
+    text-shadow: 0px 0px 14px rgba(95, 216, 255, 0.85);
 }
