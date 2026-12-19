@@ -1,8 +1,8 @@
 {
-  "name": "endrun-launcher",
-  "version": "1.0.2",
-  "productName": "EnderRun",
-  "description": "케쿠의 놀이터 런처",
+  "name": "harune-launcher",
+  "version": "1.0.0",
+  "productName": "HaruneDiamond",
+  "description": "연대책임 다이아서버 런처",
   "author": "gotiger (https://github.com/mchlauncher/)",
   "license": "UNLICENSED",
   "homepage": "https://github.com/zzunwoooo/chacademi_Result",
