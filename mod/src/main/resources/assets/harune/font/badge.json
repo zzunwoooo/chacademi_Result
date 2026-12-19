@@ -1,0 +1,10 @@
+{
+  "providers": [
+    {"type": "bitmap", "file": "harune:font/badge_top.png",    "height": 10, "ascent": 9, "chars": [""]},
+    {"type": "bitmap", "file": "harune:font/badge_upper.png",  "height": 10, "ascent": 9, "chars": [""]},
+    {"type": "bitmap", "file": "harune:font/badge_middle.png", "height": 10, "ascent": 9, "chars": [""]},
+    {"type": "bitmap", "file": "harune:font/badge_lower.png",  "height": 10, "ascent": 9, "chars": [""]},
+    {"type": "bitmap", "file": "harune:font/badge_slave.png",  "height": 10, "ascent": 9, "chars": [""]},
+    {"type": "bitmap", "file": "harune:font/badge_none.png",   "height": 10, "ascent": 9, "chars": [""]}
+  ]
+}

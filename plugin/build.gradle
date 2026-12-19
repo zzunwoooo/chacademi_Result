@@ -1,0 +1,19 @@
+plugins { id 'java' }
+
+group = 'com.harune'
+version = '0.1.0'
+
+repositories {
+    mavenCentral()
+    maven { url = 'https://repo.papermc.io/repository/maven-public/' }
+}
+
+dependencies {
+    compileOnly 'io.papermc.paper:paper-api:1.21.4-R0.1-SNAPSHOT'
+    compileOnly files('libs/donation-bukkit-2.0.2.jar')
+    compileOnly files('libs/Citizens-2.0.37-b3725.jar')
+}
+
+java { toolchain.languageVersion = JavaLanguageVersion.of(21) }
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+jar { archiveFileName = 'HaruneDiamond.jar' }

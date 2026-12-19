@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "harune",
+  "version": "${version}",
+  "name": "연대책임 다이아서버 UI",
+  "description": "하루네 연대책임 다이아서버 전용 화면 (공동 목표, 기여도 순위, 칭호, 후원 알림)",
+  "authors": ["Chacademi"],
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.harune.client.HaruneClient"]
+  },
+  "mixins": ["harune.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

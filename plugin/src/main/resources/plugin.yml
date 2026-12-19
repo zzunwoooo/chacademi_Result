@@ -1,0 +1,66 @@
+name: HaruneDiamond
+version: 0.1.0
+main: com.harune.dia.HPlugin
+api-version: '1.21'
+description: "하루네 연대책임 다이아서버 (납품 · 목표 · 5분 유예 · 교환소 · 강화 · 서열 · 후원 · 괴롭히기)"
+softdepend: [donation, Citizens, TAB]
+commands:
+  납품:
+    description: "거점에서 다이아 납품"
+    usage: "/납품 [개수]"
+  순위:
+    description: "전체 납품 순위 보기"
+    usage: "/순위"
+  닉네임:
+    description: "표시 닉네임 등록"
+    usage: "/닉네임 <이름>"
+  명령어:
+    description: "쓸 수 있는 명령어 보기"
+    usage: "/명령어"
+  시작:
+    description: "10초 카운트다운 후 시작"
+    usage: "/시작"
+    permission: harune.admin
+  일시정지:
+    description: "제한 시간·유예·후원 처리를 멈춤 (다시 입력하면 재개)"
+    usage: "/일시정지"
+    permission: harune.admin
+  남은시간:
+    description: "남은 제한 시간 변경"
+    usage: "/남은시간 <분>"
+    permission: harune.admin
+  목표설정:
+    description: "목표 다이아 변경"
+    usage: "/목표설정 <개수>"
+    permission: harune.admin
+  납품추가:
+    description: "납품 수 직접 가감"
+    usage: "/납품추가 <개수> [닉네임]"
+    permission: harune.admin
+  기여도초기화:
+    description: "전원 납품 기록 초기화"
+    usage: "/기여도초기화"
+    permission: harune.admin
+  후원:
+    description: "후원 수동 발동"
+    usage: "/후원 <후원자> <스트리머> <개수>"
+  이벤트:
+    description: "괴롭히기 이벤트 직접 발동 (시험용)"
+    usage: "/이벤트 <이름> [닉네임]"
+    permission: harune.admin
+  닉네임변경:
+    description: "닉네임 강제 변경"
+    usage: "/닉네임변경 <대상> <이름|해제>"
+    permission: harune.admin
+  서열갱신:
+    description: "칭호와 순위판 강제 갱신"
+    usage: "/서열갱신"
+    permission: harune.admin
+  하루네:
+    description: "관리 명령 (거점짓기·리로드·인챈트 지급·게임 초기화)"
+    usage: "/하루네 도움말"
+    permission: harune.admin
+permissions:
+  harune.admin:
+    description: "관리 명령"
+    default: op

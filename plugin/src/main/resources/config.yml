@@ -1,0 +1,65 @@
+# 하루네 연대책임 다이아서버 설정. 값을 바꾼 뒤 /하루네 리로드
+# (제안) 표시가 붙은 값은 기획안의 제안값입니다.
+
+game:
+  start-goal: 100            # 시작 목표
+  min-goal: 1                # 감소 후원으로 내려갈 수 있는 최저 목표
+  duration-minutes: 480      # 제한 시간 8시간
+  grace-seconds: 300         # 5분 유예
+  extend-on-grace: true      # 제한 시간이 끝날 때 유예 중이면 유예가 끝날 때까지 연장 (확인 4)
+  start-countdown: 10        # /시작 카운트다운 초
+  allow-nether: true         # (확인 6)
+  allow-end: false           # (확인 6)
+  # 참여자에서 빼는 계정 (관리자·촬영용). 순위·단체 이벤트에 들어가지 않는다
+  exclude: []
+
+base:
+  world: world
+  x: 0
+  y: 0
+  z: 0
+  radius: 24                 # 거점 반지름 (이 안에서는 블록 보호·몬스터 없음)
+
+donation:
+  enabled: true
+  allow-test: true           # donation 플러그인의 시험 후원도 받기
+  manual-for-all: false      # /후원 을 참여자 전원이 쓸 수 있게 (확인 9)
+  before-start: drop         # 시작 전에 들어온 실제 후원: drop = 무시, queue = 시작하면 처리
+  gap-ms: 900                # 후원 처리 사이 간격
+  burst-gap-ms: 1500         # 10연차 간격
+
+shop:
+  # id: [이름, 가격, 분류]  — 실제 지급은 Shop.java
+  bread: 1
+  steak: 2
+  golden_carrot: 3
+  torch: 1
+  water: 1
+  shield: 2
+  iron_set: 8
+  diamond_set: 24
+  return_scroll: 2
+  insurance: 5
+  night_vision: 2
+  swiftness: 3
+  haste: 8
+
+enchant:
+  station-cost: 5            # 강화대 1회 다이아 (확인 7)
+  table-chance: 0.30         # 마법 부여대 결과마다 커스텀이 붙을 확률 (확인 8)
+  max-custom: 2              # 곡괭이 하나에 붙는 커스텀 최대 종류
+
+nickname:
+  min: 2
+  max: 8
+  pattern: "^[가-힣0-9]+$"
+  rule-text: "한글·숫자 {min}~{max}글자"
+  force-on-join: true
+  banned: []
+
+rank:
+  # 칭호 구간 (18명 기준). 인원이 다르면 비율로 맞춘다
+  top: 1        # 대주주
+  upper: 5      # 상위권 끝 순위
+  middle: 12    # 중위권 끝 순위
+  base-players: 18
