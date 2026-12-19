@@ -61,6 +61,13 @@ for my $fn (sort grep { /^santa-snow-.*\.jar$/ } readdir($dh)) {
     push @mods, { id => "com.santa:santa-snow:$ver\@jar", name => "Santa Snow", type => 'FabricMod',
                   required => { value => JSON::PP::true }, artifact => artifact("mods/$fn", 1) };
 }
+# 모델 최적화 모드 (정지한 모델을 구역별로 구워 그림, 렉 줄이기)
+opendir($dh, "$ROOT/mods") or die $!;
+for my $fn (sort grep { /^linring-opt-.*\.jar$/ } readdir($dh)) {
+    (my $ver = $fn) =~ s/^linring-opt-//; $ver =~ s/\.jar$//;
+    push @mods, { id => "kr.chacademi.santa:linring-opt:$ver\@jar", name => "Model Optimizer", type => 'FabricMod',
+                  required => { value => JSON::PP::true }, artifact => artifact("mods/$fn", 1) };
+}
 closedir($dh);
 
 # 설정 파일: MD5 없음 = 없을 때만 깔고, 이미 있으면 유저 설정 유지
