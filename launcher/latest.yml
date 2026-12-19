@@ -1,8 +1,8 @@
 version: 1.0.0
 files:
-  - url: https://github.com/zzunwoooo/chacademi_Result/releases/download/thieves-launcher-1.0.0/Thieves-setup-1.0.0.exe
-    sha512: ZTJ0/X1SgfUy4NyMoceACfXDWUolVLo4oGBKDbGp9m9DFESnkim6PX1JWBBzsEbGv2Xwa2hV0lUkExFLbvJy/A==
-    size: 99940440
-path: https://github.com/zzunwoooo/chacademi_Result/releases/download/thieves-launcher-1.0.0/Thieves-setup-1.0.0.exe
-sha512: ZTJ0/X1SgfUy4NyMoceACfXDWUolVLo4oGBKDbGp9m9DFESnkim6PX1JWBBzsEbGv2Xwa2hV0lUkExFLbvJy/A==
-releaseDate: '2026-12-19T08:22:30.317Z'
+  - url: https://github.com/zzunwoooo/chacademi_Result/releases/download/naniraft-launcher-1.0.0/NaniRaft-setup-1.0.0.exe
+    sha512: OCxq9i/9FmWskfzMI5KRWRYNldlcKEiFmMuJ5g82d9rFSWBcrZtw37sBYfyUeUSDqSmsQRa8fEgOYaLj3v/F0g==
+    size: 99971262
+path: https://github.com/zzunwoooo/chacademi_Result/releases/download/naniraft-launcher-1.0.0/NaniRaft-setup-1.0.0.exe
+sha512: OCxq9i/9FmWskfzMI5KRWRYNldlcKEiFmMuJ5g82d9rFSWBcrZtw37sBYfyUeUSDqSmsQRa8fEgOYaLj3v/F0g==
+releaseDate: '2026-12-19T09:15:28.705Z'
