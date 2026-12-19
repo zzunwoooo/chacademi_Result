@@ -1,8 +1,8 @@
 version: 1.0.0
 files:
-  - url: https://github.com/zzunwoooo/chacademi_Result/releases/download/harune-launcher-1.0.0/HaruneDiamond-setup-1.0.0.exe
-    sha512: z+Z5nyKHIhTb+yqJzjL0JMcdYO4QzFGD/bOlaQLHOu1Dp5LTO0+JmoFoaYi6gGkeH8NRcgKFe4D8pSsTuNKL1Q==
-    size: 99717729
-path: https://github.com/zzunwoooo/chacademi_Result/releases/download/harune-launcher-1.0.0/HaruneDiamond-setup-1.0.0.exe
-sha512: z+Z5nyKHIhTb+yqJzjL0JMcdYO4QzFGD/bOlaQLHOu1Dp5LTO0+JmoFoaYi6gGkeH8NRcgKFe4D8pSsTuNKL1Q==
-releaseDate: '2026-12-19T08:31:37.796Z'
+  - url: https://github.com/zzunwoooo/chacademi_Result/releases/download/apoc-launcher-1.0.0/Apocalypse-setup-1.0.0.exe
+    sha512: sHCM6For5W3DDbLC18c2TEsAMukyD93FngKb5VY8zmbGaU8yEjqtjrYYcelLO8n9i7aLGAuj2m15+CsrZ1rOZA==
+    size: 98410080
+path: https://github.com/zzunwoooo/chacademi_Result/releases/download/apoc-launcher-1.0.0/Apocalypse-setup-1.0.0.exe
+sha512: sHCM6For5W3DDbLC18c2TEsAMukyD93FngKb5VY8zmbGaU8yEjqtjrYYcelLO8n9i7aLGAuj2m15+CsrZ1rOZA==
+releaseDate: '2026-12-19T13:16:55.510Z'

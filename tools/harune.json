@@ -1,8 +1,0 @@
-{
-  "serverId": "harune-diamond-1.21.4",
-  "name": "연대책임 다이아서버",
-  "description": "연대책임 다이아서버 (Minecraft 1.21.4 Fabric)",
-  "address": "211.53.196.231:25900",
-  "serverListName": "연대책임 다이아서버",
-  "rawBase": "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/harune-launcher-distro/"
-}

@@ -3,7 +3,7 @@
 # - 기본은 원래 통합런처 배포 정보(tools/base-distribution.json)를 그대로 쓰고
 # - 서버 id/이름/주소만 바꾸고, 하루네 UI 모드를 추가하고,
 # - options.txt / servers.dat 는 우리 것으로 바꾼다 (MD5 를 비워서 처음 한 번만 깔림 → 유저가 바꾼 설정을 덮어쓰지 않음)
-# 사용: perl tools/build_distro.pl   (주소 바꿀 땐 tools/harune.json 의 address 만 고치고 다시 실행)
+# 사용: perl tools/build_distro.pl   (주소 바꿀 땐 tools/apoc.json 의 address 만 고치고 다시 실행)
 use strict; use warnings;
 use JSON::PP; use Digest::MD5; use File::Basename; use File::Spec; use Cwd 'abs_path';
 
@@ -12,7 +12,7 @@ my $json = JSON::PP->new->utf8->canonical->pretty;
 sub slurp { my $p = shift; open(my $h, '<:raw', $p) or die "$p: $!"; local $/; my $s = <$h>; close $h; return $s; }
 sub md5 { my $p = shift; open(my $h, '<:raw', $p) or die "$p: $!"; my $d = Digest::MD5->new->addfile($h)->hexdigest; close $h; return $d; }
 
-my $cfg  = $json->decode(slurp("$ROOT/tools/harune.json"));
+my $cfg  = $json->decode(slurp("$ROOT/tools/apoc.json"));
 my $base = $json->decode(slurp("$ROOT/tools/base-distribution.json"));
 my $RAW  = $cfg->{rawBase};
 
@@ -57,8 +57,8 @@ my @mods = grep { !($_->{type} eq 'File' && $replace{$_->{id}}) } @{ $s->{module
 # 서버 UI 모드 (다이아서버 UI)
 opendir(my $dh, "$ROOT/mods") or die $!;
 for my $fn (sort grep { /\.jar$/ } readdir($dh)) {
-    (my $ver = $fn) =~ s/^harune-ui-//; $ver =~ s/\.jar$//;
-    push @mods, { id => "com.harune:harune-ui:$ver\@jar", name => "\x{b2e4}\x{c774}\x{c544}\x{c11c}\x{bc84} UI", type => 'FabricMod',
+    (my $ver = $fn) =~ s/^apoc-ui-//; $ver =~ s/\.jar$//;
+    push @mods, { id => "com.apoc:apoc-ui:$ver\@jar", name => "\x{c544}\x{d3ec}\x{cee4}\x{b9bd}\x{c2a4} UI", type => 'FabricMod',
                   required => { value => JSON::PP::true }, artifact => artifact("mods/$fn", 1) };
 }
 closedir($dh);

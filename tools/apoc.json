@@ -1,0 +1,8 @@
+{
+  "serverId": "kimokdok-apocalypse-1.21.4",
+  "name": "김옥독 아포칼립스",
+  "description": "김옥독 아포칼립스 (Minecraft 1.21.4 Fabric)",
+  "address": "211.53.196.231:25910",
+  "serverListName": "김옥독 아포칼립스",
+  "rawBase": "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/apoc-launcher-distro/"
+}

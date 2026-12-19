@@ -140,7 +140,7 @@ key_key.hotbar.6:key.keyboard.6
 key_key.hotbar.7:key.keyboard.7
 key_key.hotbar.8:key.keyboard.8
 key_key.hotbar.9:key.keyboard.9
-key_key.wi_zoom.zoom:key.keyboard.z
+key_key.wi_zoom.zoom:key.keyboard.h
 key_key.journeymap.zoom_in:key.keyboard.equal
 key_key.journeymap.zoom_out:key.keyboard.minus
 key_key.journeymap.minimap_type:key.keyboard.left.bracket
@@ -168,5 +168,9 @@ key_key.koreanpatch.toggle_ime:key.keyboard.i
 key_key.plasmovoice.settings:key.keyboard.v
 key_iris.keybind.reload:key.keyboard.unknown
 key_iris.keybind.toggleShaders:key.keyboard.k
-key_iris.keybind.shaderPackSelection:key.keyboard.o
+key_iris.keybind.shaderPackSelection:key.keyboard.unknown
 key_iris.keybind.wireframe:key.keyboard.unknown
+key_key.apoc.ping:key.keyboard.z
+key_key.apoc.rescue_call:key.keyboard.g
+key_key.apoc.rescue_hold:key.keyboard.r
+key_key.apoc.party:key.keyboard.o
