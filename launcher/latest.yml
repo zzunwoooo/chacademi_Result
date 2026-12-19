@@ -1,8 +1,8 @@
-version: 1.0.2
+version: 1.0.0
 files:
-  - url: https://github.com/zzunwoooo/chacademi_Result/releases/download/endrun-launcher-1.0.2/EnderRun-setup-1.0.2.exe
-    sha512: fhglZvrpfVCvuSTbiDV1mmQpqMWgVFAeM7l5FM6bfMRH0cN3vPahoTD7qDXQJ30JCivj3k0ChOiPCsVK2/YhDQ==
-    size: 99383503
-path: https://github.com/zzunwoooo/chacademi_Result/releases/download/endrun-launcher-1.0.2/EnderRun-setup-1.0.2.exe
-sha512: fhglZvrpfVCvuSTbiDV1mmQpqMWgVFAeM7l5FM6bfMRH0cN3vPahoTD7qDXQJ30JCivj3k0ChOiPCsVK2/YhDQ==
-releaseDate: '2026-12-12T04:29:49.625Z'
+  - url: https://github.com/zzunwoooo/chacademi_Result/releases/download/harune-launcher-1.0.0/HaruneDiamond-setup-1.0.0.exe
+    sha512: z+Z5nyKHIhTb+yqJzjL0JMcdYO4QzFGD/bOlaQLHOu1Dp5LTO0+JmoFoaYi6gGkeH8NRcgKFe4D8pSsTuNKL1Q==
+    size: 99717729
+path: https://github.com/zzunwoooo/chacademi_Result/releases/download/harune-launcher-1.0.0/HaruneDiamond-setup-1.0.0.exe
+sha512: z+Z5nyKHIhTb+yqJzjL0JMcdYO4QzFGD/bOlaQLHOu1Dp5LTO0+JmoFoaYi6gGkeH8NRcgKFe4D8pSsTuNKL1Q==
+releaseDate: '2026-12-19T08:31:37.796Z'
