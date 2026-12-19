@@ -21,6 +21,7 @@ import javax.imageio.ImageIO;
 public class Preview {
     static final File TEX = new File("src/main/resources/assets/harune/textures/ui");
     static File skins;
+    static File BGDIR;
     static long NOW = 1_000_000;
     static com.harune.ui.NickUi nick;
 
@@ -63,6 +64,14 @@ public class Preview {
             Graphics2D g2 = (Graphics2D) g.create();
             g2.scale(k, k);
             Paint.text(g2, s, left, y, px, c);
+            g2.dispose();
+        }
+        public double textWX(String s, double px, int st) { return Paint.width(s, px, st); }
+        public void textX(String s, double x, double y, double px, int anchor, int argb, int st) {
+            double w = Paint.width(s, px, st), left = anchor == 1 ? x - w / 2 : anchor == 2 ? x - w : x;
+            Graphics2D g2 = (Graphics2D) g.create();
+            g2.scale(k, k);
+            Paint.text(g2, s, left, y, px, argb, st);
             g2.dispose();
         }
         public void face(String u, double x, double y, double s, double a) {
@@ -142,6 +151,7 @@ public class Preview {
                 + "\"top\":[{\"n\":\"" + n1 + "\",\"c\":31,\"b\":0},{\"n\":\"" + NICK[1] + "\",\"c\":24,\"b\":1},{\"n\":\"" + NICK[2] + "\",\"c\":19,\"b\":1}],"
                 + "\"logs\":[\"별풍선요정 → 유복실  괴롭히기 · 싱크홀\",\"킴광부 다이아 +3 납품\",\"익명의후원자  증가 +1\"]}";
         St.state(j(s), NOW - 400);
+        St.goalAt = 0; St.goalDir = 0; St.deliveredAt = 0;
         St.names(j("{\"map\":{}}"));
     }
 
@@ -155,11 +165,52 @@ public class Preview {
         St.effects.add(e);
     }
 
+    // 새 화면 시안: 실제 게임 화면 그림을 깔고 HudNew 를 그린다
+    static void mockShot(File out, String name, File bg, int v) throws Exception {
+        int W = 1920, H = 1080;
+        BufferedImage im = new BufferedImage(W, H, BufferedImage.TYPE_INT_RGB);
+        Graphics2D g = im.createGraphics();
+        Paint.hints(g);
+        g.drawImage(Paint.scaled(ImageIO.read(bg), W, H), 0, 0, null);
+        g.setColor(new Color(255, 255, 255, 200));
+        g.fillRect(W / 2 - 1, H / 2 - 9, 2, 18); g.fillRect(W / 2 - 9, H / 2 - 1, 18, 2);
+        com.harune.ui.HudNew.V = v;
+        com.harune.ui.HudNew.draw(new AwtG(g, W, H, 1));
+        g.dispose();
+        ImageIO.write(im, "png", new File(out, name + ".png"));
+        System.out.println("OK " + name);
+    }
+
+    static void mock(File out, String bgDir) throws Exception {
+        File cave = new File(bgDir, "bg_cave.png"), over = new File(bgDir, "bg_over.png");
+        for (int v = 1; v <= 2; v++) {
+            base("RUN", 150, 42, 6 * 3600 + 1234, -1, 12, 4, 1, false);
+            banner("별풍선요정", 200, "괴롭히기 · 싱크홀", "bad", "icons/sinkhole", "유복실", 900);
+            banner("익명의후원자", 50, "목표 +1", "bad", "icons/goal_up", "", 2500);
+            St.goalAt = NOW - 500; St.goalDir = 1;
+            effect("reverse", "거꾸로 조작", 7000, 10000);
+            effect("seal", "칸 봉인", 21000, 30000);
+            mockShot(out, "새시안" + v + "_동굴", cave, v);
+            mockShot(out, "새시안" + v + "_밝은곳", over, v);
+            base("RUN", 150, 151, 2 * 3600 + 15, 263, 31, 1, 0, false);
+            St.deliveredAt = NOW - 200; St.goalDir = 0;
+            banner("큰손", 2000, "괴롭히기 10연차 (4/10) · 모루 낙하", "bad", "", "나는상윤", 300);
+            banner("밥사주는사람", 33, "밥 · 빵 4개", "good", "", "하루네", 2200);
+            St.queue.add("큰손 → 나는상윤  괴롭히기 10연차 (남은 6회)");
+            mockShot(out, "새시안" + v + "_유예중", cave, v);
+        }
+    }
+
     static void shot(File out, String name, int W, int H, String bg) throws Exception {
         BufferedImage im = new BufferedImage(W, H, BufferedImage.TYPE_INT_RGB);
         Graphics2D g = im.createGraphics();
         Paint.hints(g);
-        background(g, W, H, bg);
+        File bf = BGDIR == null ? null : new File(BGDIR, "bg_" + (bg.equals("cave") ? "cave" : "over") + ".png");
+        if (bf != null && bf.isFile()) {
+            g.drawImage(Paint.scaled(ImageIO.read(bf), W, H), 0, 0, null);
+            g.setColor(new Color(255, 255, 255, 200));
+            g.fillRect(W / 2 - 1, H / 2 - 9, 2, 18); g.fillRect(W / 2 - 9, H / 2 - 1, 18, 2);
+        } else background(g, W, H, bg);
         double k = Math.min(W / 1920.0, H / 1080.0);
         AwtG ag = new AwtG(g, W / k, H / k, k);
         HudUi.draw(ag);
@@ -173,6 +224,8 @@ public class Preview {
         skins = new File(a[0]);
         File out = new File(a[1]);
         out.mkdirs();
+        if (a.length > 2) BGDIR = new File(a[2]);
+        if (a.length > 3) { mock(out, a[2]); return; }
 
         base("RUN", 150, 42, 6 * 3600 + 1234, -1, 12, 4, 1, false);
         banner("별풍선요정", 200, "괴롭히기 · 싱크홀", "bad", "icons/sinkhole", "유복실", 900);

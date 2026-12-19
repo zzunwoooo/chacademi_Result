@@ -22,6 +22,8 @@ final class Sub implements G {
     @Override public void grad(double x, double y, double w, double h, int l, int r) { b.grad(X(x), Y(y), w * k, h * k, l, r); }
     @Override public double textW(String s, double px) { return b.textW(s, px * k) / k; }
     @Override public void text(String s, double x, double y, double px, int anchor, int c) { b.text(s, X(x), Y(y), px * k, anchor, c); }
+    @Override public double textWX(String s, double px, int st) { return b.textWX(s, px * k, st) / k; }
+    @Override public void textX(String s, double x, double y, double px, int anchor, int c, int st) { b.textX(s, X(x), Y(y), px * k, anchor, c, st); }
     @Override public void face(String u, double x, double y, double s, double a) { b.face(u, X(x), Y(y), s * k, a); }
     @Override public double aspect(String n) { return b.aspect(n); }
     @Override public void wheel(String key, int[] cols, String[] labels, double cx, double cy, double r, double deg, double a) { b.wheel(key, cols, labels, X(cx), Y(cy), r * k, deg, a); }

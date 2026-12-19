@@ -31,32 +31,38 @@ public final class NickUi {
     public void showError(String text) { error = text == null ? "" : text; sentAt = 0; }
 
     public void draw(G g) {
+        // [기능:화면 다시 디자인] 2안 모양: 판 없이 어둡게 깐 화면 위에 글자·밑줄 입력 칸·작은 버튼
         long now = g.now();
-        g.rect(0, 0, g.vw(), g.vh(), 0xB0080A0E);
-        double w = 600, h = 300, x = (g.vw() - w) / 2, y = (g.vh() - h) / 2, cx = g.vw() / 2;
-        g.box(x, y, w, h, 0, 0, 0xF20D1015, 0x1FFFFFFF);
-        g.rect(x, y, w, 3, 0xFFFFC94A);
-        g.text(first ? "닉네임을 정해 주세요" : "닉네임 바꾸기", x + 32, y + 46, 26, 0, 0xFFF4F6FA);
-        g.text(rule + "  ·  영어는 쓸 수 없어요", x + 32, y + 80, 14, 0, 0xFF9AA3B2);
-        // 입력 칸
-        double ix = x + 32, iw = w - 64, ih = 52, iy = y + 108;
-        g.box(ix, iy, iw, ih, 0, 0, 0xFF161A21, 0x40FFFFFF);
-        g.rect(ix, iy + ih - 2, iw, 2, 0xFFFFC94A);
-        double fs = 30, fx = ix + 12;
-        g.face(self, fx, iy + (ih - fs) / 2, fs, 1);
-        double tx = fx + fs + 14, maxW = ix + iw - 16 - tx, px = 24;
-        while (px > 16 && g.textW(input, px) > maxW) px -= 1;
-        if (input.isEmpty()) g.text("여기에 적어 주세요", tx, iy + ih / 2, 20, 0, 0xFF5F6775);
-        else g.text(input, tx, iy + ih / 2, px, 0, 0xFFFFFFFF);
-        if (now / 500 % 2 == 0) g.rect(tx + g.textW(input, px) + 3, iy + ih * 0.25, 2, ih * 0.5, 0xFFFFC94A);
+        int W = HudNew.WHITE, S = HudNew.SUB, GOLD = HudNew.GOLD, B = Paint.SHADOW, L = Paint.SHADOW | Paint.LIGHT;
+        g.rect(0, 0, g.vw(), g.vh(), 0xC805070A);
+        double cx = g.vw() / 2, y = g.vh() / 2 - 120, w = 520, x = cx - w / 2;
+        String title = first ? "닉네임을 정해 주세요" : "닉네임 바꾸기";
+        g.textX(title, cx, y, 34, 1, W, B);
+        double tw = g.textWX(title, 34, B);
+        HudNew.line(g, cx - tw / 2 - 26 - 120, y, 120, 2, GOLD, 120, 0);
+        HudNew.line(g, cx + tw / 2 + 26, y, 120, 2, GOLD, 0, 120);
+        g.textX(rule + "  ·  영어는 쓸 수 없어요", cx, y + 40, 15, 1, S, L);
+        // 입력 칸: 밑줄만
+        double iy = y + 112, fs = 30;
+        double px = 28, maxW = w - fs - 30;
+        while (px > 18 && g.textWX(input, px, B) > maxW) px -= 1;
+        double inW = input.isEmpty() ? g.textWX("여기에 적어 주세요", 22, L) : g.textWX(input, px, B);
+        double gx = cx - (fs + 14 + inW) / 2;
+        g.face(self, gx, iy - fs / 2, fs, 1);
+        double tx = gx + fs + 14;
+        if (input.isEmpty()) g.textX("여기에 적어 주세요", tx, iy, 22, 0, HudNew.DIM, L);
+        else g.textX(input, tx, iy, px, 0, W, B);
+        if (now / 500 % 2 == 0) g.rect(input.isEmpty() ? tx - 8 : tx + inW + 3, iy - 15, 2, 30, GOLD);
+        HudNew.line(g, x, iy + 30, w, 1, 0x60FFFFFF, 80, 80);
+        HudNew.line(g, x + 60, iy + 30, w - 120, 2, GOLD, 120, 120);
         // 안내 / 오류
         boolean waiting = sentAt > 0 && now - sentAt < 3000;
-        if (!error.isEmpty()) g.fit(error, x + 32, iy + ih + 26, 15, 0, 0xFFFF4D5E, iw);
-        else g.text(waiting ? "확인하는 중…" : "엔터를 누르거나 확인을 누르세요", x + 32, iy + ih + 26, 14, 0, 0xFF9AA3B2);
-        // 확인 버튼 (오른쪽 아래)
-        bw = 160; bh = 46; bx = x + w - 32 - bw; by = y + h - 32 - bh;
-        g.box(bx, by + (down ? 2 : 0), bw, bh, 0, 0, 0xFFFFC94A, 0);
-        g.text("확인", bx + bw / 2, by + bh / 2 + (down ? 2 : 0), 19, 1, 0xFF0D1015);
+        if (!error.isEmpty()) g.fitX(error, cx, iy + 64, 15, 1, HudNew.BAD, w, B);
+        else g.textX(waiting ? "확인하는 중…" : "엔터를 누르거나 확인을 누르세요", cx, iy + 64, 14, 1, S, L);
+        // 확인 버튼
+        bw = 180; bh = 44; bx = cx - bw / 2; by = iy + 104;
+        g.box(bx, by + (down ? 2 : 0), bw, bh, 4, 0, GOLD, 0);
+        g.text("확인", bx + bw / 2, by + bh / 2 + (down ? 2 : 0), 18, 1, 0xFF14110A);
     }
 
     public void submit() {

@@ -55,6 +55,23 @@ public interface G {
     /** 흰색 단색 그림을 그 색으로 칠해서 */
     void tint(String name, double x, double y, double w, double h, int argb);
 
+    /** 글자 (st = Paint.LIGHT 가는 글씨 | Paint.SHADOW 부드러운 그림자). anchor·y 는 text 와 같음 */
+    void textX(String s, double x, double y, double px, int anchor, int argb, int st);
+
+    double textWX(String s, double px, int st);
+
+    /** textX + 너무 길면 줄이고 … */
+    default void fitX(String s, double x, double y, double px, int anchor, int argb, double maxW, int st) {
+        double p = px;
+        while (p > px * 0.72 && textWX(s, p, st) > maxW) p -= 1;
+        if (textWX(s, p, st) > maxW) {
+            String t = s;
+            while (t.length() > 1 && textWX(t + "…", p, st) > maxW) t = t.substring(0, t.length() - 1);
+            s = t.stripTrailing() + "…";
+        }
+        textX(s, x, y, p, anchor, argb, st);
+    }
+
     /** 효과음 (미리보기에서는 무시) */
     default void sound(String id, float pitch) { }
 

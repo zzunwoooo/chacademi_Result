@@ -186,6 +186,25 @@ public final class McG implements G {
         blit(p, left - pad, y - hh / 2, ((argb >>> 24) & 0xFF) / 255.0);
     }
 
+    @Override public double textWX(String s, double px, int st) { return Paint.width(s, px, st); }
+
+    @Override
+    public void textX(String s, double x, double y, double px, int anchor, int argb, int st) {
+        String c = Paint.clean(s);
+        if (c.isEmpty() || (argb >>> 24) == 0) return;
+        double w = Paint.width(c, px, st), pad = (st & Paint.SHADOW) != 0 ? Paint.spread(px) + 2 : 2, hh = px * 1.6 + pad * 2;
+        int pw = Math.max(1, (int) Math.ceil((w + pad * 2) * r)), ph = Math.max(1, (int) Math.ceil(hh * r));
+        if (pw > 4096) return;
+        int rgb = argb | 0xFF000000;
+        double pd = pad;
+        Piece p = piece("x|" + c + "|" + Math.round(px * 4) + "|" + st + "|" + Integer.toHexString(rgb) + "|" + Math.round(r * 1000), pw, ph, g -> {
+            g.scale(r, r);
+            Paint.text(g, c, pd, hh / 2, px, rgb, st);
+        });
+        double left = anchor == 1 ? x - w / 2 : anchor == 2 ? x - w : x;
+        blit(p, left - pad, y - hh / 2, ((argb >>> 24) & 0xFF) / 255.0);
+    }
+
     @Override
     public void wheel(String key, int[] colors, String[] labels, double cx, double cy, double rad, double deg, double alpha) {
         if (rad <= 0 || alpha <= 0.003) return;

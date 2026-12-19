@@ -153,4 +153,100 @@ public final class Paint {
         g.dispose();
         return out;
     }
+
+    // [기능:새 화면 글자 시작] 가는 글씨·부드러운 그림자 (12/19 화면 다시 디자인)
+    public static final int LIGHT = 1, SHADOW = 2;
+    private static final Map<Integer, Font> LFONTS = new HashMap<>();
+
+    static Font font(double px, int st) {
+        if ((st & LIGHT) == 0) return font(px);
+        return LFONTS.computeIfAbsent((int) Math.round(px * 4), k -> new Font("Malgun Gothic", Font.PLAIN, 1).deriveFont((float) (k / 4.0)));
+    }
+
+    public static double width(String s, double px, int st) {
+        s = clean(s);
+        return s.isEmpty() ? 0 : font(px, st).getStringBounds(s, FRC).getWidth();
+    }
+
+    /** 그림자가 퍼지는 거리 (글자 크기 비율) */
+    public static double spread(double px) { return Math.max(2, px * 0.22); }
+
+    private static final Map<String, BufferedImage> SHADOWS = new HashMap<>();
+
+    /** 글자. st = LIGHT(가는 글씨) | SHADOW(사방으로 번지는 부드러운 그림자). x = 왼쪽 끝, yCenter = 세로 가운데 */
+    public static void text(Graphics2D g, String s, double x, double yCenter, double px, int argb, int st) {
+        s = clean(s);
+        if (s.isEmpty()) return;
+        Font f = font(px, st);
+        if ((st & SHADOW) != 0) {
+            double sc = Math.max(0.25, g.getTransform().getScaleX());
+            double sp = spread(px);
+            String key = s + "|" + Math.round(px * 4) + "|" + st + "|" + Math.round(sc * 1000);
+            String fs = s;
+            BufferedImage sh = SHADOWS.computeIfAbsent(key, k -> shadow(fs, f, px, sp, sc));
+            if (SHADOWS.size() > 600) SHADOWS.clear();
+            Graphics2D g2 = (Graphics2D) g.create();
+            double al = ((argb >>> 24) & 0xFF) / 255.0;
+            g2.setComposite(java.awt.AlphaComposite.getInstance(java.awt.AlphaComposite.SRC_OVER, (float) Math.min(1, al)));
+            g2.translate(x - sp, yCenter - px * 0.8 - sp + px * 0.06);
+            g2.scale(1 / sc, 1 / sc);
+            g2.drawImage(sh, 0, 0, null);
+            g2.dispose();
+        }
+        double mid = VMID.computeIfAbsent(s + "|" + (st & LIGHT), k -> f.deriveFont(100f).createGlyphVector(FRC, k.substring(0, k.lastIndexOf('|'))).getVisualBounds().getCenterY() / 100.0);
+        g.setFont(f);
+        g.setColor(new java.awt.Color(argb, true));
+        g.drawString(s, (float) x, (float) (yCenter - mid * px));
+    }
+
+    /** 글자 모양을 검게 찍고 흐리게 번진 그림. (0,0) = 글자 왼쪽 끝 - sp, 글자 세로 가운데 - px*0.8 - sp */
+    private static BufferedImage shadow(String s, Font f, double px, double sp, double sc) {
+        double w = f.getStringBounds(s, FRC).getWidth();
+        int W = Math.max(1, (int) Math.ceil((w + sp * 2) * sc)), H = Math.max(1, (int) Math.ceil((px * 1.6 + sp * 2) * sc));
+        BufferedImage m = new BufferedImage(W, H, BufferedImage.TYPE_INT_ARGB);
+        Graphics2D q = m.createGraphics();
+        hints(q);
+        q.scale(sc, sc);
+        double mid = f.deriveFont(100f).createGlyphVector(FRC, s).getVisualBounds().getCenterY() / 100.0;
+        q.setFont(f);
+        q.setColor(java.awt.Color.BLACK);
+        q.drawString(s, (float) sp, (float) (sp + px * 0.8 - mid * px));
+        q.dispose();
+        int[] a = new int[W * H];
+        for (int i = 0; i < a.length; i++) a[i] = (m.getRGB(i % W, i / W) >>> 24);
+        int r = Math.max(1, (int) Math.round(sp * sc / 2.2));
+        for (int pass = 0; pass < 3; pass++) { a = blurH(a, W, H, r); a = blurV(a, W, H, r); }
+        for (int i = 0; i < a.length; i++) {
+            int al = Math.min(255, (int) Math.round(a[i] * 2.5));
+            m.setRGB(i % W, i / W, (Math.min(240, al) << 24) | 0x05070A);
+        }
+        return m;
+    }
+
+    private static int[] blurH(int[] a, int W, int H, int r) {
+        int[] o = new int[a.length];
+        for (int y = 0; y < H; y++) {
+            int sum = 0, n = 0;
+            for (int x = -r; x < W + r; x++) {
+                if (x + r < W && x + r >= 0) { sum += a[y * W + x + r]; }
+                if (x - r - 1 >= 0) { sum -= a[y * W + x - r - 1]; }
+                if (x >= 0 && x < W) o[y * W + x] = sum / (2 * r + 1);
+            }
+        }
+        return o;
+    }
+
+    private static int[] blurV(int[] a, int W, int H, int r) {
+        int[] o = new int[a.length];
+        for (int x = 0; x < W; x++) {
+            int sum = 0;
+            for (int y = -r; y < H + r; y++) {
+                if (y + r < H && y + r >= 0) sum += a[(y + r) * W + x];
+                if (y - r - 1 >= 0) sum -= a[(y - r - 1) * W + x];
+                if (y >= 0 && y < H) o[y * W + x] = sum / (2 * r + 1);
+            }
+        }
+        return o;
+    }
+    // [기능:새 화면 글자 끝]
 }
