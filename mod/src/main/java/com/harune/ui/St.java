@@ -28,6 +28,11 @@ public final class St {
         public long at;
     }
 
+    // [기능:바닐라 효과 목록 시작] 물약 등 바닐라 효과 (클라이언트가 매 프레임 채움)
+    public static final class VFx { public String name; public long ms, max; public VFx(String n, long ms, long max) { name = n; this.ms = ms; this.max = max; } }
+    public static final List<VFx> vfx = new ArrayList<>();
+    public static final java.util.Map<String, Long> vfxMax = new java.util.HashMap<>();
+    // [기능:바닐라 효과 목록 끝]
     public static final class Effect {
         public String id, name, icon;
         public long ms, total, at;

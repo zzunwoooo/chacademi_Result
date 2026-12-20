@@ -190,10 +190,12 @@ public class Preview {
             St.goalAt = NOW - 500; St.goalDir = 1;
             effect("reverse", "거꾸로 조작", 7000, 10000);
             effect("seal", "칸 봉인", 21000, 30000);
+            St.vfx.clear(); St.vfx.add(new St.VFx("야간 투시", 460000, 480000)); St.vfx.add(new St.VFx("성급함", 252000, 300000));
             mockShot(out, "새시안" + v + "_동굴", cave, v);
             mockShot(out, "새시안" + v + "_밝은곳", over, v);
             base("RUN", 150, 151, 2 * 3600 + 15, 263, 31, 1, 0, false);
             St.deliveredAt = NOW - 200; St.goalDir = 0;
+            St.vfx.clear();
             banner("큰손", 2000, "괴롭히기 10연차 (4/10) · 모루 낙하", "bad", "", "나는상윤", 300);
             banner("밥사주는사람", 33, "밥 · 빵 4개", "good", "", "하루네", 2200);
             St.queue.add("큰손 → 나는상윤  괴롭히기 10연차 (남은 6회)");

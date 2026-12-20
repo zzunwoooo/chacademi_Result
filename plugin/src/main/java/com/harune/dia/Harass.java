@@ -207,7 +207,7 @@ final class Harass implements Listener {
     private void potion(Player p, PotionEffectType t, int sec, int amp) {
         PotionEffect cur = p.getPotionEffect(t);
         int ticks = sec * 20 + (cur != null && cur.getAmplifier() == amp ? cur.getDuration() : 0);
-        p.addPotionEffect(new PotionEffect(t, ticks, amp, false, true, true));
+        p.addPotionEffect(new PotionEffect(t, ticks, amp, false, true, false));   // 아이콘 끔: 모드 효과 목록에 이미 나옴
     }
 
     private void attr(Player p, Attribute a, NamespacedKey key, String flag, String label, int sec) {

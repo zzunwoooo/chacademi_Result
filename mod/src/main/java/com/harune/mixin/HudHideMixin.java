@@ -16,4 +16,11 @@ public class HudHideMixin {
     private void harune$hideSidebar(DrawContext ctx, RenderTickCounter tick, CallbackInfo ci) {
         if (St.has) ci.cancel();
     }
+
+    // [기능:바닐라 효과 아이콘 숨김 시작] 오른쪽 위 효과 네모가 후원 목록을 가려서 숨김 — 대신 모드 효과 목록에 이름·초로 보여 줌
+    @Inject(method = "renderStatusEffectOverlay", at = @At("HEAD"), cancellable = true, require = 0)
+    private void harune$hideEffects(DrawContext ctx, RenderTickCounter tick, CallbackInfo ci) {
+        if (St.has) ci.cancel();
+    }
+    // [기능:바닐라 효과 아이콘 숨김 끝]
 }

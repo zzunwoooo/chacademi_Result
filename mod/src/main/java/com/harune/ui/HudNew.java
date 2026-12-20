@@ -267,6 +267,18 @@ public final class HudNew {
             line(g, right - lw * f, y + 15, lw * f, 2, BAD, 0, 0);
             y += 40;
         }
+        // [기능:바닐라 효과 목록 시작]
+        for (St.VFx v : St.vfx) {
+            String sec = v.ms < 0 ? "∞" : v.ms >= 60000 ? (v.ms / 60000) + ":" + String.format("%02d", (v.ms / 1000) % 60) : (v.ms + 999) / 1000 + "초";
+            g.textX(sec, right, y, 14, 2, DIA, B);
+            g.fitX(v.name, right - g.textWX(sec, 14, B) - 10, y, 14, 2, WHITE, 180, B);
+            double lw = 200;
+            sline(g, right - lw, y + 15, lw, 2, 0x40FFFFFF, 40, 0);
+            double f = v.ms < 0 ? 1 : Math.min(1, v.ms / (double) Math.max(1, v.max));
+            line(g, right - lw * f, y + 15, lw * f, 2, DIA, 0, 0);
+            y += 40;
+        }
+        // [기능:바닐라 효과 목록 끝]
     }
 
     // ------------------------------------------------------------ 2안: 오른쪽 (한 줄씩)

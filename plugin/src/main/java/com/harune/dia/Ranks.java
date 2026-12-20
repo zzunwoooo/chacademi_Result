@@ -156,12 +156,19 @@ final class Ranks {
     }
 
     // ── 거점 순위판 (글자 표시 엔티티 하나) ─────────────────────
+    // [기능:순위판 자리·갱신 시작] 12/20 실제 화면 검수: 스폰 정면 위라 화면 위 가운데와 겹침 → 서북쪽 낮은 자리로, 목표가 바뀌어도 1초마다 갱신
+    private Component lastBoard;
     void updateBoard() {
         Location at = pl.base.boardLoc();
-        if (at == null) return;
+        if (at == null || !at.getChunk().isLoaded()) return;
         if (board == null || !board.isValid()) {
-            for (Entity e : at.getWorld().getNearbyEntities(at, 3, 4, 3))
-                if (e instanceof TextDisplay td && e.getScoreboardTags().contains("harune_board")) { board = td; break; }
+            board = null;
+            for (Entity e : at.getWorld().getNearbyEntities(at, 24, 12, 24)) {
+                if (!(e instanceof TextDisplay td) || !e.getScoreboardTags().contains("harune_board")) continue;
+                if (board == null && e.getLocation().distanceSquared(at) < 1) board = td;
+                else e.remove();   // 옛 자리의 순위판은 지움
+            }
+            lastBoard = null;
         }
         if (board == null || !board.isValid()) {
             if (!at.getChunk().isLoaded()) return;
@@ -171,9 +178,10 @@ final class Ranks {
                 t.setBackgroundColor(org.bukkit.Color.fromARGB(170, 12, 18, 30));
                 t.setLineWidth(400);
                 t.setPersistent(true);
+                t.setTransformation(new org.bukkit.util.Transformation(new org.joml.Vector3f(), new org.joml.AxisAngle4f(), new org.joml.Vector3f(0.8f, 0.8f, 0.8f), new org.joml.AxisAngle4f()));
             });
+            lastBoard = null;
         }
-        board.teleport(at);
         Component c = Component.text("기여도 순위", HPlugin.GOLD).decorate(TextDecoration.BOLD)
                 .append(Component.text("\n납품 " + pl.game.delivered + " / 목표 " + pl.game.goal + "\n", NamedTextColor.WHITE));
         int shown = 0;
@@ -185,8 +193,11 @@ final class Ranks {
                     .append(Component.text(" " + pl.nicks.of(r) + "  ", TextColor.color(badge(r.id).color)))
                     .append(Component.text(String.valueOf(r.delivered), HPlugin.DIA));
         }
+        if (c.equals(lastBoard)) return;
+        lastBoard = c;
         board.text(c);
     }
+    // [기능:순위판 자리·갱신 끝]
 
     void shutdown() { }
 }

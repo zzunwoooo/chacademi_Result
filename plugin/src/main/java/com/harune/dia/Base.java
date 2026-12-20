@@ -67,7 +67,8 @@ final class Base implements Listener {
     }
 
     Location rel(int dx, int dy, int dz) { return center.clone().add(dx, dy, dz); }
-    Location boardLoc() { return center == null ? null : rel(0, 4, 8).toBlockLocation().add(0.5, 0, 0.5).setDirection(new org.bukkit.util.Vector(0, 0, -1)); }
+    // 순위판: 서북쪽 벽 앞 낮은 자리, 거점 가운데를 봄 (12/20: 스폰 정면 위에서 옮김 — 화면 위 가운데와 겹쳤음)
+    Location boardLoc() { return center == null ? null : rel(-8, 1, -5).toBlockLocation().add(0.5, 0, 0.5).setDirection(new org.bukkit.util.Vector(8, 0, 5)); }
     Block deliverBlock() { return rel(0, 0, -5).getBlock(); }
     Block shopBlock() { return rel(-5, 0, 0).getBlock(); }
     Block stationBlock() { return rel(5, 0, 0).getBlock(); }
@@ -320,6 +321,24 @@ final class Base implements Listener {
 
     @EventHandler(ignoreCancelled = true)
     public void onBlockExplode(BlockExplodeEvent e) { e.blockList().removeIf(b -> inBase(b.getLocation())); }
+
+    // [기능:거점 몬스터 막기 시작] 12/20 실제 화면 검수: 밤에 밖에서 생긴 좀비가 걸어 들어와 거점 안에서 죽음
+    // 1초마다 거점 안(테두리 2칸 여유)의 적대 몹을 지움. 괴롭히기·명령으로 부른 몹은 남김
+    void guardMobs() {
+        if (center == null) return;
+        double r = radius + 2;
+        for (Entity e : center.getWorld().getNearbyEntities(center, r, 16, r)) {
+            if (!(e instanceof org.bukkit.entity.Enemy)) continue;
+            var why = e.getEntitySpawnReason();
+            if (why == CreatureSpawnEvent.SpawnReason.CUSTOM || why == CreatureSpawnEvent.SpawnReason.COMMAND) continue;
+            Location l = e.getLocation();
+            double dx = l.getX() - center.getX(), dz = l.getZ() - center.getZ();
+            if (dx * dx + dz * dz > r * r || l.getY() < center.getY() - 12) continue;
+            l.getWorld().spawnParticle(org.bukkit.Particle.POOF, l.add(0, 0.8, 0), 8, 0.3, 0.4, 0.3, 0.02);
+            e.remove();
+        }
+    }
+    // [기능:거점 몬스터 막기 끝]
 
     @EventHandler(ignoreCancelled = true)
     public void onSpawn(CreatureSpawnEvent e) {

@@ -54,9 +54,28 @@ public final class HaruneClient implements ClientModInitializer {
             MinecraftClient mc = MinecraftClient.getInstance();
             if (!St.has || mc.player == null || mc.options.hudHidden || mc.currentScreen instanceof NickScreen) return;
             sealedSlots(ctx);
+            vanillaEffects(mc);
             HudUi.draw(HUD_G.begin(ctx));
         });
     }
+
+    // [기능:바닐라 효과 목록 시작] 바닐라 아이콘은 숨기고 이름·남은 시간을 모드 목록으로
+    private static void vanillaEffects(MinecraftClient mc) {
+        St.vfx.clear();
+        java.util.Set<String> seen = new java.util.HashSet<>();
+        for (net.minecraft.entity.effect.StatusEffectInstance e : mc.player.getStatusEffects()) {
+            if (!e.shouldShowIcon()) continue;
+            String n = e.getEffectType().value().getName().getString();
+            if (e.getAmplifier() > 0) n += " " + (e.getAmplifier() + 1);
+            long ms = e.isInfinite() ? -1 : e.getDuration() * 50L;
+            long max = Math.max(ms, St.vfxMax.getOrDefault(n, 0L));
+            St.vfxMax.put(n, max);
+            seen.add(n);
+            St.vfx.add(new St.VFx(n, ms, max));
+        }
+        St.vfxMax.keySet().retainAll(seen);
+    }
+    // [기능:바닐라 효과 목록 끝]
 
     /** 「칸 봉인」: 잠긴 핫바 칸 위에 붉은 막과 자물쇠 */
     private static void sealedSlots(DrawContext ctx) {

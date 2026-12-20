@@ -285,7 +285,8 @@ final class Don {
 
     private void chat(String donor, int count, String what, String target) {
         String t = target == null || target.isEmpty() ? "" : " → " + target;
-        Bukkit.broadcast(HPlugin.line("⨀", donor + "님 별풍선 " + count + "개" + t + "  " + what, HPlugin.DIA));
+        // 채팅 알림은 뺌: 같은 내용이 화면 오른쪽 위 알림으로 나옴 (12/20 실제 화면 검수). 서버 기록만 남김
+        pl.getLogger().info("[후원] " + donor + " " + count + "개" + t + "  " + what);
         pl.game.log(donor + (t.isEmpty() ? "" : t) + "  " + what);
         pl.game.pushAll();
     }
