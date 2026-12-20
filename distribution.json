@@ -183,13 +183,13 @@
             },
             {
                "artifact" : {
-                  "MD5" : "a87572d7332ec5df6b178328462e5333",
-                  "SHA256" : "37c61e75beb098f83a7c4d21e1d96d3075145adb5b3136194af7c1e3a0841a94",
-                  "size" : 1762455,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/mods/mobends-2.0.0-alpha.4-lr3-1.21.11-fabric.jar"
+                  "MD5" : "2bf2e96867481e6fbcf7c52898d23589",
+                  "SHA256" : "192fe5df0206bbb412d68fd91e14b5bd0349bcf32650f0257ffc9859c468f4db",
+                  "size" : 1762792,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/mods/mobends-2.0.0-alpha.4-lr4-1.21.11-fabric.jar"
                },
                "id" : "kr.chacademi.build:mobends:2.0.0-alpha.4-lr1-1.21.11@jar",
-               "name" : "mods/mobends-2.0.0-alpha.4-lr3-1.21.11-fabric.jar",
+               "name" : "mods/mobends-2.0.0-alpha.4-lr4-1.21.11-fabric.jar",
                "type" : "FabricMod"
             },
             {
@@ -249,13 +249,13 @@
             },
             {
                "artifact" : {
-                  "MD5" : "8d3c0ffb5bb0b7c3c97722650833d232",
-                  "SHA256" : "19d49ccdfcea890e14b0d8cee6eba6643ff09aab4180efea8483fac465baeae0",
-                  "size" : 59392904,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/mods/linring-ui-0.50.4%2Bmc1.21.11.jar"
+                  "MD5" : "13506fca5271a68709fe473a70107c39",
+                  "SHA256" : "bcc210dd42d1a4c17e985c69fa8925c1c3a0aaf5803d53dbeb5123c27b32c8ee",
+                  "size" : 59393706,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/mods/linring-ui-0.50.5%2Bmc1.21.11.jar"
                },
                "id" : "kr.chacademi.build:linring-ui:0.46.12@jar",
-               "name" : "mods/linring-ui-0.50.4%2Bmc1.21.11.jar",
+               "name" : "mods/linring-ui-0.50.5%2Bmc1.21.11.jar",
                "type" : "FabricMod"
             },
             {
