@@ -216,6 +216,61 @@
             },
             {
                "artifact" : {
+                  "MD5" : "0b5f074583362291580ec9d000288bba",
+                  "SHA256" : "f11bd5a75916dd3bc19daaa4d1997a0ddb3f5be1e3e1bda497597590b7aa11cd",
+                  "size" : 207613,
+                  "url" : "https://cdn.modrinth.com/data/qyVF9oeo/versions/T5AvaUFS/sound-physics-remastered-fabric-1.21.11-1.5.5.jar"
+               },
+               "id" : "org.modrinth:sound-physics-remastered:fabric-1.21.11-1.5.5@jar",
+               "name" : "mods/sound-physics-remastered-fabric-1.21.11-1.5.5.jar",
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "11288e50e45acd4a8f463051c26840d8",
+                  "SHA256" : "cd7af450fbc5612674149476b8142392a8040f3961c222c653ecfd6f13f81615",
+                  "size" : 16176,
+                  "url" : "https://cdn.modrinth.com/data/K1y8brkJ/versions/kmyhU2jp/pv-addon-soundphysics-1.1.2.jar"
+               },
+               "id" : "org.modrinth:pv-addon-soundphysics:1.1.2@jar",
+               "name" : "mods/pv-addon-soundphysics-1.1.2.jar",
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "371a86b3ab457ab58f03b80492d36d13",
+                  "SHA256" : "a8e759b023b2de920022d32d1e09bd3c6c9ad32546ccc114f1951100c58984d8",
+                  "size" : 1392373,
+                  "url" : "https://cdn.modrinth.com/data/OsZiaDHq/versions/jyLHWJlj/CreativeCore_FABRIC_v2.14.11_mc1.21.11.jar"
+               },
+               "id" : "org.modrinth:creativecore:2.14.11@jar",
+               "name" : "mods/CreativeCore_FABRIC_v2.14.11_mc1.21.11.jar",
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "74e1d8065ebe800761812329cf1398ef",
+                  "SHA256" : "e2a657ad18fcc4382418dcff9ddc411ae4912001c8cb90766020bb7cfdcbb9fb",
+                  "size" : 84821614,
+                  "url" : "https://cdn.modrinth.com/data/fM515JnW/versions/JZUqW70J/AmbientSounds_FABRIC_v6.3.5_mc1.21.11.jar"
+               },
+               "id" : "org.modrinth:ambientsounds:6.3.5@jar",
+               "name" : "mods/AmbientSounds_FABRIC_v6.3.5_mc1.21.11.jar",
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "371199f4d69f279aa0bb017b78987351",
+                  "SHA256" : "c333a4f82696b38ed0fd0558878dce67489c6105b00fafe01cccba73155ae569",
+                  "size" : 5757598,
+                  "url" : "https://cdn.modrinth.com/data/rcTfTZr3/versions/xjmToylJ/PresenceFootsteps-1.12.4%2B1.21.11.jar"
+               },
+               "id" : "org.modrinth:presence-footsteps:1.12.4+1.21.11@jar",
+               "name" : "mods/PresenceFootsteps-1.12.4+1.21.11.jar",
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
                   "MD5" : "3246430fea33487e33830bcf95c1bca1",
                   "SHA256" : "1d05bd811ce6b92659b1cd66ef7610b29dab8e8e83f0d03f763ff8f1620479e2",
                   "size" : 290011,
@@ -249,13 +304,13 @@
             },
             {
                "artifact" : {
-                  "MD5" : "98c8953c30ee8c63e72c0070bf755b30",
-                  "SHA256" : "c5468f99871f3aff255ccfac10180202adf16e6cb4217f40cfc6109471181551",
-                  "size" : 66277879,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/mods/linring-ui-0.56.5%2Bmc1.21.11.jar"
+                  "MD5" : "f39a8aa1c7ffa38c4b455afae18893db",
+                  "SHA256" : "ed07ac431575b302ed53ee7cafa931f08f6f13225e73833286869f9bff2b2ab0",
+                  "size" : 66281348,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/mods/linring-ui-0.56.7%2Bmc1.21.11.jar"
                },
                "id" : "kr.chacademi.build:linring-ui:0.46.12@jar",
-               "name" : "mods/linring-ui-0.56.5%2Bmc1.21.11.jar",
+               "name" : "mods/linring-ui-0.56.7%2Bmc1.21.11.jar",
                "type" : "FabricMod"
             },
             {
