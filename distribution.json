@@ -249,11 +249,11 @@
             },
             {
                "artifact" : {
-                  "MD5" : "7b9ee599d40c043f74dad2347f0b2814",
-                  "size" : 52726526,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/santa-launcher-distro/mods/santa-snow-0.3.12.jar"
+                  "MD5" : "0f276b97183fd22cea55d1b82fde445f",
+                  "size" : 52738282,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/santa-launcher-distro/mods/santa-snow-0.3.13.jar"
                },
-               "id" : "com.santa:santa-snow:0.3.12@jar",
+               "id" : "com.santa:santa-snow:0.3.13@jar",
                "name" : "Santa Snow",
                "required" : {
                   "value" : true
@@ -262,11 +262,11 @@
             },
             {
                "artifact" : {
-                  "MD5" : "696f6a42cd3475d8436119e8aedc0f31",
-                  "size" : 23618,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/santa-launcher-distro/mods/linring-opt-0.2.0.jar"
+                  "MD5" : "dd41ffe1596163843cf2ad4fc47a4371",
+                  "size" : 23617,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/santa-launcher-distro/mods/linring-opt-0.2.1.jar"
                },
-               "id" : "kr.chacademi.santa:linring-opt:0.2.0@jar",
+               "id" : "kr.chacademi.santa:linring-opt:0.2.1@jar",
                "name" : "Model Optimizer",
                "required" : {
                   "value" : true
