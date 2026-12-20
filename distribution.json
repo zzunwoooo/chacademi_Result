@@ -249,11 +249,11 @@
             },
             {
                "artifact" : {
-                  "MD5" : "0e79163f86041c6d1ba92f27868b3c44",
-                  "size" : 1601964,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/harune-launcher-distro/mods/harune-ui-0.2.2+mc1.21.4.jar"
+                  "MD5" : "1134315e51852f27da6bfa510baacd20",
+                  "size" : 1602147,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/harune-launcher-distro/mods/harune-ui-0.2.3+mc1.21.4.jar"
                },
-               "id" : "com.harune:harune-ui:0.2.2+mc1.21.4@jar",
+               "id" : "com.harune:harune-ui:0.2.3+mc1.21.4@jar",
                "name" : "다이아서버 UI",
                "required" : {
                   "value" : true
