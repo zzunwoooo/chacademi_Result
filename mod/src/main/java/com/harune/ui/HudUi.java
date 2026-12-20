@@ -72,7 +72,7 @@ public final class HudUi {
         St.Big b = St.big;
         long age = now - b.at;
         double al = fade(age, b.ms, 160, 500);
-        int c = switch (b.kind) { case "grace" -> GOLD; case "death" -> BAD; case "stop" -> 0xFFFF8A4A; default -> WHITE; };
+        int c = switch (b.kind) { case "grace" -> GOLD; case "death" -> BAD; case "stop" -> 0xFFFF8A4A; case "harass" -> 0xFFFF6E5A; default -> WHITE; };
         double cy = g.vh() * 0.33, cx = g.vw() / 2;
         double sc = 1 + (1 - ease(age / 260.0)) * 0.18;
         if (b.kind.equals("death") && age < 600) g.rect(0, 0, g.vw(), g.vh(), G.a(0xFFB0101E, 0.24 * (1 - age / 600.0)));

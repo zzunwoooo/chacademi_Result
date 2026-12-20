@@ -29,6 +29,7 @@ public final class HaruneClient implements ClientModInitializer {
 
     @Override
     public void onInitializeClient() {
+        com.harune.ui.St.minimap = net.fabricmc.loader.api.FabricLoader.getInstance().isModLoaded("journeymap");   // [기능:12/21 수정사항]
         PayloadTypeRegistry.playS2C().register(JsonPayload.ID, JsonPayload.CODEC);
         PayloadTypeRegistry.playC2S().register(JsonPayload.ID, JsonPayload.CODEC);
 

@@ -21,6 +21,14 @@ import java.util.UUID;
 
 /** 접속·퇴장·사망·부활 */
 final class Listeners implements Listener {
+
+    // [기능:12/21 수정사항] 채팅에도 한글 닉네임
+    @EventHandler(priority = EventPriority.HIGH)
+    public void onChat(io.papermc.paper.event.player.AsyncChatEvent e) {
+        e.renderer((src, dn, msg, viewer) -> Component.text("<", NamedTextColor.WHITE)
+                .append(Component.text(pl.nick(src), NamedTextColor.WHITE))
+                .append(Component.text("> ", NamedTextColor.WHITE)).append(msg));
+    }
     private final HPlugin pl;
     private final Map<UUID, List<ItemStack>> bound = new HashMap<>();     // 귀속 곡괭이 (부활 때 돌려줌)
 

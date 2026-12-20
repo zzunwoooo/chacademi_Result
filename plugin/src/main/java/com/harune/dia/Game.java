@@ -246,6 +246,7 @@ final class Game {
     /** 처음 상태로 (행사 전 시험이 끝난 뒤) */
     void resetAll() {
         resetContrib();
+        pl.harass.held.clear();   // [기능:12/21 수정사항]
         phase = Phase.WAIT;
         goal = pl.getConfig().getLong("game.start-goal", 100);
         remain = pl.getConfig().getLong("game.duration-minutes", 480) * 60;

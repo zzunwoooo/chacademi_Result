@@ -89,6 +89,7 @@ public final class HPlugin extends JavaPlugin {
         Bukkit.getScheduler().runTaskTimer(this, don::tick, 5L, 5L);
         Bukkit.getScheduler().runTaskTimer(this, ench::tickHeld, 10L, 10L);
         Bukkit.getScheduler().runTaskTimer(this, fx::tick, 1L, 1L);
+        Bukkit.getScheduler().runTaskTimer(this, harass::releaseHeld, 30L, 30L);   // [기능:12/21 수정사항]
         Bukkit.getScheduler().runTaskTimer(this, store::saveAll, 20L * 60, 20L * 60);
         Bukkit.getScheduler().runTaskTimer(this, () -> { ranks.updateBoard(); base.guardMobs(); }, 40L, 20L);   // 12/20 순위판 1초 갱신·거점 몬스터 막기
         Bukkit.getScheduler().runTask(this, () -> { ranks.refresh(false); for (Player p : Bukkit.getOnlinePlayers()) ranks.join(p); });

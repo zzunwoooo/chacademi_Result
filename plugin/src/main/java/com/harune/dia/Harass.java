@@ -129,7 +129,7 @@ final class Harass implements Listener {
         g("cobweb", "거미줄 비", this::cobwebs);
         g("nausea", "멀미", x -> potion(x, PotionEffectType.NAUSEA, 10, 0));
         g("xptax", "경험치 세금", x -> x.setLevel(x.getLevel() / 2));
-        g("flip", "서열 뒤집기", null);
+        // [기능:12/21 수정사항] 서열 뒤집기는 하루네 요청으로 뺌
         g("freeze", "얼음", this::freeze);
         loadReturns();
     }
@@ -160,6 +160,7 @@ final class Harass implements Listener {
         }
         if (ev == null) ev = personal.get("shuffle");
         lastPersonal = ev.id();
+        if (pl.base.inBase(p.getLocation())) { hold(p, ev.id()); return ev; }   // [기능:12/21 수정사항] 거점 안에서는 미룸
         try { ev.run().accept(p); } catch (Throwable t) { pl.getLogger().warning("이벤트 오류 " + ev.id() + ": " + t); t.printStackTrace(); }
         return ev;
     }
@@ -173,6 +174,11 @@ final class Harass implements Listener {
         }
         lastGroup = ev.id();
         List<Player> all = targets();
+        // [기능:12/21 수정사항] 거점 안 사람은 빼고, 사람마다 걸리는 것은 거점 밖으로 나갈 때 걸림
+        List<Player> inside = new ArrayList<>();
+        for (Player p : all) if (pl.base.inBase(p.getLocation())) inside.add(p);
+        all.removeAll(inside);
+        if (ev.run() != null) for (Player p : inside) hold(p, "g:" + ev.id());
         try {
             switch (ev.id()) {
                 case "strike" -> pl.fx.set(null, "strike", "파업 선언", "strike", 15000, null);
@@ -197,6 +203,33 @@ final class Harass implements Listener {
         } catch (Throwable t) { pl.getLogger().warning("이벤트 오류 " + ev.id() + ": " + t); t.printStackTrace(); }
         return ev;
     }
+
+    // [기능:12/21 수정사항 시작] 거점 안에서 걸린 괴롭히기는 미뤘다가 밖으로 나가면 하나씩 발동
+    final Map<java.util.UUID, java.util.ArrayDeque<String>> held = new java.util.HashMap<>();
+
+    private void hold(Player p, String key) {
+        held.computeIfAbsent(p.getUniqueId(), k -> new java.util.ArrayDeque<>()).add(key);
+        Ev ev = key.startsWith("g:") ? group.get(key.substring(2)) : personal.get(key);
+        pl.net.toast(p, "거점 안이라 괴롭히기 「" + (ev == null ? key : ev.label()) + "」가 미뤄졌습니다. 거점을 나가면 걸립니다.", false);
+    }
+
+    /** 1.5초마다: 거점 밖으로 나온 사람에게 미뤄 둔 것을 하나씩 */
+    void releaseHeld() {
+        if (held.isEmpty() || !pl.game.running()) return;
+        for (var it = held.entrySet().iterator(); it.hasNext(); ) {
+            var en = it.next();
+            if (en.getValue().isEmpty()) { it.remove(); continue; }
+            Player p = Bukkit.getPlayer(en.getKey());
+            if (p == null || p.isDead() || pl.base.inBase(p.getLocation())) continue;
+            String key = en.getValue().poll();
+            boolean g = key.startsWith("g:");
+            Ev ev = g ? group.get(key.substring(2)) : personal.get(key);
+            if (ev == null || ev.run() == null) continue;
+            try { ev.run().accept(p); } catch (Throwable t) { pl.getLogger().warning("이벤트 오류 " + ev.id() + ": " + t); }
+            pl.net.toast(p, "미뤄진 괴롭히기 발동 · " + ev.label(), false);
+        }
+    }
+    // [기능:12/21 수정사항 끝]
 
     // ── 공통 도우미 ─────────────────────────────────────────
     private void timed(Player p, String flag, String label, String icon, int sec) {

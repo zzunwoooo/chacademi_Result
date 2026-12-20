@@ -147,6 +147,11 @@ public final class St {
         b.at = now;
         banners.add(0, b);
         while (banners.size() > 4) banners.remove(banners.size() - 1);
+        // [기능:12/21 수정사항 시작] 괴롭히기가 걸리면 가운데에 이벤트 이름 + 후원자(대상)
+        int cut = b.name.lastIndexOf(" · ");
+        if (b.name.contains("괴롭히기") && cut > 0)
+            big("harass", b.name.substring(cut + 3), b.name.substring(0, cut) + " · " + b.donor + " (" + (b.target.isEmpty() ? "전원" : b.target) + ")", 2600, now);
+        // [기능:12/21 수정사항 끝]
     }
 
     public static void queue(JsonObject o) {
@@ -181,6 +186,9 @@ public final class St {
         sealed = s;
         sealedUntil = now + Math.max(0, l(o, "ms"));
     }
+
+    /** 미니맵(저니맵)이 오른쪽 위를 차지하면 오른쪽 목록을 그 아래에서 시작 */
+    public static boolean minimap;
 
     public static void big(String kind, String title, String sub, long ms, long now) {
         Big g = new Big();

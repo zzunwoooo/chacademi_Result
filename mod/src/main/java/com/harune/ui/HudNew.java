@@ -283,7 +283,8 @@ public final class HudNew {
 
     // ------------------------------------------------------------ 2안: 오른쪽 (한 줄씩)
     static void right2(G g, long now) {
-        double right = g.vw() - 28, y = 32;
+        double top = St.minimap ? g.vh() * 0.37 : 32;   // [기능:12/21 수정사항] 미니맵에 가리지 않게
+        double right = g.vw() - 28, y = top;
         for (St.Banner b : St.banners) {
             long age = now - b.at;
             double al = HudUi.fade(age, St.BANNER_MS, 150, 600);
@@ -312,7 +313,7 @@ public final class HudNew {
             g.fitX(t.text, right, y, 14, 2, G.a(t.ok ? DIA : BAD, al), 420, B);
             y += 30;
         }
-        y = Math.max(y + 14, 200);
+        y = Math.max(y + 14, top + 168);
         effectsAndQueue(g, now, right, y);
     }
 }

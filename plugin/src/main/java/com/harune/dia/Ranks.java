@@ -158,9 +158,17 @@ final class Ranks {
     // ── 거점 순위판 (글자 표시 엔티티 하나) ─────────────────────
     // [기능:순위판 자리·갱신 시작] 12/20 실제 화면 검수: 스폰 정면 위라 화면 위 가운데와 겹침 → 서북쪽 낮은 자리로, 목표가 바뀌어도 1초마다 갱신
     private Component lastBoard;
+    private long lastSweep;
+
     void updateBoard() {
         Location at = pl.base.boardLoc();
         if (at == null || !at.getChunk().isLoaded()) return;
+        // [기능:12/21 수정사항] 순위판이 두 개 겹쳐 보이던 것: 지금 판이 아닌 순위판은 5초마다 지움
+        if (System.currentTimeMillis() - lastSweep > 5000) {
+            lastSweep = System.currentTimeMillis();
+            for (Entity e : at.getWorld().getNearbyEntities(at, 40, 20, 40))
+                if (e.getScoreboardTags().contains("harune_board") && e != board) e.remove();
+        }
         if (board == null || !board.isValid()) {
             board = null;
             for (Entity e : at.getWorld().getNearbyEntities(at, 24, 12, 24)) {
@@ -177,7 +185,7 @@ final class Ranks {
                 t.setBillboard(Display.Billboard.FIXED);
                 t.setBackgroundColor(org.bukkit.Color.fromARGB(170, 12, 18, 30));
                 t.setLineWidth(400);
-                t.setPersistent(true);
+                t.setPersistent(false);   // [기능:12/21 수정사항] 재시작 때 겹치지 않게 저장하지 않음
                 t.setTransformation(new org.bukkit.util.Transformation(new org.joml.Vector3f(), new org.joml.AxisAngle4f(), new org.joml.Vector3f(0.8f, 0.8f, 0.8f), new org.joml.AxisAngle4f()));
             });
             lastBoard = null;

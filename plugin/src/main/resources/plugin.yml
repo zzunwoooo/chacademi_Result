@@ -1,5 +1,5 @@
 name: HaruneDiamond
-version: 0.1.4
+version: 0.1.5
 main: com.harune.dia.HPlugin
 api-version: '1.21'
 description: "하루네 연대책임 다이아서버 (납품 · 목표 · 5분 유예 · 교환소 · 강화 · 서열 · 후원 · 괴롭히기)"
