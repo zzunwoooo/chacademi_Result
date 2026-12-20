@@ -3,7 +3,7 @@
       {
          "address" : "211.53.196.231:25850",
          "autoconnect" : true,
-         "description" : "연주아 산타공방 (Minecraft 1.21.4 Fabric)",
+         "description" : "크리스마스의 악몽 (Minecraft 1.21.4 Fabric)",
          "icon" : "https://github.com/mchdistro/zzunwoo/raw/main/server-icon.png",
          "id" : "santa-1.21.4",
          "javaOptions" : {
@@ -249,11 +249,11 @@
             },
             {
                "artifact" : {
-                  "MD5" : "9861460d8f5a079ab8b7db86bd8b7219",
-                  "size" : 52751020,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/santa-launcher-distro/mods/santa-snow-0.3.15.jar"
+                  "MD5" : "417621604116cdf058bf5a5f71950a20",
+                  "size" : 53073690,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/santa-launcher-distro/mods/santa-snow-0.3.16.jar"
                },
-               "id" : "com.santa:santa-snow:0.3.15@jar",
+               "id" : "com.santa:santa-snow:0.3.16@jar",
                "name" : "Santa Snow",
                "required" : {
                   "value" : true
@@ -286,7 +286,7 @@
             {
                "artifact" : {
                   "path" : "servers.dat",
-                  "size" : 96,
+                  "size" : 99,
                   "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/santa-launcher-distro/files/servers.dat"
                },
                "id" : "servers.dat",
@@ -314,7 +314,7 @@
                "type" : "File"
             }
          ],
-         "name" : "연주아 산타공방",
+         "name" : "크리스마스의 악몽",
          "version" : "1.0.0"
       }
    ],
