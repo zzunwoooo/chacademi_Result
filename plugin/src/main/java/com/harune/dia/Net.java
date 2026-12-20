@@ -152,7 +152,10 @@ final class Net implements PluginMessageListener {
         for (Player p : Bukkit.getOnlinePlayers()) send(p, o);
     }
 
-    void resultAll(boolean ok) {
+    void resultAll(boolean ok) { JsonObject o = resultJson(ok); for (Player p : Bukkit.getOnlinePlayers()) send(p, o); }
+
+    // [기능:오류 시험 고침] 끝난 뒤 들어온 사람에게도 결과를 보냄
+    private JsonObject resultJson(boolean ok) {
         JsonObject o = t("result");
         o.addProperty("ok", ok);
         o.addProperty("goal", pl.game.goal);
@@ -167,7 +170,7 @@ final class Net implements PluginMessageListener {
             top.add(x);
         }
         o.add("top", top);
-        for (Player p : Bukkit.getOnlinePlayers()) send(p, o);
+        return o;
     }
 
     void toast(Player p, String text, boolean ok) {
@@ -214,6 +217,7 @@ final class Net implements PluginMessageListener {
                     effects(p);
                     queueAll(pl.don.queueLines());
                     pl.game.push(p);
+                    if (pl.game.phase == Game.Phase.END) send(p, resultJson(pl.game.success));   // [기능:오류 시험 고침]
                     if (firstHello) pl.nicks.promptIfNeeded(p);
                 }
                 case "nick" -> pl.nicks.save(p, o.has("name") ? o.get("name").getAsString() : "");

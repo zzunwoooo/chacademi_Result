@@ -211,8 +211,10 @@ final class Shop implements Listener {
             p.sendActionBar(Component.text("귀환 중 " + (3 - t[0] / 20) + "초", HPlugin.DIA));
             if (t[0] >= 60) {
                 // 쓴 스크롤 1장 빼기
-                for (ItemStack s : p.getInventory().getContents()) if ("return_scroll".equals(tag(s))) { s.setAmount(s.getAmount() - 1); break; }
+                boolean used = false;
+                for (ItemStack s : p.getInventory().getContents()) if ("return_scroll".equals(tag(s))) { s.setAmount(s.getAmount() - 1); used = true; break; }
                 cancel(p, null);
+                if (!used) { pl.err(p, "귀환 스크롤이 없어 취소되었습니다."); return; }   // [기능:오류 시험 고침] 버리고 공짜로 쓰기 막음
                 p.teleport(pl.base.spawn());
                 p.playSound(p.getLocation(), Sound.ENTITY_ENDERMAN_TELEPORT, 0.8f, 1f);
                 pl.tell(p, "거점으로 돌아왔습니다.");

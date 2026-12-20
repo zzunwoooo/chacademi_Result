@@ -37,6 +37,11 @@ final class Listeners implements Listener {
             p.teleport(pl.base.spawn());
         pl.ranks.join(p);
         pl.game.push(p);
+        // [기능:오류 시험 고침 시작] 나간 사이 끝난 효과 정리, 접속 3초 뒤부터 개인 후원 발동, 이름표 갱신
+        pl.harass.cleanAttrs(p);
+        pl.don.readyAt.put(p.getUniqueId(), System.currentTimeMillis() + 3000);
+        pl.net.namesAll();
+        // [기능:오류 시험 고침 끝]
         // 모드가 없으면 3초 뒤 명령어로 닉네임 안내 (모드가 있으면 인사 신호를 받을 때 창을 띄운다)
         Bukkit.getScheduler().runTaskLater(pl, () -> { if (p.isOnline() && !pl.net.hasMod(p)) pl.nicks.promptIfNeeded(p); }, 60L);
     }
@@ -54,10 +59,10 @@ final class Listeners implements Listener {
     @EventHandler(priority = EventPriority.HIGHEST)
     public void onDeath(PlayerDeathEvent e) {
         Player p = e.getPlayer();
-        pl.harass.onDeath(p);
+        boolean instant = pl.don.instant.remove(p.getUniqueId());
+        pl.harass.onDeath(p, instant ? e.getDrops() : null);   // [기능:오류 시험 고침] 즉사면 압수 곡괭이도 떨어짐
         pl.fx.clear(p);
         pl.shop.cancel(p, null);
-        boolean instant = pl.don.instant.remove(p.getUniqueId());
         e.getDrops().removeIf(Harass::isSeizedWood);
         for (int i = 0; i < p.getInventory().getSize(); i++) if (Harass.isSeizedWood(p.getInventory().getItem(i))) p.getInventory().setItem(i, null);
         if (instant) {
@@ -84,7 +89,7 @@ final class Listeners implements Listener {
             if (Ench.pickaxe(it) && pl.ench.level(it, Ench.CE.BIND) > 0) { keep.add(it); return true; }
             return false;
         });
-        if (!keep.isEmpty()) bound.put(p.getUniqueId(), keep);
+        if (!keep.isEmpty()) pl.harass.hold(p.getUniqueId(), keep);   // [기능:오류 시험 고침] 귀속 곡괭이도 파일에 저장
     }
 
     @EventHandler

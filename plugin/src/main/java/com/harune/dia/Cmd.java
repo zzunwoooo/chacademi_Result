@@ -30,7 +30,7 @@ final class Cmd implements CommandExecutor, TabCompleter {
             case "납품" -> {
                 if (!(s instanceof Player p)) return true;
                 if (a.length == 0 || a[0].equals("전부")) pl.base.deliver(p, -1);
-                else { Long n = num(a[0]); if (n == null) no(s, "사용법: /납품 [개수]"); else pl.base.deliver(p, n); }
+                else { Long n = num(a[0]); if (n == null || n <= 0) no(s, "사용법: /납품 [개수]  (1개 이상)"); else pl.base.deliver(p, n); }
             }
             case "순위" -> pl.ranks.printTop(s, 30);
             case "닉네임" -> {
@@ -103,7 +103,7 @@ final class Cmd implements CommandExecutor, TabCompleter {
         if (!s.hasPermission("harune.admin") && !pl.getConfig().getBoolean("donation.manual-for-all", false)) { no(s, "관리자만 쓸 수 있는 명령입니다."); return; }
         if (a.length < 3) { no(s, "사용법: /후원 <후원자> <스트리머> <개수>  (개수: " + String.join(", ", Don.NAMES.keySet().stream().map(String::valueOf).toList()) + ")"); return; }
         Long n = num(a[2]);
-        if (n == null || !pl.don.accepts(n.intValue())) { no(s, "표에 있는 개수만 됩니다: " + String.join(", ", Don.NAMES.keySet().stream().map(String::valueOf).toList())); return; }
+        if (n == null || n > Integer.MAX_VALUE || n < 0 || !pl.don.accepts(n.intValue())) { no(s, "표에 있는 개수만 됩니다: " + String.join(", ", Don.NAMES.keySet().stream().map(String::valueOf).toList())); return; }
         UUID id;
         String nick;
         Player t = pl.nicks.find(a[1]);
@@ -148,7 +148,7 @@ final class Cmd implements CommandExecutor, TabCompleter {
             case "거점짓기" -> {
                 if (s instanceof Player p) { ok(s, pl.base.build(p)); return; }
                 org.bukkit.Location sp = Bukkit.getWorlds().get(0).getSpawnLocation();
-                Long x = a.length >= 3 ? num(a[1]) : (long) sp.getBlockX(), z = a.length >= 3 ? num(a[2]) : (long) sp.getBlockZ();
+                Long x = a.length >= 3 ? num(a[1]) : Long.valueOf(sp.getBlockX()), z = a.length >= 3 ? num(a[2]) : Long.valueOf(sp.getBlockZ());
                 if (x == null || z == null) { no(s, "좌표는 숫자로"); return; }
                 org.bukkit.World w = Bukkit.getWorlds().get(0);
                 org.bukkit.block.Block top = w.getHighestBlockAt(x.intValue(), z.intValue(), org.bukkit.HeightMap.MOTION_BLOCKING_NO_LEAVES);
@@ -157,7 +157,7 @@ final class Cmd implements CommandExecutor, TabCompleter {
             case "리로드" -> { pl.reload(); ok(s, "설정을 다시 읽었습니다."); }
             case "인챈트" -> {
                 if (!(s instanceof Player p) || a.length < 2) { no(s, "사용법: /하루네 인챈트 <이름> [단계]  (손에 든 곡괭이)"); return; }
-                Long l = a.length > 2 ? num(a[2]) : 1L;
+                Long l = a.length > 2 ? num(a[2]) : Long.valueOf(1L);
                 ok(s, pl.ench.give(p, a[1], l == null ? 1 : l.intValue()));
             }
             case "강화" -> {

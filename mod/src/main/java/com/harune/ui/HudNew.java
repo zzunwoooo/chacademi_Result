@@ -132,7 +132,7 @@ public final class HudNew {
         g.textX(clock(gr), cx, y + 32, 38, 1, gr <= 10 ? mix(BAD, WHITE, pulse) : mix(GOLD, WHITE, pulse * 0.35), B);
         double lw = 200;
         sline(g, cx - lw / 2, y + 60, lw, 2, 0x40FFFFFF, 20, 20);
-        line(g, cx - lw / 2, y + 60, lw * (gr / 300.0), 2, GOLD, 0, 0);
+        line(g, cx - lw / 2, y + 60, lw * Math.min(1, gr / (double) Math.max(1, St.graceMax)), 2, GOLD, 0, 0);   // [기능:오류 시험 고침] 유예 길이 설정값 따라
         g.textX("목표가 다시 오르면 멈춥니다", cx, y + 78, 12, 1, SUB, B);
     }
 
@@ -290,14 +290,14 @@ public final class HudNew {
             double slide = (1 - ease(age / 240.0)) * 36;
             int kc = kindColor(b.kind);
             double x = right + slide;
-            if (!b.target.isEmpty()) {
-                g.textX(b.target, x, y, 15, 2, G.a(WHITE, al), B);
-                x -= g.textWX(b.target, 15, B) + 6;
+            if (!b.target.isEmpty()) {   // [기능:오류 시험 고침] 긴 이름은 줄여서 가운데 띠를 침범하지 않게
+                g.fitX(b.target, x, y, 15, 2, G.a(WHITE, al), 140, B);
+                x -= Math.min(g.textWX(b.target, 15, B), 140) + 6;
                 g.textX("→", x, y, 13, 2, G.a(SUB, al), L);
                 x -= g.textWX("→", 13, L) + 6;
             }
-            g.textX(b.name, x, y, 15, 2, G.a(kc, al), B);
-            x -= g.textWX(b.name, 15, B) + 10;
+            g.fitX(b.name, x, y, 15, 2, G.a(kc, al), 230, B);
+            x -= Math.min(g.textWX(b.name, 15, B), 230) + 10;
             String cnt = String.valueOf(b.count);
             double cw = g.textWX(cnt, 12, 0) + 12;
             g.box(x - cw, y - 9, cw, 18, 3, 0, G.a(GOLD, al), 0);

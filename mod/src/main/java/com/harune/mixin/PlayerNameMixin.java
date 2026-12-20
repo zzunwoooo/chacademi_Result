@@ -24,6 +24,7 @@ public abstract class PlayerNameMixin {
         String u = self.getUuidAsString();
         String nick = St.names.get(u);
         int b = St.badges.getOrDefault(u, -1);
+        if (nick == null && b < 0) return;   // [기능:오류 시험 고침] 목록에 없는 사람·NPC 는 원래 이름 그대로
         MutableText t = Text.empty();
         if (b >= 0 && b < GLYPH.length) {
             t.append(Text.literal(String.valueOf(GLYPH[b])).styled(s -> s.withFont(FONT).withColor(0xFFFFFF)));

@@ -23,4 +23,10 @@ public class HudHideMixin {
         if (St.has) ci.cancel();
     }
     // [기능:바닐라 효과 아이콘 숨김 끝]
+
+    // [기능:오류 시험 고침] 「칸 봉인」 표시는 핫바 위에
+    @Inject(method = "renderHotbar", at = @At("TAIL"), require = 0)
+    private void harune$sealed(DrawContext ctx, RenderTickCounter tick, CallbackInfo ci) {
+        com.harune.client.HaruneClient.sealedSlots(ctx);
+    }
 }

@@ -99,6 +99,7 @@ final class Nicks {
     }
 
     void promptIfNeeded(Player p) {
+        if (pl.game.phase == Game.Phase.END) return;   // [기능:오류 시험 고침] 끝난 뒤엔 결과 화면 위에 닉네임 창을 띄우지 않음
         if (!has(p) && pl.participant(p) && pl.getConfig().getBoolean("nickname.force-on-join", true)) open(p, true);
     }
 

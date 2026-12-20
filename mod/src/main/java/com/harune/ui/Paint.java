@@ -30,6 +30,8 @@ public final class Paint {
     /** 글꼴에 없는 기호(☠ ♛ ⚔ ⚠ 등)는 네모로 깨지므로 빼고, 앞뒤 빈칸을 정리한다 */
     public static String clean(String s) {
         if (s == null) return "";
+        if (CLEAN.size() > 4000) CLEAN.clear();   // [기능:오류 시험 고침] 8시간 동안 쌓이지 않게
+        if (VMID.size() > 4000) VMID.clear();
         return CLEAN.computeIfAbsent(s, k -> {
             Font f = font(20);
             StringBuilder b = new StringBuilder();

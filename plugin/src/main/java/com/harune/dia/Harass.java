@@ -214,7 +214,7 @@ final class Harass implements Listener {
         AttributeInstance ai = p.getAttribute(a);
         if (ai != null && ai.getModifier(key) == null)
             ai.addModifier(new AttributeModifier(key, -1, AttributeModifier.Operation.MULTIPLY_SCALAR_1, EquipmentSlotGroup.ANY));
-        pl.fx.set(p, flag, label, flag, sec * 1000L, () -> { AttributeInstance x = p.getAttribute(a); if (x != null) x.removeModifier(key); });
+        pl.fx.set(p, flag, label, flag, sec * 1000L, () -> { Player now = Bukkit.getPlayer(p.getUniqueId()); if (now == null) return; AttributeInstance x = now.getAttribute(a); if (x != null) x.removeModifier(key); });
     }
 
     private void title(Player p, String big, String small) {
@@ -263,7 +263,11 @@ final class Harass implements Listener {
         return false;
     }
 
-    private <T extends Entity> T track(T e) { spawned.add(e.getUniqueId()); return e; }
+    private <T extends Entity> T track(T e) {
+        spawned.add(e.getUniqueId());
+        if (!(e instanceof Enderman)) e.setPersistent(false);   // [기능:오류 시험 고침] 멀어져 못 치운 닭·박쥐·주민이 영영 남지 않게
+        return e;
+    }
 
     private void removeLater(Entity e, long ticks) {
         later(ticks, () -> { if (e.isValid()) e.remove(); spawned.remove(e.getUniqueId()); });
@@ -281,7 +285,6 @@ final class Harass implements Listener {
             x.setCustomNameVisible(true);
             x.setGlowing(true);
             x.setRemoveWhenFarAway(false);
-            if (it.getType().isBlock()) x.setCarriedBlock(it.getType().createBlockData());
         }));
         stolen.put(e.getUniqueId(), it);
         AttributeInstance sp = e.getAttribute(Attribute.MOVEMENT_SPEED);
@@ -299,7 +302,10 @@ final class Harass implements Listener {
         later(20L * 60, () -> {
             run.cancel();
             ItemStack left = stolen.remove(e.getUniqueId());
-            if (left != null && e.isValid()) {
+            if (left != null && !e.isValid()) {   // [기능:오류 시험 고침] 엔더맨이 멀리(안 불러온 곳) 있으면 주인에게 직접
+                if (p.isOnline()) { Base.give(p, left); pl.tell(p, "엔더맨이 사라졌습니다. 훔친 아이템을 돌려받았습니다."); }
+                else { pending.computeIfAbsent(p.getUniqueId(), k -> new ArrayList<>()).add(left); saveReturns(); }
+            } else if (left != null) {
                 e.getWorld().dropItemNaturally(e.getLocation(), left);
                 e.getWorld().spawnParticle(Particle.PORTAL, e.getLocation().add(0, 1, 0), 40, 0.3, 1, 0.3, 0.5);
                 if (p.isOnline()) pl.tell(p, "엔더맨이 사라졌습니다. 사라진 자리에 아이템이 떨어졌습니다.");
@@ -407,7 +413,7 @@ final class Harass implements Listener {
             Block feet = p.getLocation().getBlock();
             for (int dx = -1; dx <= 1; dx++) for (int dz = -1; dz <= 1; dz++) for (int dy = 1; dy <= 5; dy++) {
                 Block b = feet.getRelative(dx, -dy, dz);
-                if (b.getType() == Material.BEDROCK || pl.base.inBase(b.getLocation())) continue;
+                if (b.getType() == Material.BEDROCK || pl.base.inBase(b.getLocation()) || b.getState() instanceof org.bukkit.block.Container) continue;   // [기능:오류 시험 고침] 상자는 남김
                 b.setType(Material.AIR);
             }
             p.getWorld().spawnParticle(Particle.BLOCK, p.getLocation(), 60, 1, 0.5, 1, Material.DIRT.createBlockData());
@@ -500,6 +506,7 @@ final class Harass implements Listener {
 
     @EventHandler
     public void onLand(EntityChangeBlockEvent e) {
+        if (stolen.containsKey(e.getEntity().getUniqueId())) { e.setCancelled(true); return; }   // [기능:오류 시험 고침] 도둑 엔더맨이 블록을 집거나 내려놓지 못하게
         if (e.getEntity() instanceof FallingBlock fb && fb.getScoreboardTags().contains("harune_fall")) {
             e.setCancelled(true);
             fb.getWorld().playSound(fb.getLocation(), Sound.BLOCK_ANVIL_LAND, 1f, 1f);
@@ -561,6 +568,9 @@ final class Harass implements Listener {
         try { y.save(returnsFile()); } catch (IOException ex) { pl.getLogger().warning("돌려줄 곡괭이 저장 실패: " + ex.getMessage()); }
     }
 
+    /** 부활 때 돌려줄 것 (파일에 저장: 죽은 채 서버가 꺼져도 남음) */
+    void hold(UUID id, List<ItemStack> l) { pending.computeIfAbsent(id, k -> new ArrayList<>()).addAll(l); saveReturns(); }   // [기능:오류 시험 고침]
+
     void givePending(Player p) {
         List<ItemStack> l = pending.remove(p.getUniqueId());
         if (l == null) return;
@@ -621,7 +631,7 @@ final class Harass implements Listener {
         int total = 0;
         for (ItemStack it : p.getInventory().getContents()) if (it != null && it.getType() == Material.TORCH) total += it.getAmount();
         int take = total / 2;
-        p.getInventory().removeItem(new ItemStack(Material.TORCH, take));
+        if (take > 0) p.getInventory().removeItem(new ItemStack(Material.TORCH, take));   // [기능:오류 시험 고침] 0개면 오류
         p.playSound(p.getLocation(), Sound.BLOCK_FIRE_EXTINGUISH, 1f, 1f);
         pl.tell(p, "횃불 도둑이 다녀갔습니다. 주변 횃불 " + removed + "개, 가진 횃불 " + take + "개가 사라졌습니다.");
     }
@@ -741,7 +751,9 @@ final class Harass implements Listener {
         p.setFreezeTicks(Math.max(p.getFreezeTicks(), 150));
         p.setVelocity(new Vector(0, Math.min(0, p.getVelocity().getY()), 0));
         pl.fx.set(p, "freeze", "얼음", "freeze", 5000, () -> {
-            AttributeInstance a = p.getAttribute(Attribute.MOVEMENT_SPEED), b = p.getAttribute(Attribute.JUMP_STRENGTH);
+            Player now = Bukkit.getPlayer(p.getUniqueId());
+            if (now == null) return;
+            AttributeInstance a = now.getAttribute(Attribute.MOVEMENT_SPEED), b = now.getAttribute(Attribute.JUMP_STRENGTH);
             if (a != null) a.removeModifier(FROZEN);
             if (b != null) b.removeModifier(FROZEN_J);
         });
@@ -847,8 +859,20 @@ final class Harass implements Listener {
         }
     }
 
+    // [기능:오류 시험 고침 시작] 접속할 때: 효과가 끝났는데 남아 있는 속도·점프 0 을 지운다 (나간 사이 끝난 경우)
+    void cleanAttrs(Player p) {
+        AttributeInstance sp = p.getAttribute(Attribute.MOVEMENT_SPEED), jp = p.getAttribute(Attribute.JUMP_STRENGTH);
+        if (!pl.fx.active(p, "heavy") && jp != null) jp.removeModifier(HEAVY);
+        if (!pl.fx.active(p, "freeze")) { if (sp != null) sp.removeModifier(FROZEN); if (jp != null) jp.removeModifier(FROZEN_J); }
+    }
+    // [기능:오류 시험 고침 끝]
+
     /** 사망하면 그 사람에게 걸린 압수 곡괭이는 부활 때 돌려준다 */
-    void onDeath(Player p) {
+    void onDeath(Player p) { onDeath(p, null); }
+
+    /** drops 가 있으면(즉사) 압수 곡괭이를 돌려주지 않고 떨어뜨린다 */
+    void onDeath(Player p, List<ItemStack> drops) {
+        if (drops != null && seized.containsKey(p.getUniqueId())) { drops.addAll(seized.remove(p.getUniqueId())); saveReturns(); }   // [기능:오류 시험 고침]
         if (seized.containsKey(p.getUniqueId())) {
             pending.computeIfAbsent(p.getUniqueId(), k -> new ArrayList<>()).addAll(seized.remove(p.getUniqueId()));
             saveReturns();

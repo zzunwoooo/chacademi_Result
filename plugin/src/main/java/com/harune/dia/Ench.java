@@ -316,7 +316,7 @@ final class Ench implements Listener {
         Material type = b.getType();
         boolean inBase = pl.base.inBase(b.getLocation());
 
-        if (m.containsKey(CE.LUCK) && stoneLike(type)) {
+        if (m.containsKey(CE.LUCK) && (type == Material.STONE || type == Material.DEEPSLATE)) {   // [기능:오류 시험 고침] 안산암 등은 놓고 캐기 반복이 돼서 뺌
             double chance = new double[]{0, 0.003, 0.006, 0.01}[m.get(CE.LUCK)];
             if (rnd.nextDouble() < chance) {
                 b.getWorld().dropItemNaturally(b.getLocation().toCenterLocation(), new ItemStack(Material.DIAMOND));

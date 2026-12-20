@@ -53,14 +53,13 @@ public final class HaruneClient implements ClientModInitializer {
         HudRenderCallback.EVENT.register((ctx, tick) -> {
             MinecraftClient mc = MinecraftClient.getInstance();
             if (!St.has || mc.player == null || mc.options.hudHidden || mc.currentScreen instanceof NickScreen) return;
-            sealedSlots(ctx);
             vanillaEffects(mc);
             HudUi.draw(HUD_G.begin(ctx));
         });
     }
 
     // [기능:바닐라 효과 목록 시작] 바닐라 아이콘은 숨기고 이름·남은 시간을 모드 목록으로
-    private static void vanillaEffects(MinecraftClient mc) {
+    public static void vanillaEffects(MinecraftClient mc) {
         St.vfx.clear();
         java.util.Set<String> seen = new java.util.HashSet<>();
         for (net.minecraft.entity.effect.StatusEffectInstance e : mc.player.getStatusEffects()) {
@@ -78,9 +77,12 @@ public final class HaruneClient implements ClientModInitializer {
     // [기능:바닐라 효과 목록 끝]
 
     /** 「칸 봉인」: 잠긴 핫바 칸 위에 붉은 막과 자물쇠 */
-    private static void sealedSlots(DrawContext ctx) {
+    // [기능:오류 시험 고침] 핫바를 다 그린 뒤(HudHideMixin) 맨 앞에 그림 — 전에는 핫바에 가려 안 보였음
+    public static void sealedSlots(DrawContext ctx) {
         long now = System.currentTimeMillis();
-        if (now >= St.sealedUntil) return;
+        if (!St.has || now >= St.sealedUntil) return;
+        ctx.getMatrices().push();
+        ctx.getMatrices().translate(0, 0, 300);
         int w = ctx.getScaledWindowWidth(), h = ctx.getScaledWindowHeight();
         int x0 = w / 2 - 91, y0 = h - 22;
         for (int s : St.sealed) {
@@ -89,6 +91,7 @@ public final class HaruneClient implements ClientModInitializer {
             ctx.fill(x - 1, y - 1, x + 17, y + 17, 0x99B0101E);
             ctx.drawTexture(RenderLayer::getGuiTextured, LOCK, x + 2, y + 2, 0f, 0f, 12, 12, 12, 12);
         }
+        ctx.getMatrices().pop();
     }
 
     private static void handle(MinecraftClient mc, String json) {

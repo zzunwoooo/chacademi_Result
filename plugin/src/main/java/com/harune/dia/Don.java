@@ -174,7 +174,12 @@ final class Don {
                 if (p == null || e.getValue().isEmpty()) { if (e.getValue().isEmpty()) it.remove(); continue; }
                 Job j = e.getValue().remove(0);
                 if (e.getValue().isEmpty()) it.remove();
-                if (j.count == 2000) { burst = j; nextAt = now + 300; save(); return; }
+                if (j.count == 2000) {
+                    // [기능:오류 시험 고침 시작] 다른 10연차가 진행 중이면 덮어쓰지 않고 뒤로 미룸
+                    if (burst != null) { deferred.computeIfAbsent(e.getKey(), k -> new ArrayList<>()).add(j); continue; }
+                    // [기능:오류 시험 고침 끝]
+                    burst = j; nextAt = now + 300; save(); return;
+                }
                 run(j, p);
                 nextAt = now + pl.getConfig().getLong("donation.gap-ms", 900);
                 save();

@@ -65,7 +65,7 @@ public final class NickScreen extends Screen {
             ui.input = field.getText();
             if (getFocused() != field) setFocused(field);
         }
-        if (St.has) HudUi.draw(g);
+        if (St.has) { HaruneClient.vanillaEffects(MinecraftClient.getInstance()); HudUi.draw(g); }   // [기능:오류 시험 고침] 창이 떠 있어도 효과 시간이 흐르게
         ui.draw(g);
     }
 

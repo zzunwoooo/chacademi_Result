@@ -20,7 +20,7 @@ public final class HudUi {
     public static void draw(G g) {
         long now = g.now();
         St.expire(now);
-        if (St.result != null) { result(g, now); return; }   // 결과 화면이 뜨면 평소 화면은 숨김
+        if (St.result != null && now - St.result.at < RESULT_MS) { result(g, now); return; }   // 결과 화면이 뜨면 평소 화면은 숨김 (25초 뒤 사라짐)
         blackout(g, now);
         HudNew.draw(g);
         if (St.big != null) big(g, now);
@@ -94,10 +94,13 @@ public final class HudUi {
     }
 
     // ------------------------------------------------------------ 결과 화면
+    // [기능:오류 시험 고침] 결과 화면이 끝날 때까지 화면을 덮지 않게 25초 뒤 서서히 사라짐
+    static final long RESULT_MS = 25000;
+
     static void result(G g, long now) {
         St.Result r = St.result;
         long age = now - r.at;
-        double al = Math.min(1, age / 500.0);
+        double al = Math.min(1, age / 500.0) * Math.max(0, Math.min(1, (RESULT_MS - age) / 1000.0));
         g.rect(0, 0, g.vw(), g.vh(), G.a(0xFF05070A, 0.78 * al));
         double cx = g.vw() / 2, y = 118;
         int c = r.ok ? GOLD : BAD;

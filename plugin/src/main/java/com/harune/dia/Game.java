@@ -148,6 +148,7 @@ final class Game {
             if (grace < 0) {
                 grace = pl.getConfig().getInt("game.grace-seconds", 300);
                 for (Player p : Bukkit.getOnlinePlayers()) {
+                    if (!pl.net.hasMod(p))   // [기능:오류 시험 고침] 모드가 있으면 화면 가운데 큰 알림만 (겹침 막기)
                     p.showTitle(Title.title(Component.text("목표 달성!", HPlugin.GOLD), Component.text("5분 동안 지키면 졸업입니다", NamedTextColor.WHITE)));
                     p.playSound(p.getLocation(), Sound.UI_TOAST_CHALLENGE_COMPLETE, 1f, 1f);
                 }
@@ -157,12 +158,13 @@ final class Game {
         } else if (grace >= 0) {
             grace = -1;
             for (Player p : Bukkit.getOnlinePlayers()) {
+                if (!pl.net.hasMod(p))   // [기능:오류 시험 고침] 모드가 있으면 큰 알림만
                 p.showTitle(Title.title(Component.text("유예 중단", HPlugin.WARN), Component.text("목표가 다시 올라갔습니다", NamedTextColor.WHITE)));
                 p.playSound(p.getLocation(), Sound.BLOCK_ANVIL_LAND, 0.7f, 0.8f);
             }
             pl.allNotice("목표가 납품 수보다 커져 유예가 중단되었습니다.");
             pl.net.alertAll("grace_stop", "유예 중단", "");
-            if (remain <= 0) finish(false);
+            if (remain <= 0 && phase == Phase.RUN) finish(false);   // [기능:오류 시험 고침] 일시정지 중엔 끝내지 않음
         }
         save();
     }

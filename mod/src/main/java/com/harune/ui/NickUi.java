@@ -68,7 +68,7 @@ public final class NickUi {
     public void submit() {
         String name = input.strip();
         if (name.isEmpty()) { error = "닉네임을 적어 주세요."; return; }
-        if (!name.matches("[가-힣0-9]+")) { error = "완성된 한글과 숫자만 쓸 수 있어요."; return; }
+        // [기능:오류 시험 고침] 글자 규칙은 서버 설정을 따름 (서버가 틀리면 알려 줌)
         error = "";
         sentAt = System.currentTimeMillis();
         host.submit(name);

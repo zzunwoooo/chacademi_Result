@@ -53,7 +53,7 @@ public final class St {
 
     public static boolean has;
     public static String phase = "WAIT";
-    public static long goal, delivered, remain, grace = -1, my, stateAt;
+    public static long goal, delivered, remain, grace = -1, my, stateAt, graceMax = 300;
     public static int rank, badge = 5, count;
     public static boolean success, player = true;
     public static final List<Top> top = new ArrayList<>();
@@ -113,6 +113,7 @@ public final class St {
         goal = g; delivered = d;
         remain = l(o, "remain");
         grace = o.has("grace") ? l(o, "grace") : -1;
+        if (grace > graceMax) graceMax = grace;   // [기능:오류 시험 고침] 유예 막대 최대값
         success = b(o, "success");
         my = l(o, "my");
         rank = (int) l(o, "rank");

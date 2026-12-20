@@ -227,6 +227,14 @@ public final class McG implements G {
         int pw = (int) (Math.round((x + w) * r) - px), ph = (int) (Math.round((y + h) * r) - py);
         if (pw <= 0 || ph <= 0 || pw > 4096 || ph > 4096) return;
         double rr = radius * r, sk = skew * r;
+        // [기능:오류 시험 고침] 서서히 나타나는 채움 상자는 불투명 그림 하나를 투명도로 그림 (프레임마다 새 그림 만들기 막음)
+        if (stroke == 0 && (fill >>> 24) < 255 && (fill >>> 24) > 0) {
+            int op = fill | 0xFF000000;
+            Piece q = piece("b|" + pw + "x" + ph + "|" + Math.round(rr * 4) + "|" + Math.round(sk * 4) + "|" + Integer.toHexString(op) + "|0", pw, ph,
+                    g -> Paint.box(g, pw, ph, rr, sk, op, 0));
+            blit(q, x, y, (fill >>> 24) / 255.0);
+            return;
+        }
         Piece p = piece("b|" + pw + "x" + ph + "|" + Math.round(rr * 4) + "|" + Math.round(sk * 4) + "|" + Integer.toHexString(fill) + "|" + Integer.toHexString(stroke), pw, ph,
                 g -> Paint.box(g, pw, ph, rr, sk, fill, stroke));
         blit(p, x, y, 1);
