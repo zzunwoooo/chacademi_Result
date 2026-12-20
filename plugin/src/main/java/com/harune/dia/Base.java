@@ -38,7 +38,7 @@ import org.bukkit.inventory.EquipmentSlot;
 import java.util.Map;
 
 /**
- * 거점 (기획 3-2): 납품함 · 교환소 · 강화대 · 마법 부여대 · 순위판 · 규칙 안내판 · 광산 입구.
+ * 거점 (기획 3-2): 납품함 · 교환소 · 강화대 · 마법 부여대 · 순위판 · 규칙 안내판. (광산 입구는 12/20 오너 지시로 뺌)
  * 거점 안에서는 블록이 부서지지 않고 몬스터가 생기지 않는다. 사망하면 거점에서 부활. 시작 전에는 거점 밖으로 못 나간다.
  * /하루네 거점짓기 = 서 있는 자리를 가운데로 거점을 짓고 위치를 config 에 적는다.
  */
@@ -123,8 +123,6 @@ final class Base implements Listener {
         w.getBlockAt(cx + 5, cy, cz - 3).setType(Material.ANVIL, false);
         w.getBlockAt(cx + 6, cy, cz - 3).setType(Material.CRAFTING_TABLE, false);
         w.getBlockAt(cx + 7, cy, cz - 3).setType(Material.FURNACE, false);
-        // 광산 입구: 남쪽 끝에서 깊은 층(y -54)까지 계단 굴
-        mine(w, cx, cy, cz + 11);
         // 글자 표시 (다시 지으면 옛 것 지움)
         for (Entity e : w.getNearbyEntities(c, 16, 10, 16))
             if (e.getScoreboardTags().contains("harune_label") || e.getScoreboardTags().contains("harune_board")) e.remove();
@@ -132,7 +130,6 @@ final class Base implements Listener {
         label(rel(-5, 1, 0).add(0, 0.6, 0), "교환소", "다이아로 아이템을 삽니다");
         label(rel(5, 1, 0).add(0, 0.6, 0), "강화대", "다이아 " + pl.getConfig().getInt("enchant.station-cost", 5) + "개로 곡괭이 인챈트 뽑기\n곡괭이를 들고 누르세요");
         label(rel(6, 2, 4).add(0, 0.4, 0), "마법 부여대", "커스텀 인챈트가 섞여 나옵니다");
-        label(rel(0, 1, 11).add(0, 1.2, 0), "광산 입구", "깊은 층까지 내려가는 계단");
         rules(rel(-8, 2, 6));
         pl.ranks.updateBoard();
         return "거점을 지었습니다: " + w.getName() + " " + cx + ", " + cy + ", " + cz + " (반지름 " + radius + ")";
@@ -148,6 +145,35 @@ final class Base implements Listener {
         BlockData d = b.getBlockData();
         if (d instanceof Directional dir) { dir.setFacing(f); b.setBlockData(dir, false); }
     }
+
+    // [기능:광산 입구 없애기 시작] 12/20 오너 "광산 입구는 없어도 됨" — 이미 판 계단 굴을 둘레 땅과 같은 블록으로 메움
+    String fillMine() {
+        if (center == null) return "거점이 없습니다.";
+        World w = center.getWorld();
+        int x0 = center.getBlockX(), y0 = center.getBlockY(), z0 = center.getBlockZ() + 11;
+        int y = y0, z = z0, step = 0, n = 0;
+        while (y > -54 && step < 200) {
+            for (int dx = -1; dx <= 1; dx++) for (int dy = 0; dy <= 3; dy++) n += plug(w, x0 + dx, y + dy, z, x0 + 4);
+            y--; z++; step++;
+        }
+        for (int dx = -3; dx <= 3; dx++) for (int dz = 0; dz <= 6; dz++) for (int dy = 0; dy <= 3; dy++) n += plug(w, x0 + dx, y + dy, z + dz, x0 + 6);
+        for (Entity e : w.getNearbyEntities(rel(0, 2, 11), 3, 3, 3))
+            if (e.getScoreboardTags().contains("harune_label")) e.remove();
+        return "광산 입구를 메웠습니다. (" + n + "칸, 안내 글 삭제)";
+    }
+
+    /** 한 칸을 옆 자연 땅(벽 바깥 nx 칸)과 같은 블록으로. 광석은 돌로 바꿔 공짜 다이아 막음 */
+    private static int plug(World w, int x, int y, int z, int nx) {
+        Block b = w.getBlockAt(x, y, z);
+        Material m = w.getBlockAt(nx, y, z).getType();
+        if (m.name().endsWith("_ORE")) m = y < 0 ? Material.DEEPSLATE : Material.STONE;
+        else if (!m.isBlock() || m.isAir() && y < 60 || m == Material.TORCH || m == Material.LANTERN || m.name().contains("CHEST") || m == Material.SPAWNER)
+            m = y < 0 ? Material.DEEPSLATE : Material.STONE;
+        if (b.getType() == m) return 0;
+        b.setType(m, false);
+        return 1;
+    }
+    // [기능:광산 입구 없애기 끝]
 
     private void mine(World w, int x0, int y0, int z0) {
         int y = y0, z = z0, step = 0;

@@ -172,6 +172,7 @@ final class Cmd implements CommandExecutor, TabCompleter {
                 ok(s, "처음 상태로 돌렸습니다. (목표 " + pl.game.goal + ", 제한 시간 " + Game.fmt(pl.game.remain) + ", 시작 전)");
             }
             case "대기열비우기" -> { pl.don.clear(); ok(s, "후원 대기열을 비웠습니다."); }
+            case "광산메우기" -> ok(s, pl.base.fillMine());   // [기능:광산 입구 없애기]
             case "상태" -> {
                 Game g = pl.game;
                 ok(s, "단계 " + g.phase + " · 납품 " + g.delivered + " / 목표 " + g.goal + " · 남은 " + Game.fmt(g.remain)
@@ -221,7 +222,7 @@ final class Cmd implements CommandExecutor, TabCompleter {
             }
             case "납품추가", "닉네임변경" -> { if (a.length == (c.getName().equals("납품추가") ? 2 : 1)) for (Player p : Bukkit.getOnlinePlayers()) out.add(pl.nick(p)); }
             case "하루네" -> {
-                if (a.length == 1) out.addAll(List.of("거점짓기", "리로드", "인챈트", "강화", "상태", "대기열비우기", "초기화", "시험"));
+                if (a.length == 1) out.addAll(List.of("거점짓기", "리로드", "인챈트", "강화", "상태", "대기열비우기", "초기화", "시험", "광산메우기"));
                 else if (a.length == 2 && a[0].equals("인챈트")) for (Ench.CE ce : Ench.CE.values()) out.add(ce.label.replace(" ", ""));
             }
             default -> { }
