@@ -138,11 +138,11 @@
             },
             {
                "artifact" : {
-                  "MD5" : "13e5465b5ed84d6b27082119c12e01fa",
-                  "size" : 832983,
-                  "url" : "https://github.com/mchdistro/zzunwoo/raw/main/servers/launcher_v2-1.21.4/fabricmods/required/donation-fabric-1.21.4-2.0.2.jar"
+                  "MD5" : "4783b76846c7514a2ba3fdb12bde0318",
+                  "size" : 843933,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/santa-launcher-distro/mods/donation-fabric-1.21.4-2.0.2-allcounts.1.jar"
                },
-               "id" : "bot.colla:donation:2.0.2@jar",
+               "id" : "bot.colla:donation:2.0.2-allcounts.1@jar",
                "name" : "Donation",
                "type" : "FabricMod"
             },
@@ -249,11 +249,11 @@
             },
             {
                "artifact" : {
-                  "MD5" : "94423617fb740bbedbcf0d364d291af2",
-                  "size" : 52534566,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/santa-launcher-distro/mods/santa-snow-0.3.11.jar"
+                  "MD5" : "7b9ee599d40c043f74dad2347f0b2814",
+                  "size" : 52726526,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/santa-launcher-distro/mods/santa-snow-0.3.12.jar"
                },
-               "id" : "com.santa:santa-snow:0.3.11@jar",
+               "id" : "com.santa:santa-snow:0.3.12@jar",
                "name" : "Santa Snow",
                "required" : {
                   "value" : true
