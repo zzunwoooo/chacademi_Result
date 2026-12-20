@@ -63,6 +63,7 @@ public final class HPlugin extends JavaPlugin {
         pm.registerEvents(ench, this);
         pm.registerEvents(fx, this);
         pm.registerEvents(harass, this);
+        pm.registerEvents(cmd, this);   // [기능:명령어 정리] 자동완성 말풍선·명령 목록 정리
         if (pm.getPlugin("donation") != null) {
             pm.registerEvents(new DonationHook(this), this);
             getLogger().info("후원 연동(donation 플러그인) 켜짐");

@@ -1,21 +1,61 @@
 package com.harune.dia;
 
+import com.destroystokyo.paper.event.server.AsyncTabCompleteEvent;
+import net.kyori.adventure.text.Component;
+import net.kyori.adventure.text.event.ClickEvent;
+import net.kyori.adventure.text.event.HoverEvent;
+import net.kyori.adventure.text.format.NamedTextColor;
+import net.kyori.adventure.text.format.TextColor;
 import org.bukkit.Bukkit;
 import org.bukkit.command.Command;
 import org.bukkit.command.CommandExecutor;
 import org.bukkit.command.CommandSender;
 import org.bukkit.command.TabCompleter;
 import org.bukkit.entity.Player;
+import org.bukkit.event.EventHandler;
+import org.bukkit.event.Listener;
+import org.bukkit.event.player.PlayerCommandSendEvent;
 
+import java.text.Normalizer;
 import java.util.ArrayList;
+import java.util.LinkedHashMap;
 import java.util.List;
+import java.util.Locale;
+import java.util.Map;
+import java.util.Set;
 import java.util.UUID;
 
-/** 명령어 (기획 11장) */
-final class Cmd implements CommandExecutor, TabCompleter {
+/**
+ * 명령어 (기획 11장)
+ * [기능:명령어 정리 시작] 12/21 — 관리 보조 명령은 /하루네 아래로 모음, 자동완성에 설명 말풍선,
+ * 닉네임은 한글 닉·마크 아이디 어느 쪽으로 쳐도 한글 닉으로 채워짐(접속 안 한 참가자 포함).
+ */
+final class Cmd implements CommandExecutor, TabCompleter, Listener {
     private final HPlugin pl;
 
     Cmd(HPlugin pl) { this.pl = pl; }
+
+    /** 플레이어 명령 */
+    static final Set<String> PLAYER = Set.of("납품", "순위", "닉네임", "명령어");
+    /** 관리 명령 (기획안의 운영 명령) */
+    static final Set<String> ADMIN = Set.of("시작", "일시정지", "남은시간", "목표설정", "납품추가", "기여도초기화", "후원", "하루네");
+
+    /** /하루네 아래 명령: 이름 → { 사용법, 설명 } */
+    static final Map<String, String[]> SUB = new LinkedHashMap<>();
+    static {
+        SUB.put("상태", new String[]{"/하루네 상태", "단계·납품·목표·남은 시간·대기 중 후원"});
+        SUB.put("이벤트", new String[]{"/하루네 이벤트 <이름> [대상]", "괴롭히기 하나를 바로 발동 (시험용)"});
+        SUB.put("닉네임", new String[]{"/하루네 닉네임 <대상> <이름|해제>", "닉네임 강제 변경"});
+        SUB.put("서열갱신", new String[]{"/하루네 서열갱신", "칭호·순위판 다시 계산"});
+        SUB.put("인챈트", new String[]{"/하루네 인챈트 <이름> [단계]", "손에 든 곡괭이에 커스텀 인챈트 (시험용)"});
+        SUB.put("강화", new String[]{"/하루네 강화", "강화대 뽑기 1회, 다이아 안 씀 (시험용)"});
+        SUB.put("대기열비우기", new String[]{"/하루네 대기열비우기", "쌓인 후원 대기열 비우기"});
+        SUB.put("리로드", new String[]{"/하루네 리로드", "설정 다시 읽기"});
+        SUB.put("거점짓기", new String[]{"/하루네 거점짓기", "서 있는 자리에 거점 짓기"});
+        SUB.put("광산메우기", new String[]{"/하루네 광산메우기", "옛 광산 입구 굴 메우기"});
+        SUB.put("시험", new String[]{"/하루네 시험", "이벤트·후원·인챈트 표 점검"});
+        SUB.put("초기화", new String[]{"/하루네 초기화 확인", "시험 기록을 지우고 시작 전 상태로"});
+    }
 
     private void ok(CommandSender s, String text) { if (s instanceof Player p) pl.tell(p, text); else s.sendMessage(text); }
     private void no(CommandSender s, String text) { if (s instanceof Player p) pl.err(p, text); else s.sendMessage(text); }
@@ -30,7 +70,7 @@ final class Cmd implements CommandExecutor, TabCompleter {
             case "납품" -> {
                 if (!(s instanceof Player p)) return true;
                 if (a.length == 0 || a[0].equals("전부")) pl.base.deliver(p, -1);
-                else { Long n = num(a[0]); if (n == null || n <= 0) no(s, "사용법: /납품 [개수]  (1개 이상)"); else pl.base.deliver(p, n); }
+                else { Long n = num(a[0]); if (n == null || n <= 0) no(s, "사용법: /납품 [개수]  (빼면 전부)"); else pl.base.deliver(p, n); }
             }
             case "순위" -> pl.ranks.printTop(s, 30);
             case "닉네임" -> {
@@ -56,7 +96,7 @@ final class Cmd implements CommandExecutor, TabCompleter {
             }
             case "납품추가" -> {
                 Long n = a.length > 0 ? num(a[0]) : null;
-                if (n == null) { no(s, "사용법: /납품추가 <개수> [닉네임]  (음수 가능)"); return true; }
+                if (n == null) { no(s, "사용법: /납품추가 <개수> [대상]  (빼려면 -개수)"); return true; }
                 if (a.length > 1) {
                     Store.P r = pl.nicks.findRec(a[1]);
                     if (r == null) { no(s, "찾을 수 없는 사람입니다: " + a[1]); return true; }
@@ -71,37 +111,48 @@ final class Cmd implements CommandExecutor, TabCompleter {
                     ok(s, "전체 납품 " + (n >= 0 ? "+" : "") + n + " → " + pl.game.delivered + " (개인 기록은 그대로)");
                 }
             }
-            case "기여도초기화" -> { pl.game.resetContrib(); ok(s, "전원의 납품 기록과 전체 납품 수를 0으로 되돌렸습니다."); }
-            case "후원" -> manual(s, a);
-            case "이벤트" -> event(s, a);
-            case "닉네임변경" -> {
-                if (a.length < 2) { no(s, "사용법: /닉네임변경 <대상> <이름|해제>"); return true; }
-                Player t = pl.nicks.find(a[0]);
-                if (t == null) { no(s, "접속 중인 사람만 바꿀 수 있습니다: " + a[0]); return true; }
-                String err = pl.nicks.adminSet(t, a[1].equals("해제") ? null : a[1]);
-                if (err != null) no(s, err); else ok(s, t.getName() + " 닉네임 → " + pl.nick(t));
+            case "기여도초기화" -> {
+                if (a.length < 1 || !a[0].equals("확인")) { no(s, "전원의 납품 기록과 전체 납품 수를 0으로 되돌립니다. /기여도초기화 확인"); return true; }
+                pl.game.resetContrib(); ok(s, "전원의 납품 기록과 전체 납품 수를 0으로 되돌렸습니다.");
             }
-            case "서열갱신" -> { pl.ranks.refresh(false); ok(s, "칭호와 순위판을 다시 계산했습니다."); }
+            case "후원" -> manual(s, a);
             case "하루네" -> admin(s, a);
             default -> { }
         }
         return true;
     }
 
+    // ── 도움말 ──────────────────────────────────────────────
+    private Component cmdLine(String usage, String desc, TextColor c) {
+        String fill = usage.replaceAll(" [<\\[].*$", "") + " ";
+        return Component.text("  " + usage, c)
+                .clickEvent(ClickEvent.suggestCommand(fill))
+                .hoverEvent(HoverEvent.showText(Component.text(desc + "\n눌러서 입력창에 넣기", NamedTextColor.GRAY)))
+                .append(Component.text("  " + desc, NamedTextColor.GRAY));
+    }
+
     private void help(CommandSender s) {
-        ok(s, "/납품 [개수] · 거점에서 다이아 납품 (개수를 빼면 전부)");
-        ok(s, "/순위 · 전체 납품 순위");
-        ok(s, "/닉네임 <이름> · 표시 닉네임 등록 (시작 전)");
-        if (s.hasPermission("harune.admin")) {
-            ok(s, "관리: /시작 · /일시정지 · /남은시간 <분> · /목표설정 <개수> · /납품추가 <개수> [닉]");
-            ok(s, "관리: /기여도초기화 · /후원 <후원자> <스트리머> <개수> · /이벤트 <이름> [닉]");
-            ok(s, "관리: /닉네임변경 <대상> <이름|해제> · /서열갱신 · /하루네 도움말");
-        }
+        TextColor head = HPlugin.GOLD, me = HPlugin.DIA, ad = TextColor.color(0xF0B27A);
+        s.sendMessage(HPlugin.line("⁙", "명령어 (눌러서 입력)", head));
+        s.sendMessage(cmdLine("/납품 [개수]", "거점에서 다이아 납품, 개수를 빼면 전부", me));
+        s.sendMessage(cmdLine("/순위", "전체 납품 순위", me));
+        s.sendMessage(cmdLine("/닉네임 [이름]", "표시 닉네임 등록, 시작 전에만", me));
+        if (!s.hasPermission("harune.admin")) return;
+        s.sendMessage(HPlugin.line("⁙", "진행 (관리)", head));
+        s.sendMessage(cmdLine("/시작", "10초 카운트다운 뒤 시작", ad));
+        s.sendMessage(cmdLine("/일시정지", "멈춤, 다시 치면 이어서", ad));
+        s.sendMessage(cmdLine("/남은시간 <분>", "남은 제한 시간 바꾸기", ad));
+        s.sendMessage(cmdLine("/목표설정 <개수>", "목표 다이아 바꾸기", ad));
+        s.sendMessage(cmdLine("/납품추가 <개수> [대상]", "납품 수 더하기·빼기, 대상을 넣으면 그 사람 기록도", ad));
+        s.sendMessage(cmdLine("/후원 <후원자> <대상> <개수>", "후원 직접 넣기 (API 누락 때)", ad));
+        s.sendMessage(cmdLine("/기여도초기화 확인", "전원 납품 기록을 0으로", ad));
+        s.sendMessage(HPlugin.line("⁙", "운영 도구 (/하루네)", head));
+        for (String[] v : SUB.values()) s.sendMessage(cmdLine(v[0], v[1], ad));
     }
 
     private void manual(CommandSender s, String[] a) {
         if (!s.hasPermission("harune.admin") && !pl.getConfig().getBoolean("donation.manual-for-all", false)) { no(s, "관리자만 쓸 수 있는 명령입니다."); return; }
-        if (a.length < 3) { no(s, "사용법: /후원 <후원자> <스트리머> <개수>  (개수: " + String.join(", ", Don.NAMES.keySet().stream().map(String::valueOf).toList()) + ")"); return; }
+        if (a.length < 3) { no(s, "사용법: /후원 <후원자> <대상> <개수>  (개수: " + String.join(", ", Don.NAMES.keySet().stream().map(String::valueOf).toList()) + ")"); return; }
         Long n = num(a[2]);
         if (n == null || n > Integer.MAX_VALUE || n < 0 || !pl.don.accepts(n.intValue())) { no(s, "표에 있는 개수만 됩니다: " + String.join(", ", Don.NAMES.keySet().stream().map(String::valueOf).toList())); return; }
         UUID id;
@@ -111,7 +162,7 @@ final class Cmd implements CommandExecutor, TabCompleter {
         else {
             Store.P r = pl.nicks.findRec(a[1]);
             if (r != null) { id = r.id; nick = pl.nicks.of(r); }
-            else if (Don.isGlobal(n.intValue())) { id = null; nick = "전체"; }   // 전체 대상 후원은 스트리머 이름이 없어도 됨
+            else if (Don.isGlobal(n.intValue())) { id = null; nick = "전체"; }   // 전체 대상 후원은 대상 이름이 없어도 됨
             else { no(s, "찾을 수 없는 스트리머입니다: " + a[1]); return; }
         }
         pl.don.enqueue(a[0], id, nick, n.intValue(), true);
@@ -127,7 +178,7 @@ final class Cmd implements CommandExecutor, TabCompleter {
         String key = a[0].replace(" ", "");
         for (Harass.Ev e : pl.harass.personal.values()) if (e.id().equals(key) || e.label().replace(" ", "").equals(key)) {
             Player t = a.length > 1 ? pl.nicks.find(a[1]) : s instanceof Player p ? p : null;
-            if (t == null) { no(s, "대상을 찾을 수 없습니다."); return; }
+            if (t == null) { no(s, "대상을 찾을 수 없습니다. (접속 중인 사람만)"); return; }
             pl.harass.personal(t, e.id());
             pl.net.bannerAll("운영", 0, "괴롭히기 · " + e.label(), "bad", "icons/" + e.id(), pl.nick(t));
             ok(s, e.label() + " → " + pl.nick(t));
@@ -139,16 +190,31 @@ final class Cmd implements CommandExecutor, TabCompleter {
             ok(s, "단체 " + e.label() + " 발동");
             return;
         }
-        no(s, "모르는 이벤트입니다. /이벤트 로 목록을 보세요.");
+        no(s, "모르는 이벤트입니다. /하루네 이벤트 로 목록을 보세요.");
     }
 
     private void admin(CommandSender s, String[] a) {
         String sub = a.length == 0 ? "도움말" : a[0];
+        String[] r = a.length > 1 ? java.util.Arrays.copyOfRange(a, 1, a.length) : new String[0];
         switch (sub) {
+            case "상태" -> {
+                Game g = pl.game;
+                ok(s, "단계 " + g.phase + " · 납품 " + g.delivered + " / 목표 " + g.goal + " · 남은 " + Game.fmt(g.remain)
+                        + (g.grace >= 0 ? " · 유예 " + Game.fmt(g.grace) : "") + " · 대기열 " + pl.don.size() + "건");
+            }
+            case "이벤트" -> event(s, r);
+            case "닉네임" -> {
+                if (r.length < 2) { no(s, "사용법: /하루네 닉네임 <대상> <이름|해제>"); return; }
+                Player t = pl.nicks.find(r[0]);
+                if (t == null) { no(s, "접속 중인 사람만 바꿀 수 있습니다: " + r[0]); return; }
+                String err = pl.nicks.adminSet(t, r[1].equals("해제") ? null : r[1]);
+                if (err != null) no(s, err); else ok(s, t.getName() + " 닉네임 → " + pl.nick(t));
+            }
+            case "서열갱신" -> { pl.ranks.refresh(false); ok(s, "칭호와 순위판을 다시 계산했습니다."); }
             case "거점짓기" -> {
                 if (s instanceof Player p) { ok(s, pl.base.build(p)); return; }
                 org.bukkit.Location sp = Bukkit.getWorlds().get(0).getSpawnLocation();
-                Long x = a.length >= 3 ? num(a[1]) : Long.valueOf(sp.getBlockX()), z = a.length >= 3 ? num(a[2]) : Long.valueOf(sp.getBlockZ());
+                Long x = r.length >= 2 ? num(r[0]) : Long.valueOf(sp.getBlockX()), z = r.length >= 2 ? num(r[1]) : Long.valueOf(sp.getBlockZ());
                 if (x == null || z == null) { no(s, "좌표는 숫자로"); return; }
                 org.bukkit.World w = Bukkit.getWorlds().get(0);
                 org.bukkit.block.Block top = w.getHighestBlockAt(x.intValue(), z.intValue(), org.bukkit.HeightMap.MOTION_BLOCKING_NO_LEAVES);
@@ -156,9 +222,9 @@ final class Cmd implements CommandExecutor, TabCompleter {
             }
             case "리로드" -> { pl.reload(); ok(s, "설정을 다시 읽었습니다."); }
             case "인챈트" -> {
-                if (!(s instanceof Player p) || a.length < 2) { no(s, "사용법: /하루네 인챈트 <이름> [단계]  (손에 든 곡괭이)"); return; }
-                Long l = a.length > 2 ? num(a[2]) : Long.valueOf(1L);
-                ok(s, pl.ench.give(p, a[1], l == null ? 1 : l.intValue()));
+                if (!(s instanceof Player p) || r.length < 1) { no(s, "사용법: /하루네 인챈트 <이름> [단계]  (손에 든 곡괭이)"); return; }
+                Long l = r.length > 1 ? num(r[1]) : Long.valueOf(1L);
+                ok(s, pl.ench.give(p, r[0], l == null ? 1 : l.intValue()));
             }
             case "강화" -> {
                 if (!(s instanceof Player p)) return;
@@ -166,27 +232,17 @@ final class Cmd implements CommandExecutor, TabCompleter {
                 ok(s, "강화 시험: " + pl.ench.stationRoll(p.getInventory().getItemInMainHand())[0]);
             }
             case "초기화" -> {
-                if (a.length < 2 || !a[1].equals("확인")) { no(s, "행사 전 시험 기록을 지우고 처음 상태로 돌립니다. /하루네 초기화 확인"); return; }
+                if (r.length < 1 || !r[0].equals("확인")) { no(s, "행사 전 시험 기록을 지우고 처음 상태로 돌립니다. /하루네 초기화 확인"); return; }
                 pl.don.clear();
                 pl.game.resetAll();
                 ok(s, "처음 상태로 돌렸습니다. (목표 " + pl.game.goal + ", 제한 시간 " + Game.fmt(pl.game.remain) + ", 시작 전)");
             }
             case "대기열비우기" -> { pl.don.clear(); ok(s, "후원 대기열을 비웠습니다."); }
             case "광산메우기" -> ok(s, pl.base.fillMine());   // [기능:광산 입구 없애기]
-            case "상태" -> {
-                Game g = pl.game;
-                ok(s, "단계 " + g.phase + " · 납품 " + g.delivered + " / 목표 " + g.goal + " · 남은 " + Game.fmt(g.remain)
-                        + (g.grace >= 0 ? " · 유예 " + Game.fmt(g.grace) : "") + " · 대기열 " + pl.don.size() + "건");
-            }
             case "시험" -> selfTest(s);
             default -> {
-                ok(s, "/하루네 거점짓기 · 서 있는 자리에 거점을 짓습니다");
-                ok(s, "/하루네 리로드 · 설정 다시 읽기");
-                ok(s, "/하루네 인챈트 <이름> [단계] · 손에 든 곡괭이에 커스텀 인챈트 붙이기 (시험용)");
-                ok(s, "/하루네 강화 · 강화대 뽑기를 다이아 없이 한 번 (시험용)");
-                ok(s, "/하루네 상태 · 진행 상태");
-                ok(s, "/하루네 대기열비우기 · 후원 대기열 비우기");
-                ok(s, "/하루네 초기화 확인 · 시험 기록을 지우고 시작 전 상태로");
+                s.sendMessage(HPlugin.line("⁙", "운영 도구 (눌러서 입력)", HPlugin.GOLD));
+                for (String[] v : SUB.values()) s.sendMessage(cmdLine(v[0], v[1], TextColor.color(0xF0B27A)));
             }
         }
     }
@@ -195,7 +251,6 @@ final class Cmd implements CommandExecutor, TabCompleter {
     private void selfTest(CommandSender s) {
         ok(s, "개인 이벤트 " + pl.harass.personal.size() + "종 · 단체 이벤트 " + pl.harass.group.size() + "종 · 커스텀 인챈트 " + Ench.CE.values().length + "종 · 후원 " + Don.NAMES.size() + "종");
         ok(s, "교환소 " + pl.shop.goods.size() + "품목 · 거점 " + (pl.base.spawn() == null ? "없음" : pl.base.spawn().toVector()) + " · Citizens " + (Bukkit.getPluginManager().getPlugin("Citizens") != null));
-        // 강화 확률 대략 확인 (1만 번)
         int[] hit = new int[4];
         for (int i = 0; i < 10000; i++) {
             org.bukkit.inventory.ItemStack it = new org.bukkit.inventory.ItemStack(org.bukkit.Material.DIAMOND_PICKAXE);
@@ -205,29 +260,128 @@ final class Cmd implements CommandExecutor, TabCompleter {
         ok(s, "강화 1만 번: 효율 " + hit[0] / 100.0 + "% · 내구성 " + hit[1] / 100.0 + "% · 행운 " + hit[2] / 100.0 + "% · 커스텀 " + hit[3] / 100.0 + "%");
     }
 
-    @Override
-    public List<String> onTabComplete(CommandSender s, Command c, String label, String[] a) {
-        List<String> out = new ArrayList<>();
-        String last = a.length == 0 ? "" : a[a.length - 1];
-        switch (c.getName()) {
-            case "이벤트" -> {
-                if (a.length == 1) {
-                    for (Harass.Ev e : pl.harass.personal.values()) out.add(e.label().replace(" ", ""));
-                    for (Harass.Ev e : pl.harass.group.values()) out.add(e.label().replace(" ", ""));
-                } else if (a.length == 2) for (Player p : Bukkit.getOnlinePlayers()) out.add(pl.nick(p));
+    // ── 자동완성 ────────────────────────────────────────────
+    /** 자동완성 한 줄: 채울 글자 + 마우스를 올리면 뜨는 설명 */
+    record Sug(String text, String tip) { }
+
+    static String norm(String s) { return s == null ? "" : Normalizer.normalize(s, Normalizer.Form.NFC).toLowerCase(Locale.ROOT); }
+
+    /** 닉네임 후보: 접속 중 + 기록 있는 참가자. 한글 닉·마크 아이디 어느 쪽을 쳐도 한글 닉으로 채움 */
+    private void nicks(List<Sug> out, String typed, boolean withAll) {
+        String t = norm(typed);
+        Map<UUID, Sug> seen = new LinkedHashMap<>();
+        for (Player p : Bukkit.getOnlinePlayers()) {
+            String n = pl.nick(p);
+            if (t.isEmpty() || norm(n).contains(t) || norm(p.getName()).startsWith(t))
+                seen.put(p.getUniqueId(), new Sug(n, p.getName() + " · 접속 중"));
+        }
+        for (Store.P r : new ArrayList<>(pl.store.list())) {
+            if (seen.containsKey(r.id)) continue;
+            String n = pl.nicks.of(r);
+            if (n == null || n.isBlank()) continue;
+            if (t.isEmpty() || norm(n).contains(t) || norm(r.name).startsWith(t))
+                seen.put(r.id, new Sug(n, r.name + " · 접속 안 함 · 납품 " + r.delivered));
+        }
+        out.addAll(seen.values());
+        if (withAll && "전체".startsWith(typed)) out.add(new Sug("전체", "전원 대상 후원일 때"));
+    }
+
+    private static void opts(List<Sug> out, String typed, Object... pairs) {
+        for (int i = 0; i + 1 < pairs.length; i += 2) {
+            String v = String.valueOf(pairs[i]);
+            if (v.startsWith(typed)) out.add(new Sug(v, String.valueOf(pairs[i + 1])));
+        }
+    }
+
+    /** 명령 이름 + 지금까지 친 칸 → 후보 */
+    List<Sug> suggest(CommandSender s, String cmd, String[] a) {
+        List<Sug> out = new ArrayList<>();
+        if (a.length == 0) return out;
+        String last = a[a.length - 1];
+        int n = a.length;
+        if (ADMIN.contains(cmd) && !s.hasPermission("harune.admin")
+                && !(cmd.equals("후원") && pl.getConfig().getBoolean("donation.manual-for-all", false))) return out;
+        switch (cmd) {
+            case "납품" -> { if (n == 1) opts(out, last, "전부", "가진 다이아 전부 (블록은 9개)", "64", "64개만", "10", "10개만"); }
+            case "남은시간" -> { if (n == 1) opts(out, last, "480", "8시간 (처음 값)", "60", "1시간", "30", "30분", "10", "10분", "0", "바로 끝"); }
+            case "목표설정" -> {
+                if (n == 1) {
+                    long g = pl.game.goal;
+                    opts(out, last, g, "지금 목표", g + 10, "지금 +10", Math.max(1, g - 10), "지금 -10", 100, "처음 값");
+                }
             }
+            case "납품추가" -> {
+                if (n == 1) opts(out, last, "1", "1개 더하기", "10", "10개 더하기", "-1", "1개 빼기", "-10", "10개 빼기");
+                else if (n == 2) nicks(out, last, false);
+            }
+            case "기여도초기화" -> { if (n == 1) opts(out, last, "확인", "정말 0으로 되돌리기"); }
             case "후원" -> {
-                if (a.length == 2) for (Player p : Bukkit.getOnlinePlayers()) out.add(pl.nick(p));
-                if (a.length == 3) for (int n : Don.NAMES.keySet()) out.add(String.valueOf(n));
+                if (n == 1) opts(out, last, "운영", "후원자 이름 (아무 글자나)");
+                else if (n == 2) nicks(out, last, true);
+                else if (n == 3) for (Map.Entry<Integer, String> e : Don.NAMES.entrySet())
+                    opts(out, last, e.getKey(), e.getValue() + (Don.isGlobal(e.getKey()) ? " · 전원" : " · 받은 사람"));
             }
-            case "납품추가", "닉네임변경" -> { if (a.length == (c.getName().equals("납품추가") ? 2 : 1)) for (Player p : Bukkit.getOnlinePlayers()) out.add(pl.nick(p)); }
             case "하루네" -> {
-                if (a.length == 1) out.addAll(List.of("거점짓기", "리로드", "인챈트", "강화", "상태", "대기열비우기", "초기화", "시험", "광산메우기"));
-                else if (a.length == 2 && a[0].equals("인챈트")) for (Ench.CE ce : Ench.CE.values()) out.add(ce.label.replace(" ", ""));
+                if (n == 1) { for (Map.Entry<String, String[]> e : SUB.entrySet()) opts(out, last, e.getKey(), e.getValue()[1]); }
+                else switch (a[0]) {
+                    case "이벤트" -> {
+                        if (n == 2) {
+                            for (Harass.Ev e : pl.harass.personal.values()) opts(out, last, e.label().replace(" ", ""), "개인 괴롭히기");
+                            for (Harass.Ev e : pl.harass.group.values()) opts(out, last, e.label().replace(" ", ""), "단체 괴롭히기 · 전원");
+                        } else if (n == 3) {
+                            boolean personal = pl.harass.personal.values().stream().anyMatch(e -> e.label().replace(" ", "").equals(a[1]));
+                            if (personal) nicks(out, last, false);
+                        }
+                    }
+                    case "닉네임" -> {
+                        if (n == 2) nicks(out, last, false);
+                        else if (n == 3) opts(out, last, "해제", "닉네임 지우고 마크 아이디로");
+                    }
+                    case "인챈트" -> {
+                        if (n == 2) for (Ench.CE ce : Ench.CE.values()) opts(out, last, ce.label.replace(" ", ""), "최대 " + ce.max + "단계");
+                        else if (n == 3) {
+                            Ench.CE ce = Ench.CE.of(a[1]);
+                            for (int i = 1; ce != null && i <= ce.max; i++) opts(out, last, i, i + "단계");
+                        }
+                    }
+                    case "초기화" -> { if (n == 2) opts(out, last, "확인", "정말 시작 전 상태로"); }
+                    default -> { }
+                }
             }
             default -> { }
         }
-        out.removeIf(x -> !x.startsWith(last));
         return out;
     }
+
+    @Override
+    public List<String> onTabComplete(CommandSender s, Command c, String label, String[] a) {
+        return suggest(s, c.getName(), a).stream().map(Sug::text).toList();
+    }
+
+    /** 페이퍼 자동완성: 후보마다 설명 말풍선을 붙임 */
+    @EventHandler
+    public void onAsyncTab(AsyncTabCompleteEvent e) {
+        if (!e.isCommand()) return;
+        String buf = e.getBuffer();
+        if (!buf.startsWith("/")) return;
+        String[] parts = buf.substring(1).split(" ", -1);
+        if (parts.length < 2) return;   // 명령 이름은 서버 기본 목록에 맡김
+        String cmd = parts[0].substring(parts[0].indexOf(':') + 1);
+        if (!PLAYER.contains(cmd) && !ADMIN.contains(cmd)) return;
+        String[] a = java.util.Arrays.copyOfRange(parts, 1, parts.length);
+        List<AsyncTabCompleteEvent.Completion> list = new ArrayList<>();
+        try {
+            for (Sug g : suggest(e.getSender(), cmd, a))
+                list.add(AsyncTabCompleteEvent.Completion.completion(g.text(), Component.text(g.tip())));
+        } catch (Throwable ignored) { return; }   // 비동기라 목록이 바뀌는 순간이면 기본 자동완성으로
+        e.completions(list);
+        e.setHandled(true);
+    }
+
+    /** 명령 목록에서 'harunediamond:납품' 같은 겹친 이름 숨기기 */
+    @EventHandler
+    public void onCommandList(PlayerCommandSendEvent e) {
+        e.getCommands().removeIf(n -> n.contains(":"));
+    }
+    // [기능:명령어 정리 끝]
 }

@@ -105,15 +105,24 @@ final class Nicks {
 
     Player find(String nameOrNick) {
         if (nameOrNick == null) return null;
+        String k = Cmd.norm(nameOrNick);
         for (Player o : Bukkit.getOnlinePlayers())
-            if (nameOrNick.equalsIgnoreCase(pl.store.get(o).nick) || nameOrNick.equalsIgnoreCase(o.getName())) return o;
-        return null;
+            if (k.equals(Cmd.norm(pl.store.get(o).nick)) || k.equals(Cmd.norm(o.getName()))) return o;
+        // [기능:명령어 정리] 한 사람만 걸리면 일부만 쳐도 찾음 (예: 유복 → 유복실)
+        Player hit = null;
+        for (Player o : Bukkit.getOnlinePlayers())
+            if (Cmd.norm(pl.store.get(o).nick).contains(k) || Cmd.norm(o.getName()).startsWith(k)) { if (hit != null) return null; hit = o; }
+        return hit;
     }
 
     /** 접속하지 않은 사람까지 닉네임·계정 이름으로 찾는다 */
     Store.P findRec(String nameOrNick) {
+        String k = Cmd.norm(nameOrNick);
         for (Store.P o : pl.store.list())
-            if (nameOrNick.equalsIgnoreCase(o.nick) || nameOrNick.equalsIgnoreCase(o.name)) return o;
-        return null;
+            if (k.equals(Cmd.norm(o.nick)) || k.equals(Cmd.norm(o.name))) return o;
+        Store.P hit = null;
+        for (Store.P o : pl.store.list())
+            if ((o.nick != null && !o.nick.isBlank() && Cmd.norm(o.nick).contains(k)) || Cmd.norm(o.name).startsWith(k)) { if (hit != null) return null; hit = o; }
+        return hit;
     }
 }
