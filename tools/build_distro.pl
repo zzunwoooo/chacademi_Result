@@ -66,6 +66,17 @@ for my $fn (sort grep { /^linring-opt-.*\.jar$/ } readdir($dh)) {
 }
 closedir($dh);
 
+# 꾸한성 도둑들 화면 모드 (칠판 쓰기·선택 창, 진행자 단축키). mods/ 에 thieves-ui-*.jar 가 있을 때만
+opendir($dh, "$ROOT/mods") or die $!;
+for my $fn (sort grep { /^thieves-ui-.*\.jar$/ } readdir($dh)) {
+    (my $ver = $fn) =~ s/^thieves-ui-//; $ver =~ s/\.jar$//;
+    my $a = artifact("mods/$fn", 1);
+    $a->{url} =~ s/\+/%2B/g;
+    push @mods, { id => "com.thieves:thieves-ui:$ver\@jar", name => "Thieves UI", type => "FabricMod",
+                  required => { value => JSON::PP::true }, artifact => $a };
+}
+closedir($dh);
+
 # 설정 파일: MD5 없음 = 없을 때만 깔고, 이미 있으면 유저 설정 유지
 for my $pair (['files/options.txt', 'options.txt'], ['files/servers.dat', 'servers.dat'],
               ['files/config/iris.properties', 'config/iris.properties'],
