@@ -77,6 +77,17 @@ for my $fn (sort grep { /^thieves-ui-.*\.jar$/ } readdir($dh)) {
 }
 closedir($dh);
 
+# 말할 때 머리 커지기 (Talking Heads, 플라스모 보이스 애드온). mods/ 에 talking-heads-*.jar 가 있을 때만
+opendir($dh, "$ROOT/mods") or die $!;
+for my $fn (sort grep { /^talking-heads-.*\.jar$/ } readdir($dh)) {
+    (my $ver = $fn) =~ s/^talking-heads-//; $ver =~ s/\.jar$//;
+    my $a = artifact("mods/$fn", 1);
+    $a->{url} =~ s/\+/%2B/g;
+    push @mods, { id => "me.zipestudio:talkingheads:$ver\@jar", name => "Talking Heads", type => "FabricMod",
+                  required => { value => JSON::PP::true }, artifact => $a };
+}
+closedir($dh);
+
 # 설정 파일: MD5 없음 = 없을 때만 깔고, 이미 있으면 유저 설정 유지
 for my $pair (['files/options.txt', 'options.txt'], ['files/servers.dat', 'servers.dat'],
               ['files/config/iris.properties', 'config/iris.properties'],

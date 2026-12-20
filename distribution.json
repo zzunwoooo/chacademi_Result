@@ -252,6 +252,19 @@
             },
             {
                "artifact" : {
+                  "MD5" : "73dc4a10a8dc990dddbe8138d269c993",
+                  "size" : 286959,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/thieves-launcher-distro/mods/talking-heads-1.1.4%2B1.21.4%2Bfabric.jar"
+               },
+               "id" : "me.zipestudio:talkingheads:1.1.4+1.21.4+fabric@jar",
+               "name" : "Talking Heads",
+               "required" : {
+                  "value" : true
+               },
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
                   "path" : "options.txt",
                   "size" : 5322,
                   "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/thieves-launcher-distro/files/options.txt"
