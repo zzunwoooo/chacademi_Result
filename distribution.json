@@ -253,7 +253,7 @@
                   "size" : 51498763,
                   "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/santa-launcher-distro/mods/santa-snow-0.3.28.jar"
                },
-               "id" : "com.santa:santa-snow:0.3.27@jar",
+               "id" : "com.santa:santa-snow:0.3.28@jar",
                "name" : "Santa Snow",
                "required" : {
                   "value" : true
