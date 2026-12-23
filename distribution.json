@@ -295,6 +295,28 @@
             },
             {
                "artifact" : {
+                  "MD5" : "2fe377896abdae6d2e40bb150826cc6c",
+                  "path" : "config/NoChatReports/NCR-Client.json",
+                  "size" : 567,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/santa-launcher-distro/files/config/NoChatReports/NCR-Client.json"
+               },
+               "id" : "NCR-Client.json",
+               "name" : "NCR-Client.json",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "0968f5e80aa16a9f465f91ee816e165f",
+                  "path" : "config/NoChatReports/NCR-ServerPreferences.json",
+                  "size" : 24,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/santa-launcher-distro/files/config/NoChatReports/NCR-ServerPreferences.json"
+               },
+               "id" : "NCR-ServerPreferences.json",
+               "name" : "NCR-ServerPreferences.json",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
                   "path" : "config/iris.properties",
                   "size" : 303,
                   "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/santa-launcher-distro/files/config/iris.properties"
