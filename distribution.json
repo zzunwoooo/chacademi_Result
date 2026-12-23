@@ -249,11 +249,11 @@
             },
             {
                "artifact" : {
-                  "MD5" : "3c7ac266fcb33a301e1c666b3656d4bd",
-                  "size" : 55749650,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/santa-launcher-distro/mods/santa-snow-0.3.23.jar"
+                  "MD5" : "367eca9a729f029c7b396afba7dc22dc",
+                  "size" : 55771561,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/santa-launcher-distro/mods/santa-snow-0.3.24.jar"
                },
-               "id" : "com.santa:santa-snow:0.3.23@jar",
+               "id" : "com.santa:santa-snow:0.3.24@jar",
                "name" : "Santa Snow",
                "required" : {
                   "value" : true
