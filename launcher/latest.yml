@@ -1,8 +1,8 @@
 version: 1.0.0
 files:
-  - url: https://github.com/zzunwoooo/chacademi_Result/releases/download/ssangquiz-launcher-1.0.0/SsangQuiz-setup-1.0.0.exe
-    sha512: 6zYSYc0WW2mVciOEhhHnJFhvAjctm3P+t3u0X6H5iVjhoSFrE33lQOxVNvnB94ea+IIoNzfdAMWhm/L06ZC3+A==
-    size: 99394645
-path: https://github.com/zzunwoooo/chacademi_Result/releases/download/ssangquiz-launcher-1.0.0/SsangQuiz-setup-1.0.0.exe
-sha512: 6zYSYc0WW2mVciOEhhHnJFhvAjctm3P+t3u0X6H5iVjhoSFrE33lQOxVNvnB94ea+IIoNzfdAMWhm/L06ZC3+A==
-releaseDate: '2026-12-16T04:12:57.119Z'
+  - url: https://github.com/zzunwoooo/chacademi_Result/releases/download/snowox-launcher-1.0.0/SnowOX-setup-1.0.0.exe
+    sha512: pp+8JSa9MxNMPM9eArjUbKEV47XLuQcgRUledvbTpEc47pR2PUY8rD6c2QS5rUv+PSH4lZcGcwYLu5h/1gKMjQ==
+    size: 99371228
+path: https://github.com/zzunwoooo/chacademi_Result/releases/download/snowox-launcher-1.0.0/SnowOX-setup-1.0.0.exe
+sha512: pp+8JSa9MxNMPM9eArjUbKEV47XLuQcgRUledvbTpEc47pR2PUY8rD6c2QS5rUv+PSH4lZcGcwYLu5h/1gKMjQ==
+releaseDate: '2026-12-24T17:10:18.358Z'
