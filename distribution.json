@@ -262,11 +262,11 @@
             },
             {
                "artifact" : {
-                  "MD5" : "dd41ffe1596163843cf2ad4fc47a4371",
-                  "size" : 23617,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/santa-launcher-distro/mods/linring-opt-0.2.1.jar"
+                  "MD5" : "646e75bd275c5dec9d8000da89dd8757",
+                  "size" : 28752,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/santa-launcher-distro/mods/linring-opt-0.3.0.jar"
                },
-               "id" : "kr.chacademi.santa:linring-opt:0.2.1@jar",
+               "id" : "kr.chacademi.santa:linring-opt:0.3.0@jar",
                "name" : "Model Optimizer",
                "required" : {
                   "value" : true
