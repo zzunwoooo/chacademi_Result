@@ -1,8 +1,8 @@
 version: 1.0.0
 files:
-  - url: https://github.com/zzunwoooo/chacademi_Result/releases/download/snowox-launcher-1.0.0/SnowOX-setup-1.0.0.exe
-    sha512: 1caNn0BL1ZOMXNxaoAfqRJkJUnJT7D43zREoaWuEjP8iuh2nFhDdk4WlhS00wEJl65AciQb4XTBxecDxK3SF/w==
-    size: 99370467
-path: https://github.com/zzunwoooo/chacademi_Result/releases/download/snowox-launcher-1.0.0/SnowOX-setup-1.0.0.exe
-sha512: 1caNn0BL1ZOMXNxaoAfqRJkJUnJT7D43zREoaWuEjP8iuh2nFhDdk4WlhS00wEJl65AciQb4XTBxecDxK3SF/w==
-releaseDate: '2026-12-24T17:16:22.924Z'
+  - url: https://github.com/zzunwoooo/chacademi_Result/releases/download/dian-launcher-1.0.0/DianIsland-setup-1.0.0.exe
+    sha512: lU/HrOj/t7amXS/MKpAsjyNr8Xi3LE7gAsfiyvldyhlpimBt6Yv/7LEpcHgPh0jKQ1E707DYqrLEOTZ2LAltEA==
+    size: 99037913
+path: https://github.com/zzunwoooo/chacademi_Result/releases/download/dian-launcher-1.0.0/DianIsland-setup-1.0.0.exe
+sha512: lU/HrOj/t7amXS/MKpAsjyNr8Xi3LE7gAsfiyvldyhlpimBt6Yv/7LEpcHgPh0jKQ1E707DYqrLEOTZ2LAltEA==
+releaseDate: '2026-12-24T22:42:22.734Z'

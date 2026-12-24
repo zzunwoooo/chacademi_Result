@@ -1,11 +1,11 @@
 {
    "servers" : [
       {
-         "address" : "211.53.196.235:25830",
+         "address" : "211.53.196.235:25850",
          "autoconnect" : true,
-         "description" : "크리스마스에 눈이 올까요? (Minecraft 1.21.4 Fabric)",
+         "description" : "디안 섬 (Minecraft 1.21.4 Fabric)",
          "icon" : "https://github.com/mchdistro/zzunwoo/raw/main/server-icon.png",
-         "id" : "snowox-1.21.4",
+         "id" : "dian-island-1.21.4",
          "javaOptions" : {
             "platformOptions" : [
                {
@@ -138,16 +138,6 @@
             },
             {
                "artifact" : {
-                  "MD5" : "13e5465b5ed84d6b27082119c12e01fa",
-                  "size" : 832983,
-                  "url" : "https://github.com/mchdistro/zzunwoo/raw/main/servers/launcher_v2-1.21.4/fabricmods/required/donation-fabric-1.21.4-2.0.2.jar"
-               },
-               "id" : "bot.colla:donation:2.0.2@jar",
-               "name" : "Donation",
-               "type" : "FabricMod"
-            },
-            {
-               "artifact" : {
                   "MD5" : "128a8d042180e7c92567342e21a21a6d",
                   "size" : 2149128,
                   "url" : "https://github.com/mchdistro/zzunwoo/raw/main/servers/launcher_v2-1.21.4/fabricmods/required/fabric-api-0.119.4+1.21.4.jar"
@@ -239,12 +229,25 @@
             },
             {
                "artifact" : {
-                  "MD5" : "7d1d0eeb976f8a726e1dc2cc65f4cc2f",
-                  "size" : 5682473,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/snowox-launcher-distro/mods/snowox-ui-0.1.0.jar"
+                  "MD5" : "3d2998c1b6d5aca59a9de7f9ae2486f6",
+                  "size" : 14448400,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/dian-launcher-distro/mods/dian-ui-0.2.0+mc1.21.4.jar"
                },
-               "id" : "com.snowox:snowox-ui:0.1.0@jar",
-               "name" : "SnowOX UI",
+               "id" : "com.dian:dian-ui:0.2.0+mc1.21.4@jar",
+               "name" : "Dian Island UI",
+               "required" : {
+                  "value" : true
+               },
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "646e75bd275c5dec9d8000da89dd8757",
+                  "size" : 28752,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/dian-launcher-distro/mods/linring-opt-0.3.0+mc1.21.4.jar"
+               },
+               "id" : "com.linring:linring-opt:0.3.0+mc1.21.4@jar",
+               "name" : "Model Optimizer",
                "required" : {
                   "value" : true
                },
@@ -254,7 +257,7 @@
                "artifact" : {
                   "path" : "options.txt",
                   "size" : 5150,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/snowox-launcher-distro/files/options.txt"
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/dian-launcher-distro/files/options.txt"
                },
                "id" : "options.txt",
                "name" : "options.txt",
@@ -263,8 +266,8 @@
             {
                "artifact" : {
                   "path" : "servers.dat",
-                  "size" : 110,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/snowox-launcher-distro/files/servers.dat"
+                  "size" : 84,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/dian-launcher-distro/files/servers.dat"
                },
                "id" : "servers.dat",
                "name" : "servers.dat",
@@ -274,7 +277,7 @@
                "artifact" : {
                   "path" : "config/iris.properties",
                   "size" : 304,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/snowox-launcher-distro/files/config/iris.properties"
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/dian-launcher-distro/files/config/iris.properties"
                },
                "id" : "iris.properties",
                "name" : "iris.properties",
@@ -284,14 +287,14 @@
                "artifact" : {
                   "path" : "shaderpacks/ComplementaryUnbound_r5.5.1.zip.txt",
                   "size" : 278,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/snowox-launcher-distro/files/shaderpacks/ComplementaryUnbound_r5.5.1.zip.txt"
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/dian-launcher-distro/files/shaderpacks/ComplementaryUnbound_r5.5.1.zip.txt"
                },
                "id" : "ComplementaryUnbound_r5.5.1.zip.txt",
                "name" : "ComplementaryUnbound_r5.5.1.zip.txt",
                "type" : "File"
             }
          ],
-         "name" : "크리스마스에 눈이 올까요?",
+         "name" : "디안 섬",
          "version" : "1.0.0"
       }
    ],

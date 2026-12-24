@@ -1,9 +1,9 @@
 #!/usr/bin/env perl
-# 크리스마스에 눈이 올까요? 런처용 distribution.json 만들기.
+# 디안 섬 런처용 distribution.json 만들기.
 # - 기본은 원래 통합런처 배포 정보(tools/base-distribution.json)를 그대로 쓰고
-# - 서버 id/이름/주소만 바꾸고 스튜디오에 필요 없는 미니맵(journeymap)을 빼고,
+# - 서버 id/이름/주소만 바꾸고 안 쓰는 미니맵(journeymap)과 후원 모드(donation)를 빼고,
 # - options.txt / servers.dat 는 우리 것으로 바꾼다 (MD5 를 비워서 처음 한 번만 깔림 → 유저가 바꾼 설정을 덮어쓰지 않음)
-# 사용: perl tools/build_distro.pl   (주소 바꿀 땐 tools/snowox.json 의 address 만 고치고 다시 실행)
+# 사용: perl tools/build_distro.pl   (주소 바꿀 땐 tools/dian.json 의 address 만 고치고 다시 실행)
 use strict; use warnings;
 use JSON::PP; use Digest::MD5; use File::Basename; use File::Spec; use Cwd 'abs_path';
 
@@ -12,7 +12,7 @@ my $json = JSON::PP->new->utf8->canonical->pretty;
 sub slurp { my $p = shift; open(my $h, '<:raw', $p) or die "$p: $!"; local $/; my $s = <$h>; close $h; return $s; }
 sub md5 { my $p = shift; open(my $h, '<:raw', $p) or die "$p: $!"; my $d = Digest::MD5->new->addfile($h)->hexdigest; close $h; return $d; }
 
-my $cfg  = $json->decode(slurp("$ROOT/tools/snowox.json"));
+my $cfg  = $json->decode(slurp("$ROOT/tools/dian.json"));
 my $base = $json->decode(slurp("$ROOT/tools/base-distribution.json"));
 my $RAW  = $cfg->{rawBase};
 
@@ -52,17 +52,20 @@ $s->{mainServer} = JSON::PP::true;
 $s->{autoconnect} = JSON::PP::true;
 
 my %replace = map { $_ => 1 } ('options.txt', 'servers.dat', 'iris.properties', 'ComplementaryUnbound_r5.5.1.zip.txt');
-my @mods = grep { !($_->{type} eq 'File' && $replace{$_->{id}}) && $_->{id} !~ /^journeymap:/ } @{ $s->{modules} };
+my @mods = grep { !($_->{type} eq 'File' && $replace{$_->{id}}) && $_->{id} !~ /^(?:journeymap|bot\.colla:donation):/ } @{ $s->{modules} };
 
 
-# 퀴즈쇼 화면 모드 (문제판·점수판·타이머)
+# 디안 섬 전용 모드 2개 (생활 화면 + 정지한 모델을 구역별로 구워 그려 렉을 줄이는 모드)
 opendir(my $dh, "$ROOT/mods") or die $!;
-for my $fn (sort grep { /^snowox-ui-.*\.jar$/ } readdir($dh)) {
-    (my $ver = $fn) =~ s/^snowox-ui-//; $ver =~ s/\.jar$//;
-    push @mods, { id => "com.snowox:snowox-ui:$ver\@jar", name => "SnowOX UI", type => "FabricMod",
-                  required => { value => JSON::PP::true }, artifact => artifact("mods/$fn", 1) };
+my @jars = sort readdir($dh); closedir($dh);
+for my $m (['dian-ui', 'com.dian', 'Dian Island UI'], ['linring-opt', 'com.linring', 'Model Optimizer']) {
+    my ($art, $grp, $name) = @$m;
+    my @f = grep { /^\Q$art\E-.*\.jar$/ } @jars;
+    die "$art jar 는 하나여야 함: @f\n" unless @f == 1;
+    (my $ver = $f[0]) =~ s/^\Q$art\E-//; $ver =~ s/\.jar$//;
+    push @mods, { id => "$grp:$art:$ver\@jar", name => $name, type => 'FabricMod',
+                  required => { value => JSON::PP::true }, artifact => artifact("mods/$f[0]", 1) };
 }
-closedir($dh);
 
 # 설정 파일: MD5 없음 = 없을 때만 깔고, 이미 있으면 유저 설정 유지
 for my $pair (['files/options.txt', 'options.txt'], ['files/servers.dat', 'servers.dat'],

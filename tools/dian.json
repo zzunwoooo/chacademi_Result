@@ -1,0 +1,8 @@
+{
+  "serverId": "dian-island-1.21.4",
+  "name": "디안 섬",
+  "description": "디안 섬 (Minecraft 1.21.4 Fabric)",
+  "address": "211.53.196.235:25850",
+  "serverListName": "디안 섬",
+  "rawBase": "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/dian-launcher-distro/"
+}
