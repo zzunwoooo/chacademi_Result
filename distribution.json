@@ -275,6 +275,26 @@
             },
             {
                "artifact" : {
+                  "path" : "config/NoChatReports/NCR-Client.json",
+                  "size" : 567,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/dian-launcher-distro/files/config/NoChatReports/NCR-Client.json"
+               },
+               "id" : "NCR-Client.json",
+               "name" : "NCR-Client.json",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "path" : "config/NoChatReports/NCR-ServerPreferences.json",
+                  "size" : 24,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/dian-launcher-distro/files/config/NoChatReports/NCR-ServerPreferences.json"
+               },
+               "id" : "NCR-ServerPreferences.json",
+               "name" : "NCR-ServerPreferences.json",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
                   "path" : "config/iris.properties",
                   "size" : 304,
                   "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/dian-launcher-distro/files/config/iris.properties"

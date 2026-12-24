@@ -69,6 +69,8 @@ for my $m (['dian-ui', 'com.dian', 'Dian Island UI'], ['linring-opt', 'com.linri
 
 # 설정 파일: MD5 없음 = 없을 때만 깔고, 이미 있으면 유저 설정 유지
 for my $pair (['files/options.txt', 'options.txt'], ['files/servers.dat', 'servers.dat'],
+              ['files/config/NoChatReports/NCR-Client.json', 'config/NoChatReports/NCR-Client.json'],
+              ['files/config/NoChatReports/NCR-ServerPreferences.json', 'config/NoChatReports/NCR-ServerPreferences.json'],
               ['files/config/iris.properties', 'config/iris.properties'],
               ['files/shaderpacks/ComplementaryUnbound_r5.5.1.zip.txt', 'shaderpacks/ComplementaryUnbound_r5.5.1.zip.txt']) {
     my ($rel, $path) = @$pair;
