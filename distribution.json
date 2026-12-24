@@ -239,11 +239,11 @@
             },
             {
                "artifact" : {
-                  "MD5" : "025803670bcedd67b98be2e2bc27878d",
-                  "size" : 3629184,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/thieves-launcher-distro/mods/thieves-ui-0.9.0%2Bmc1.21.4.jar"
+                  "MD5" : "edcb3ce76ca5a2006bb818a26220eead",
+                  "size" : 3629160,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/thieves-launcher-distro/mods/thieves-ui-0.9.1%2Bmc1.21.4.jar"
                },
-               "id" : "com.thieves:thieves-ui:0.9.0+mc1.21.4@jar",
+               "id" : "com.thieves:thieves-ui:0.9.1+mc1.21.4@jar",
                "name" : "Thieves UI",
                "required" : {
                   "value" : true
