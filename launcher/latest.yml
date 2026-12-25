@@ -1,8 +1,8 @@
-version: 1.0.0
+version: 1.0.1
 files:
-  - url: https://github.com/zzunwoooo/chacademi_Result/releases/download/nani-hard-launcher-1.0.0/NaniHardcore-setup-1.0.0.exe
-    sha512: OmZMk50UiynYZBUVxOuJX4DlaBFklvqPZ8u7/kOPPYUfaVT7w7Q/5c8Ml3UhL+F+7kK3mBGC2rW0Oww9ns1L1g==
-    size: 99316008
-path: https://github.com/zzunwoooo/chacademi_Result/releases/download/nani-hard-launcher-1.0.0/NaniHardcore-setup-1.0.0.exe
-sha512: OmZMk50UiynYZBUVxOuJX4DlaBFklvqPZ8u7/kOPPYUfaVT7w7Q/5c8Ml3UhL+F+7kK3mBGC2rW0Oww9ns1L1g==
-releaseDate: '2026-12-25T04:19:26.223Z'
+  - url: https://github.com/zzunwoooo/chacademi_Result/releases/download/nani-hard-launcher-1.0.1/NaniHardcore-setup-1.0.1.exe
+    sha512: +bont4CjLGw27kOexCsRua9ci4CxmjPB+LUGM+NNmCSXtz5UGOZ0XLem8pEzBmGgYeSGiMtTTJqEkyFk4JDOnA==
+    size: 99283908
+path: https://github.com/zzunwoooo/chacademi_Result/releases/download/nani-hard-launcher-1.0.1/NaniHardcore-setup-1.0.1.exe
+sha512: +bont4CjLGw27kOexCsRua9ci4CxmjPB+LUGM+NNmCSXtz5UGOZ0XLem8pEzBmGgYeSGiMtTTJqEkyFk4JDOnA==
+releaseDate: '2026-12-25T08:44:47.268Z'
