@@ -10,7 +10,7 @@
             "platformOptions" : [
                {
                   "architecture" : "x64",
-                  "distribution" : "TEMURIN",
+                  "distribution" : "CORRETTO",
                   "platform" : "win32"
                }
             ],
@@ -19,7 +19,7 @@
                "recommended" : 8192
             },
             "suggestedMajor" : 21,
-            "supported" : "=>21"
+            "supported" : "21.x"
          },
          "mainServer" : true,
          "minecraftVersion" : "1.21.4",

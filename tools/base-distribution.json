@@ -23,13 +23,13 @@
       "mainServer": true,
       "autoconnect": true,
       "javaOptions": {
-        "supported": "=>21",
+        "supported": "21.x",
         "suggestedMajor": 21,
         "platformOptions": [
           {
             "platform": "win32",
             "architecture": "x64",
-            "distribution": "TEMURIN"
+            "distribution": "CORRETTO"
           }
         ],
         "ram": {
