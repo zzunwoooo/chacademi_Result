@@ -77,6 +77,16 @@ for my $fn (sort grep { /^thieves-ui-.*\.jar$/ } readdir($dh)) {
 }
 closedir($dh);
 
+# 꾸한성 도둑들 영상 묶음 (게임 안에서 트는 룰 영상의 그림·소리). mods/ 에 thieves-video-*.jar 가 있을 때만
+opendir($dh, "$ROOT/mods") or die $!;
+for my $fn (sort grep { /^thieves-video-.*\.jar$/ } readdir($dh)) {
+    (my $ver = $fn) =~ s/^thieves-video-//; $ver =~ s/\.jar$//;
+    my $a = artifact("mods/$fn", 1);
+    push @mods, { id => "com.thieves:thieves-video:$ver\@jar", name => "Thieves Video", type => "FabricMod",
+                  required => { value => JSON::PP::true }, artifact => $a };
+}
+closedir($dh);
+
 # 말할 때 머리 커지기 (Talking Heads, 플라스모 보이스 애드온). mods/ 에 talking-heads-*.jar 가 있을 때만
 opendir($dh, "$ROOT/mods") or die $!;
 for my $fn (sort grep { /^talking-heads-.*\.jar$/ } readdir($dh)) {

@@ -239,12 +239,25 @@
             },
             {
                "artifact" : {
-                  "MD5" : "3fa12d848de6aa9304549cc7734cdf75",
-                  "size" : 3635306,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/thieves-launcher-distro/mods/thieves-ui-0.9.2%2Bmc1.21.4.jar"
+                  "MD5" : "49381b3906906b848d28b21f2a56e128",
+                  "size" : 3641705,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/thieves-launcher-distro/mods/thieves-ui-0.9.3%2Bmc1.21.4.jar"
                },
-               "id" : "com.thieves:thieves-ui:0.9.2+mc1.21.4@jar",
+               "id" : "com.thieves:thieves-ui:0.9.3+mc1.21.4@jar",
                "name" : "Thieves UI",
+               "required" : {
+                  "value" : true
+               },
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "20702f76179f62fbf10abb9debcc8e30",
+                  "size" : 45559866,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/thieves-launcher-distro/mods/thieves-video-1.0.0.jar"
+               },
+               "id" : "com.thieves:thieves-video:1.0.0@jar",
+               "name" : "Thieves Video",
                "required" : {
                   "value" : true
                },
