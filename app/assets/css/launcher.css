@@ -4017,3 +4017,8 @@ input:checked + .toggleSwitchSlider:before {
 .loginOptionsMainContent {
     margin-top: 110px;
 }
+
+/* 나니 하드코어: 배경 그림의 제목과 드래곤 사이 빈 하늘에 로고를 둔다 (배경은 화면을 꽉 채워 같이 늘어남) */
+#landingContainer > #upper > #left { position: static; }
+#image_seal_container { position: fixed; left: calc(31.4vw - 34px); top: calc(12vh - 34px); width: 68px; height: 68px; margin-top: 0; z-index: 20; }
+#image_seal { width: 68px; height: 68px; border: none; border-radius: 0; }
