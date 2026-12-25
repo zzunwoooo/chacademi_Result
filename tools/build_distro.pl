@@ -64,6 +64,15 @@ for my $fn (sort grep { /^snowox-ui-.*\.jar$/ } readdir($dh)) {
 }
 closedir($dh);
 
+# 모델 최적화 모드 (가만히 있는 소품 모델을 한 번에 묶어 그림)
+opendir($dh, "$ROOT/mods") or die $!;
+for my $fn (sort grep { /^linring-opt-.*\.jar$/ } readdir($dh)) {
+    (my $ver = $fn) =~ s/^linring-opt-//; $ver =~ s/\.jar$//;
+    push @mods, { id => "com.snowox:linring-opt:$ver\@jar", name => "Model Optimizer", type => "FabricMod",
+                  required => { value => JSON::PP::true }, artifact => artifact("mods/$fn", 1) };
+}
+closedir($dh);
+
 # 설정 파일: MD5 없음 = 없을 때만 깔고, 이미 있으면 유저 설정 유지
 for my $pair (['files/options.txt', 'options.txt'], ['files/servers.dat', 'servers.dat'],
               ['files/config/iris.properties', 'config/iris.properties'],

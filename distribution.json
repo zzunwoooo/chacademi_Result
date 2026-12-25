@@ -241,12 +241,25 @@
             },
             {
                "artifact" : {
-                  "MD5" : "8cb434031aeff03db7cbfa813abd5f2f",
-                  "size" : 5681526,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/snowox-launcher-distro/mods/snowox-ui-0.1.2.jar"
+                  "MD5" : "5dbbf599d96ea557be16fefa10755ffe",
+                  "size" : 5683985,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/snowox-launcher-distro/mods/snowox-ui-0.1.3.jar"
                },
-               "id" : "com.snowox:snowox-ui:0.1.2@jar",
+               "id" : "com.snowox:snowox-ui:0.1.3@jar",
                "name" : "SnowOX UI",
+               "required" : {
+                  "value" : true
+               },
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "646e75bd275c5dec9d8000da89dd8757",
+                  "size" : 28752,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/snowox-launcher-distro/mods/linring-opt-0.3.0.jar"
+               },
+               "id" : "com.snowox:linring-opt:0.3.0@jar",
+               "name" : "Model Optimizer",
                "required" : {
                   "value" : true
                },
