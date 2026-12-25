@@ -239,11 +239,11 @@
             },
             {
                "artifact" : {
-                  "MD5" : "ff7ddd47df3a5bfb3f9ea9ddf3137aa0",
-                  "size" : 80687,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/naniraft-launcher-distro/mods/naniraft-ui-0.4.0%2Bmc1.21.4.jar"
+                  "MD5" : "c8ee1e85d63f4d58d71f4edb0deba118",
+                  "size" : 98575,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/naniraft-launcher-distro/mods/naniraft-ui-0.5.0%2Bmc1.21.4.jar"
                },
-               "id" : "kr.chacademi.naniraft:naniraft-ui:0.4.0+mc1.21.4@jar",
+               "id" : "kr.chacademi.naniraft:naniraft-ui:0.5.0+mc1.21.4@jar",
                "name" : "Nani Raft UI",
                "required" : {
                   "value" : true
