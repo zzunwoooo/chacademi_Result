@@ -29,7 +29,9 @@
           {
             "platform": "win32",
             "architecture": "x64",
-            "distribution": "CORRETTO"
+            "distribution": "CORRETTO",
+            "supported": "21.x",
+            "suggestedMajor": 21
           }
         ],
         "ram": {
