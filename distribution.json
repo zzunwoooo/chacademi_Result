@@ -304,24 +304,24 @@
             },
             {
                "artifact" : {
-                  "MD5" : "37f31d39b79bc93b693ddb0c1f3ec307",
-                  "SHA256" : "09454f863538d5189958753335942a4a018f982e1fe6a60520fe9b609c6ece7f",
-                  "size" : 99728093,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/mods/linring-ui-0.73.0%2Bmc1.21.11.jar"
+                  "MD5" : "c814b75e5c4fb4b731c7a10a558f3620",
+                  "SHA256" : "3f242205ef5719aa5dc66111ad7d13309860e0bb4a21cf6ffa11eb7a6fc96485",
+                  "size" : 99790431,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/mods/linring-ui-0.73.1%2Bmc1.21.11.jar"
                },
                "id" : "kr.chacademi.build:linring-ui:0.46.12@jar",
-               "name" : "mods/linring-ui-0.73.0%2Bmc1.21.11.jar",
+               "name" : "mods/linring-ui-0.73.1%2Bmc1.21.11.jar",
                "type" : "FabricMod"
             },
             {
                "artifact" : {
-                  "MD5" : "4e7ed739c41c103f6d41ce84419dbfd5",
-                  "SHA256" : "73cc04f0ee9fd14ea87310092eeaf9b175133700ecf87316e236526b1b01ac6b",
-                  "size" : 4693182,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/mods/portable-vfx-client-4.0.0-lr4%2Bmc1.21.11.jar"
+                  "MD5" : "69d604294cdd188ea40c235518011d54",
+                  "SHA256" : "4382dd9451e04e14886afd608cbdcae3040be7beef9ab78aba4e5ca690397821",
+                  "size" : 6269644,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/mods/portable-vfx-client-4.0.0-lr5%2Bmc1.21.11.jar"
                },
                "id" : "kr.chacademi.build:portable-vfx-client:4.0.0@jar",
-               "name" : "mods/portable-vfx-client-4.0.0-lr4%2Bmc1.21.11.jar",
+               "name" : "mods/portable-vfx-client-4.0.0-lr5%2Bmc1.21.11.jar",
                "type" : "FabricMod"
             },
             {
