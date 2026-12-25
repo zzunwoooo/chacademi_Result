@@ -43,7 +43,9 @@ for my $m (["dev.portablevfx:portable-vfx-client","PortableVFX","portable-vfx-cl
 for my $f (sort map { bsd_glob("$ROOT/files/config/portablevfx/effects/$_") } "*/vfx.json","*/textures/*") {
     (my $r=$f) =~ s/^\Q$ROOT\E\/files\///; push @mods, { id=>$r, name=>basename($r), type=>"File", artifact=>{ %{own("files/$r")}, path=>$r } };
 }
-for my $f ("options.txt","servers.dat") { push @mods, { id=>$f, name=>$f, type=>"File", artifact=>{ size=>(-s "$ROOT/files/$f")+0, url=>$c->{rawBase}."files/$f", path=>$f } } } # MD5 없음 = 없을 때만 깔림
+# 쉐이더 (26.3 확인한 판). 처음엔 꺼 둠, K 로 켬
+{ my $n='ComplementaryUnbound_r5.10.1.zip'; push @mods, { id=>$n, name=>$n, type=>"File", artifact=>{ %{art("cache/$n",$R.'R6NEzAwj/versions/6R8q1g3h/'.$n)}, path=>"shaderpacks/$n" } }; }
+for my $f ("options.txt","servers.dat","config/iris.properties") { push @mods, { id=>$f, name=>$f, type=>"File", artifact=>{ size=>(-s "$ROOT/files/$f")+0, url=>$c->{rawBase}."files/$f", path=>$f } } } # MD5 없음 = 없을 때만 깔림
 my $d = { version=>'1.0.0', servers=>[{ id=>$c->{serverId}, name=>$c->{name}, description=>$c->{description}, address=>$c->{address},
     icon=>$c->{rawBase}.'server-icon.png', version=>'1.0.0', minecraftVersion=>'26.3', mainServer=>JSON::PP::true, autoconnect=>JSON::PP::true,
     javaOptions=>{ supported=>'>=25.x', suggestedMajor=>25, ram=>{recommended=>6144,minimum=>4096}, platformOptions=>[{platform=>'win32',architecture=>'x64',distribution=>'CORRETTO',supported=>'>=25.x',suggestedMajor=>25}] },

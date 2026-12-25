@@ -2445,6 +2445,17 @@
             },
             {
                "artifact" : {
+                  "MD5" : "304deb5d517e994e5d8745a641b8e850",
+                  "path" : "shaderpacks/ComplementaryUnbound_r5.10.1.zip",
+                  "size" : 567670,
+                  "url" : "https://cdn.modrinth.com/data/R6NEzAwj/versions/6R8q1g3h/ComplementaryUnbound_r5.10.1.zip"
+               },
+               "id" : "ComplementaryUnbound_r5.10.1.zip",
+               "name" : "ComplementaryUnbound_r5.10.1.zip",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
                   "path" : "options.txt",
                   "size" : 138,
                   "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/options.txt"
@@ -2461,6 +2472,16 @@
                },
                "id" : "servers.dat",
                "name" : "servers.dat",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "path" : "config/iris.properties",
+                  "size" : 305,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/iris.properties"
+               },
+               "id" : "config/iris.properties",
+               "name" : "config/iris.properties",
                "type" : "File"
             }
          ],
