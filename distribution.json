@@ -188,8 +188,8 @@
             },
             {
                "artifact" : {
-                  "MD5" : "b87b9f3e7a334cd9521296399944939e",
-                  "size" : 14406280,
+                  "MD5" : "8277df84a6472421db253f1fe8ec7277",
+                  "size" : 17913914,
                   "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/mods/nanihard-0.1.0.jar"
                },
                "id" : "com.nani:nanihard:0.1.0@jar",
