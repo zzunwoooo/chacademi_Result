@@ -1,8 +1,8 @@
-version: 1.0.0
+version: 1.0.1
 files:
-  - url: https://github.com/zzunwoooo/chacademi_Result/releases/download/snowox-launcher-1.0.0/SnowOX-setup-1.0.0.exe
-    sha512: 1caNn0BL1ZOMXNxaoAfqRJkJUnJT7D43zREoaWuEjP8iuh2nFhDdk4WlhS00wEJl65AciQb4XTBxecDxK3SF/w==
-    size: 99370467
-path: https://github.com/zzunwoooo/chacademi_Result/releases/download/snowox-launcher-1.0.0/SnowOX-setup-1.0.0.exe
-sha512: 1caNn0BL1ZOMXNxaoAfqRJkJUnJT7D43zREoaWuEjP8iuh2nFhDdk4WlhS00wEJl65AciQb4XTBxecDxK3SF/w==
-releaseDate: '2026-12-24T17:16:22.924Z'
+  - url: https://github.com/zzunwoooo/chacademi_Result/releases/download/snowox-launcher-1.0.1/SnowOX-setup-1.0.1.exe
+    sha512: dJjdOWiXbL+jpENjmEl+OKiCkGn+DgWYX5ZJFoTO5RQOyYlihs0EXxl0oE8XuKkbeO31vxV7VNR3XPqHZ4BtMA==
+    size: 99100832
+path: https://github.com/zzunwoooo/chacademi_Result/releases/download/snowox-launcher-1.0.1/SnowOX-setup-1.0.1.exe
+sha512: dJjdOWiXbL+jpENjmEl+OKiCkGn+DgWYX5ZJFoTO5RQOyYlihs0EXxl0oE8XuKkbeO31vxV7VNR3XPqHZ4BtMA==
+releaseDate: '2026-12-25T05:19:44.326Z'
