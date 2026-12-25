@@ -241,11 +241,11 @@
             },
             {
                "artifact" : {
-                  "MD5" : "01303ce4cd57067c73d57c1f630aa690",
-                  "size" : 5694144,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/snowox-launcher-distro/mods/snowox-ui-0.1.5.jar"
+                  "MD5" : "c3e87c2e02dc1a5dc593e223336b8df7",
+                  "size" : 5695470,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/snowox-launcher-distro/mods/snowox-ui-0.1.6.jar"
                },
-               "id" : "com.snowox:snowox-ui:0.1.5@jar",
+               "id" : "com.snowox:snowox-ui:0.1.6@jar",
                "name" : "SnowOX UI",
                "required" : {
                   "value" : true
