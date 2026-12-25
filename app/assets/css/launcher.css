@@ -4017,3 +4017,8 @@ input:checked + .toggleSwitchSlider:before {
 .loginOptionsMainContent {
     margin-top: 110px;
 }
+
+/* 12/25 배경 로고를 가리지 않게 첫 화면·로그인 단추를 로고 아래로 */
+#welcomeContent { transform: translateY(22vh); }
+#loginOptionsContent { transform: translateY(26vh); }
+#welcomeContainer, #loginOptionsContainer { background: linear-gradient(rgba(0,0,0,.08) 60%, rgba(0,0,0,.72) 90%); }
