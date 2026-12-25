@@ -2,7 +2,7 @@
 # 나니 하드코어 런처용 distribution.json 만들기.
 # 사용: perl tools/build_distro.pl   (C:\dnh 의 새 모드·연출을 가져온 뒤 크기와 MD5 를 잰다. cache 는 올리지 않음)
 use strict; use warnings; no utf8;
-use JSON::PP; use Digest::MD5; use File::Basename; use Cwd 'abs_path'; use File::Glob 'bsd_glob'; use File::Copy; use File::Path qw(make_path remove_tree);
+use Encode (); use JSON::PP; use Digest::MD5; use File::Basename; use Cwd 'abs_path'; use File::Glob 'bsd_glob'; use File::Copy; use File::Path qw(make_path remove_tree);
 my $ROOT = dirname(dirname(abs_path($0)));
 my $SRC = $ENV{NANI_SRC} || "/c/dnh";
 if (-d $SRC) {
@@ -33,10 +33,10 @@ for my $m (['org.modrinth:fabric-api:0.169.0@jar','Fabric API','cache/fabric-api
     push @mods, { id=>$m->[0], name=>$m->[1], type=>'FabricMod', required=>{value=>JSON::PP::true}, artifact=>art($m->[2],$m->[3]) };
 }
 # 전용 모드 (mods/ 에서 가장 새 판 하나씩)
-for my $m (["dev.portablevfx:portable-vfx-client","PortableVFX","portable-vfx-client-"],["com.nani:nanihard","나니 하드코어 화면","nanihard-"]) {
+for my $m (["dev.portablevfx:portable-vfx-client","PortableVFX","portable-vfx-client-"],["dev.argo:donation-fabric","후원 연결","donation-fabric-"],["com.nani:nanihard","나니 하드코어 화면","nanihard-"]) {
     my @f = sort { -M $a <=> -M $b } bsd_glob("$ROOT/mods/$m->[2]*.jar"); if (!@f) { warn "!! $m->[2]*.jar 이 없습니다\n"; next }
     my $n = basename($f[0]); my ($v) = $n =~ /^\Q$m->[2]\E(.+)\.jar$/;
-    push @mods, { id=>"$m->[0]:$v\@jar", name=>$m->[1], type=>"FabricMod", required=>{value=>JSON::PP::true}, artifact=>own("mods/$n") };
+    push @mods, { id=>"$m->[0]:$v\@jar", name=>Encode::decode_utf8($m->[1]), type=>"FabricMod", required=>{value=>JSON::PP::true}, artifact=>own("mods/$n") };
 }
 # 연출 묶음 (MD5 있음 = 바뀌면 다시 받음)
 for my $f (sort map { bsd_glob("$ROOT/files/config/portablevfx/effects/$_") } "*/vfx.json","*/textures/*") {
