@@ -149,6 +149,19 @@
             },
             {
                "artifact" : {
+                  "MD5" : "a3beb182f06c13101a0970df7150c15b",
+                  "size" : 1829590,
+                  "url" : "https://cdn.modrinth.com/data/F79X5y1E/versions/T1AOWibr/mobends-2.0.0-alpha.4%2B26.3-fabric.jar"
+               },
+               "id" : "org.modrinth:mobends:2.0.0-alpha.4@jar",
+               "name" : "Mo' Bends",
+               "required" : {
+                  "value" : true
+               },
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
                   "MD5" : "fc4be074e61484d26ef8b0a746c2a93a",
                   "size" : 448729,
                   "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/mods/portable-vfx-client-4.0.0-full-26.3.jar"
@@ -175,8 +188,8 @@
             },
             {
                "artifact" : {
-                  "MD5" : "ee8f6154d955f6e154c472a76f893008",
-                  "size" : 14091468,
+                  "MD5" : "c976107eb78bd53ad618bc001063f85d",
+                  "size" : 14102055,
                   "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/mods/nanihard-0.1.0.jar"
                },
                "id" : "com.nani:nanihard:0.1.0@jar",

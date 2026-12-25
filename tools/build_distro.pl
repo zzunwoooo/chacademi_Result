@@ -29,7 +29,8 @@ my @mods = ({ id=>'net.fabricmc:fabric-loader:0.20.1', name=>'Fabric (fabric-loa
 my $R='https://cdn.modrinth.com/data/';
 for my $m (['org.modrinth:fabric-api:0.169.0@jar','Fabric API','cache/fabric-api-0.169.0-26.3.jar',$R.'P7dR8mSH/versions/nhe4QKNC/fabric-api-0.169.0%2B26.3.jar'],
            ['org.modrinth:sodium:0.9.4@jar','Sodium','cache/sodium-fabric-0.9.4-mc26.3.jar',$R.'AANobbMI/versions/WpLMZKBh/sodium-fabric-0.9.4%2Bmc26.3.jar'],
-           ['org.modrinth:iris:1.12.3@jar','Iris','cache/iris-fabric-1.12.3-mc26.3.jar',$R.'YL57xq9U/versions/fvZhQOqk/iris-fabric-1.12.3%2Bmc26.3.jar']) {
+           ['org.modrinth:iris:1.12.3@jar','Iris','cache/iris-fabric-1.12.3-mc26.3.jar',$R.'YL57xq9U/versions/fvZhQOqk/iris-fabric-1.12.3%2Bmc26.3.jar'],
+           ['org.modrinth:mobends:2.0.0-alpha.4@jar','Mo\' Bends','cache/mobends-2.0.0-alpha.4-26.3-fabric.jar',$R.'F79X5y1E/versions/T1AOWibr/mobends-2.0.0-alpha.4%2B26.3-fabric.jar']) {
     push @mods, { id=>$m->[0], name=>$m->[1], type=>'FabricMod', required=>{value=>JSON::PP::true}, artifact=>art($m->[2],$m->[3]) };
 }
 # 전용 모드 (mods/ 에서 가장 새 판 하나씩)
