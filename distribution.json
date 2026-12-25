@@ -10,7 +10,7 @@
             "platformOptions" : [
                {
                   "architecture" : "x64",
-                  "distribution" : "TEMURIN",
+                  "distribution" : "CORRETTO",
                   "platform" : "win32",
                   "suggestedMajor" : 25,
                   "supported" : ">=25.x"
