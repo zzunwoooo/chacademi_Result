@@ -47,7 +47,7 @@ body, button {
 }
 
 /*body {
-    background: url('./../images/backgrounds/0.jpg') no-repeat center center fixed;
+    background: url('./../images/backgrounds/0.webp') no-repeat center center fixed;
     background-size: cover;
 }*/
 
@@ -867,7 +867,7 @@ body, button {
     z-index: 9000;
     position: absolute;
     filter: blur(8px) contrast(0.9) brightness(1.0);
-    background: url('./../images/backgrounds/0.jpg') no-repeat center center fixed;
+    background: url('./../images/backgrounds/0.webp') no-repeat center center fixed;
     transform: scale(1.2);
     background-size: cover;
 }
