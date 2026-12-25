@@ -4,4 +4,4 @@ onboardAccessibility:false
 skipMultiplayerWarning:true
 joinedFirstServer:true
 tutorialStep:none
-renderDistance:32
+renderDistance:12

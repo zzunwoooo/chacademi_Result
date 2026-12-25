@@ -1,4 +1,3 @@
-# 말왕 제3회 건축 콘테스트 런처 배포 정보
-- 모드·주소 바꾸기: `tools/server.json`, `tools/build_distro.pl` 수정 → `perl tools/build_distro.pl` → 커밋/푸시 (런처 다시 빌드 안 해도 됨)
-- 모드를 바꾸면 서버에서 `/런처검사 기준` 을 다시 해야 한다.
-- 런처 소스: `claude/malwang-launcher`
+# 나니 하드코어 런처 배포 정보
+- 다시 만들기: `perl tools/build_distro.pl` (C:\dnh 의 새 모드·연출을 가져와 distribution.json 을 새로 씀) → 커밋/푸시
+- 주소·이름: `tools/server.json` · 런처 소스: `claude/nani-hard-launcher`

@@ -1,11 +1,11 @@
 {
    "servers" : [
       {
-         "address" : "211.53.196.231:25880",
+         "address" : "211.53.196.231:25920",
          "autoconnect" : true,
-         "description" : "말왕 제3회 건축 콘테스트 (Minecraft 26.3)",
-         "icon" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/malwang-launcher-distro/server-icon.png",
-         "id" : "malwang-build-26.3",
+         "description" : "나니 하드코어 (Minecraft 26.3)",
+         "icon" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/server-icon.png",
+         "id" : "nani-hardcore-26.3",
          "javaOptions" : {
             "platformOptions" : [
                {
@@ -39,7 +39,7 @@
                      "artifact" : {
                         "MD5" : "578827ebb18a06369174cf774f80cf28",
                         "size" : 2838,
-                        "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/malwang-launcher-distro/fabric/fabric-loader-0.20.1-26.3.json"
+                        "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/fabric/fabric-loader-0.20.1-26.3.json"
                      },
                      "id" : "fabric-loader-0.20.1-26.3",
                      "name" : "Fabric (version.json)",
@@ -123,19 +123,6 @@
             },
             {
                "artifact" : {
-                  "MD5" : "d4e14b0c184483e6825be7667ff8ce5e",
-                  "size" : 46092397,
-                  "url" : "https://cdn.modrinth.com/data/N6n5dqoA/versions/B3UTri0l/Axiom-6.2.1-for-MC26.3.jar"
-               },
-               "id" : "org.modrinth:axiom:6.2.1@jar",
-               "name" : "Axiom",
-               "required" : {
-                  "value" : true
-               },
-               "type" : "FabricMod"
-            },
-            {
-               "artifact" : {
                   "MD5" : "78f9fe3ce3ab0b5a27631b76cc8f4712",
                   "size" : 1918734,
                   "url" : "https://cdn.modrinth.com/data/AANobbMI/versions/WpLMZKBh/sodium-fabric-0.9.4%2Bmc26.3.jar"
@@ -162,12 +149,12 @@
             },
             {
                "artifact" : {
-                  "MD5" : "f13def9eeac958aba5ae762283e9defd",
-                  "size" : 867268,
-                  "url" : "https://cdn.modrinth.com/data/M08ruV16/versions/J7YnfCss/bobby-5.2.16%2Bmc26.3.jar"
+                  "MD5" : "fc4be074e61484d26ef8b0a746c2a93a",
+                  "size" : 448729,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/mods/portable-vfx-client-4.0.0-full-26.3.jar"
                },
-               "id" : "org.modrinth:bobby:5.2.16@jar",
-               "name" : "Bobby",
+               "id" : "dev.portablevfx:portable-vfx-client:4.0.0-full-26.3@jar",
+               "name" : "PortableVFX",
                "required" : {
                   "value" : true
                },
@@ -175,62 +162,1384 @@
             },
             {
                "artifact" : {
-                  "MD5" : "0a699de3d7d3314b1d7362c6224a8bc0",
-                  "size" : 8344584,
-                  "url" : "https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar"
+                  "MD5" : "afe0c6e8d5a6d793dadbd48d230152f2",
+                  "path" : "config/portablevfx/effects/nani_fire/textures/T_Crack.png",
+                  "size" : 24219,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_fire/textures/T_Crack.png"
                },
-               "id" : "org.modrinth:fabric-language-kotlin:1.14.4@jar",
-               "name" : "Fabric Language Kotlin",
-               "required" : {
-                  "value" : true
-               },
-               "type" : "FabricMod"
+               "id" : "config/portablevfx/effects/nani_fire/textures/T_Crack.png",
+               "name" : "T_Crack.png",
+               "type" : "File"
             },
             {
                "artifact" : {
-                  "MD5" : "2c5d1f0fab3733d144edde3790b741ea",
-                  "size" : 58005,
-                  "url" : "https://cdn.modrinth.com/data/KtwO5TWA/versions/xahR8GQO/no-fog-perfected-26.3-fabric-1.1.1.jar"
+                  "MD5" : "0c8c97de0649a9917d2ed6c261e5dcca",
+                  "path" : "config/portablevfx/effects/nani_fire/textures/T_Dot.png",
+                  "size" : 1898,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_fire/textures/T_Dot.png"
                },
-               "id" : "org.modrinth:no-fog-perfected:1.1.1@jar",
-               "name" : "No Fog Perfected",
-               "required" : {
-                  "def" : true,
-                  "value" : false
-               },
-               "type" : "FabricMod"
+               "id" : "config/portablevfx/effects/nani_fire/textures/T_Dot.png",
+               "name" : "T_Dot.png",
+               "type" : "File"
             },
             {
                "artifact" : {
-                  "MD5" : "6ced2eda80d7f023247ba4104544ef85",
-                  "size" : 15762969,
-                  "url" : "https://cdn.modrinth.com/data/Nv2fQJo5/versions/7c5mnPyr/replaymod-26.3-2.6.28.jar"
+                  "MD5" : "563d5c8d64ab3fa65e32c38ba54cb324",
+                  "path" : "config/portablevfx/effects/nani_fire/textures/T_Edge2.png",
+                  "size" : 469,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_fire/textures/T_Edge2.png"
                },
-               "id" : "org.modrinth:replaymod:2.6.28@jar",
-               "name" : "Replay Mod",
-               "required" : {
-                  "value" : true
-               },
-               "type" : "FabricMod"
+               "id" : "config/portablevfx/effects/nani_fire/textures/T_Edge2.png",
+               "name" : "T_Edge2.png",
+               "type" : "File"
             },
             {
                "artifact" : {
-                  "MD5" : "cca095908222ff30cc003594937d7312",
-                  "size" : 37610,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/malwang-launcher-distro/mods/build-mini-0.4.2.jar"
+                  "MD5" : "aa1e03275487e5c7a7c6824167de2e37",
+                  "path" : "config/portablevfx/effects/nani_fire/textures/T_Flame_Sheet.png",
+                  "size" : 100599,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_fire/textures/T_Flame_Sheet.png"
                },
-               "id" : "com.geoncon:build-mini:0.4.2@jar",
-               "name" : "건축 콘테스트",
-               "required" : {
-                  "value" : true
+               "id" : "config/portablevfx/effects/nani_fire/textures/T_Flame_Sheet.png",
+               "name" : "T_Flame_Sheet.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "805f7f532f40a534294371c7a68e27c6",
+                  "path" : "config/portablevfx/effects/nani_fire/textures/T_Glow.png",
+                  "size" : 6486,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_fire/textures/T_Glow.png"
                },
-               "type" : "FabricMod"
+               "id" : "config/portablevfx/effects/nani_fire/textures/T_Glow.png",
+               "name" : "T_Glow.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "f4e9668d261c910c83a077e814c50728",
+                  "path" : "config/portablevfx/effects/nani_fire/textures/T_Line.png",
+                  "size" : 186,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_fire/textures/T_Line.png"
+               },
+               "id" : "config/portablevfx/effects/nani_fire/textures/T_Line.png",
+               "name" : "T_Line.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "140471484d5695cd1f86ad7572585f0d",
+                  "path" : "config/portablevfx/effects/nani_fire/textures/T_Rock.png",
+                  "size" : 3527,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_fire/textures/T_Rock.png"
+               },
+               "id" : "config/portablevfx/effects/nani_fire/textures/T_Rock.png",
+               "name" : "T_Rock.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "4a40c82cf157405ca586f9b20d0cc42c",
+                  "path" : "config/portablevfx/effects/nani_fire/textures/T_S_flame.png",
+                  "size" : 18108,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_fire/textures/T_S_flame.png"
+               },
+               "id" : "config/portablevfx/effects/nani_fire/textures/T_S_flame.png",
+               "name" : "T_S_flame.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "e31d39dbc357217a5da81688ead4b193",
+                  "path" : "config/portablevfx/effects/nani_fire/textures/T_S_meteor.png",
+                  "size" : 10971,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_fire/textures/T_S_meteor.png"
+               },
+               "id" : "config/portablevfx/effects/nani_fire/textures/T_S_meteor.png",
+               "name" : "T_S_meteor.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "1b76ef05ef3b0722a9f8642afe7eccf7",
+                  "path" : "config/portablevfx/effects/nani_fire/textures/T_S_rage.png",
+                  "size" : 28525,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_fire/textures/T_S_rage.png"
+               },
+               "id" : "config/portablevfx/effects/nani_fire/textures/T_S_rage.png",
+               "name" : "T_S_rage.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "c1a943f63bf50b3fe8a3054b5e08a75a",
+                  "path" : "config/portablevfx/effects/nani_fire/textures/T_Smoke_Sheet.png",
+                  "size" : 149523,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_fire/textures/T_Smoke_Sheet.png"
+               },
+               "id" : "config/portablevfx/effects/nani_fire/textures/T_Smoke_Sheet.png",
+               "name" : "T_Smoke_Sheet.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "6fd986cd6f3499d9d49208bd7b32839f",
+                  "path" : "config/portablevfx/effects/nani_fire/textures/T_Star.png",
+                  "size" : 2732,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_fire/textures/T_Star.png"
+               },
+               "id" : "config/portablevfx/effects/nani_fire/textures/T_Star.png",
+               "name" : "T_Star.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "ed48f695caad6332bd07ecaad29fffe9",
+                  "path" : "config/portablevfx/effects/nani_fire/textures/T_Streak.png",
+                  "size" : 1541,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_fire/textures/T_Streak.png"
+               },
+               "id" : "config/portablevfx/effects/nani_fire/textures/T_Streak.png",
+               "name" : "T_Streak.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "56c111548352b9c44bdb83b452df3de1",
+                  "path" : "config/portablevfx/effects/nani_fire/textures/T_X_boom_fire.png",
+                  "size" : 141165,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_fire/textures/T_X_boom_fire.png"
+               },
+               "id" : "config/portablevfx/effects/nani_fire/textures/T_X_boom_fire.png",
+               "name" : "T_X_boom_fire.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "c52b429ed4cf9a76cb2727055bbbe24a",
+                  "path" : "config/portablevfx/effects/nani_fire/textures/T_X_impact.png",
+                  "size" : 10865,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_fire/textures/T_X_impact.png"
+               },
+               "id" : "config/portablevfx/effects/nani_fire/textures/T_X_impact.png",
+               "name" : "T_X_impact.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "82b825a9c8c62292d9d17706a45447aa",
+                  "path" : "config/portablevfx/effects/nani_fire/textures/T_X_pillar.png",
+                  "size" : 66900,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_fire/textures/T_X_pillar.png"
+               },
+               "id" : "config/portablevfx/effects/nani_fire/textures/T_X_pillar.png",
+               "name" : "T_X_pillar.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "bbe6b0e7398258e39bdea1adbc18e81b",
+                  "path" : "config/portablevfx/effects/nani_fire/textures/T_X_ring.png",
+                  "size" : 125964,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_fire/textures/T_X_ring.png"
+               },
+               "id" : "config/portablevfx/effects/nani_fire/textures/T_X_ring.png",
+               "name" : "T_X_ring.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "6627a95cab80c3c18204f229b2ffc876",
+                  "path" : "config/portablevfx/effects/nani_fire/textures/T_X_slash_fire.png",
+                  "size" : 270968,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_fire/textures/T_X_slash_fire.png"
+               },
+               "id" : "config/portablevfx/effects/nani_fire/textures/T_X_slash_fire.png",
+               "name" : "T_X_slash_fire.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "7f4cceb50d3cc045b7458119da284251",
+                  "path" : "config/portablevfx/effects/nani_fire/textures/T_X_slash_wind.png",
+                  "size" : 44366,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_fire/textures/T_X_slash_wind.png"
+               },
+               "id" : "config/portablevfx/effects/nani_fire/textures/T_X_slash_wind.png",
+               "name" : "T_X_slash_wind.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "ec65ed5d5a607420198e1563a2ccef56",
+                  "path" : "config/portablevfx/effects/nani_fire/vfx.json",
+                  "size" : 324169,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_fire/vfx.json"
+               },
+               "id" : "config/portablevfx/effects/nani_fire/vfx.json",
+               "name" : "vfx.json",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "0c8c97de0649a9917d2ed6c261e5dcca",
+                  "path" : "config/portablevfx/effects/nani_guard/textures/T_Dot.png",
+                  "size" : 1898,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_guard/textures/T_Dot.png"
+               },
+               "id" : "config/portablevfx/effects/nani_guard/textures/T_Dot.png",
+               "name" : "T_Dot.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "563d5c8d64ab3fa65e32c38ba54cb324",
+                  "path" : "config/portablevfx/effects/nani_guard/textures/T_Edge2.png",
+                  "size" : 469,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_guard/textures/T_Edge2.png"
+               },
+               "id" : "config/portablevfx/effects/nani_guard/textures/T_Edge2.png",
+               "name" : "T_Edge2.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "aa1e03275487e5c7a7c6824167de2e37",
+                  "path" : "config/portablevfx/effects/nani_guard/textures/T_Flame_Sheet.png",
+                  "size" : 100599,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_guard/textures/T_Flame_Sheet.png"
+               },
+               "id" : "config/portablevfx/effects/nani_guard/textures/T_Flame_Sheet.png",
+               "name" : "T_Flame_Sheet.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "805f7f532f40a534294371c7a68e27c6",
+                  "path" : "config/portablevfx/effects/nani_guard/textures/T_Glow.png",
+                  "size" : 6486,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_guard/textures/T_Glow.png"
+               },
+               "id" : "config/portablevfx/effects/nani_guard/textures/T_Glow.png",
+               "name" : "T_Glow.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "f4e9668d261c910c83a077e814c50728",
+                  "path" : "config/portablevfx/effects/nani_guard/textures/T_Line.png",
+                  "size" : 186,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_guard/textures/T_Line.png"
+               },
+               "id" : "config/portablevfx/effects/nani_guard/textures/T_Line.png",
+               "name" : "T_Line.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "b1b8b6a72f0afd9da347e7d0983a80b9",
+                  "path" : "config/portablevfx/effects/nani_guard/textures/T_Orb.png",
+                  "size" : 28663,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_guard/textures/T_Orb.png"
+               },
+               "id" : "config/portablevfx/effects/nani_guard/textures/T_Orb.png",
+               "name" : "T_Orb.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "c67f870cf05274ae0066249ace079a07",
+                  "path" : "config/portablevfx/effects/nani_guard/textures/T_S_counter.png",
+                  "size" : 14814,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_guard/textures/T_S_counter.png"
+               },
+               "id" : "config/portablevfx/effects/nani_guard/textures/T_S_counter.png",
+               "name" : "T_S_counter.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "8246383a01be8b7bd2c57e0adbd1cf15",
+                  "path" : "config/portablevfx/effects/nani_guard/textures/T_S_sanctum.png",
+                  "size" : 19968,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_guard/textures/T_S_sanctum.png"
+               },
+               "id" : "config/portablevfx/effects/nani_guard/textures/T_S_sanctum.png",
+               "name" : "T_S_sanctum.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "261bc7d74e6185a4976057d5e7b2773a",
+                  "path" : "config/portablevfx/effects/nani_guard/textures/T_S_shield.png",
+                  "size" : 14405,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_guard/textures/T_S_shield.png"
+               },
+               "id" : "config/portablevfx/effects/nani_guard/textures/T_S_shield.png",
+               "name" : "T_S_shield.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "6fd986cd6f3499d9d49208bd7b32839f",
+                  "path" : "config/portablevfx/effects/nani_guard/textures/T_Star.png",
+                  "size" : 2732,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_guard/textures/T_Star.png"
+               },
+               "id" : "config/portablevfx/effects/nani_guard/textures/T_Star.png",
+               "name" : "T_Star.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "ed48f695caad6332bd07ecaad29fffe9",
+                  "path" : "config/portablevfx/effects/nani_guard/textures/T_Streak.png",
+                  "size" : 1541,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_guard/textures/T_Streak.png"
+               },
+               "id" : "config/portablevfx/effects/nani_guard/textures/T_Streak.png",
+               "name" : "T_Streak.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "66514608455d00bf319a8f05ae3838d0",
+                  "path" : "config/portablevfx/effects/nani_guard/textures/T_Stroke_Sheet.png",
+                  "size" : 66571,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_guard/textures/T_Stroke_Sheet.png"
+               },
+               "id" : "config/portablevfx/effects/nani_guard/textures/T_Stroke_Sheet.png",
+               "name" : "T_Stroke_Sheet.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "75fa08793be081ff9823715a1664682b",
+                  "path" : "config/portablevfx/effects/nani_guard/textures/T_Wall2.png",
+                  "size" : 20238,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_guard/textures/T_Wall2.png"
+               },
+               "id" : "config/portablevfx/effects/nani_guard/textures/T_Wall2.png",
+               "name" : "T_Wall2.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "028c2796bf5157205528183c266c6745",
+                  "path" : "config/portablevfx/effects/nani_guard/textures/T_X_boom_void.png",
+                  "size" : 147765,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_guard/textures/T_X_boom_void.png"
+               },
+               "id" : "config/portablevfx/effects/nani_guard/textures/T_X_boom_void.png",
+               "name" : "T_X_boom_void.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "c52b429ed4cf9a76cb2727055bbbe24a",
+                  "path" : "config/portablevfx/effects/nani_guard/textures/T_X_impact.png",
+                  "size" : 10865,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_guard/textures/T_X_impact.png"
+               },
+               "id" : "config/portablevfx/effects/nani_guard/textures/T_X_impact.png",
+               "name" : "T_X_impact.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "82b825a9c8c62292d9d17706a45447aa",
+                  "path" : "config/portablevfx/effects/nani_guard/textures/T_X_pillar.png",
+                  "size" : 66900,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_guard/textures/T_X_pillar.png"
+               },
+               "id" : "config/portablevfx/effects/nani_guard/textures/T_X_pillar.png",
+               "name" : "T_X_pillar.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "bbe6b0e7398258e39bdea1adbc18e81b",
+                  "path" : "config/portablevfx/effects/nani_guard/textures/T_X_ring.png",
+                  "size" : 125964,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_guard/textures/T_X_ring.png"
+               },
+               "id" : "config/portablevfx/effects/nani_guard/textures/T_X_ring.png",
+               "name" : "T_X_ring.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "7f4cceb50d3cc045b7458119da284251",
+                  "path" : "config/portablevfx/effects/nani_guard/textures/T_X_slash_wind.png",
+                  "size" : 44366,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_guard/textures/T_X_slash_wind.png"
+               },
+               "id" : "config/portablevfx/effects/nani_guard/textures/T_X_slash_wind.png",
+               "name" : "T_X_slash_wind.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "8fbc11b4087d658be3a1b6d09426c082",
+                  "path" : "config/portablevfx/effects/nani_guard/vfx.json",
+                  "size" : 463047,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_guard/vfx.json"
+               },
+               "id" : "config/portablevfx/effects/nani_guard/vfx.json",
+               "name" : "vfx.json",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "0c8c97de0649a9917d2ed6c261e5dcca",
+                  "path" : "config/portablevfx/effects/nani_ice/textures/T_Dot.png",
+                  "size" : 1898,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_ice/textures/T_Dot.png"
+               },
+               "id" : "config/portablevfx/effects/nani_ice/textures/T_Dot.png",
+               "name" : "T_Dot.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "563d5c8d64ab3fa65e32c38ba54cb324",
+                  "path" : "config/portablevfx/effects/nani_ice/textures/T_Edge2.png",
+                  "size" : 469,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_ice/textures/T_Edge2.png"
+               },
+               "id" : "config/portablevfx/effects/nani_ice/textures/T_Edge2.png",
+               "name" : "T_Edge2.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "805f7f532f40a534294371c7a68e27c6",
+                  "path" : "config/portablevfx/effects/nani_ice/textures/T_Glow.png",
+                  "size" : 6486,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_ice/textures/T_Glow.png"
+               },
+               "id" : "config/portablevfx/effects/nani_ice/textures/T_Glow.png",
+               "name" : "T_Glow.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "f4e9668d261c910c83a077e814c50728",
+                  "path" : "config/portablevfx/effects/nani_ice/textures/T_Line.png",
+                  "size" : 186,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_ice/textures/T_Line.png"
+               },
+               "id" : "config/portablevfx/effects/nani_ice/textures/T_Line.png",
+               "name" : "T_Line.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "02b2780a40bb66ff394ccccfb57745c4",
+                  "path" : "config/portablevfx/effects/nani_ice/textures/T_S_arrow.png",
+                  "size" : 12272,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_ice/textures/T_S_arrow.png"
+               },
+               "id" : "config/portablevfx/effects/nani_ice/textures/T_S_arrow.png",
+               "name" : "T_S_arrow.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "59621426fe839cd46bf7c12765a3f420",
+                  "path" : "config/portablevfx/effects/nani_ice/textures/T_S_frost.png",
+                  "size" : 15875,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_ice/textures/T_S_frost.png"
+               },
+               "id" : "config/portablevfx/effects/nani_ice/textures/T_S_frost.png",
+               "name" : "T_S_frost.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "aec4a53e9bb682af1e275b35d4aef066",
+                  "path" : "config/portablevfx/effects/nani_ice/textures/T_S_spin.png",
+                  "size" : 15157,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_ice/textures/T_S_spin.png"
+               },
+               "id" : "config/portablevfx/effects/nani_ice/textures/T_S_spin.png",
+               "name" : "T_S_spin.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "f8900eda4239c4c2c798780cd345e694",
+                  "path" : "config/portablevfx/effects/nani_ice/textures/T_S_wind.png",
+                  "size" : 10018,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_ice/textures/T_S_wind.png"
+               },
+               "id" : "config/portablevfx/effects/nani_ice/textures/T_S_wind.png",
+               "name" : "T_S_wind.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "c1a943f63bf50b3fe8a3054b5e08a75a",
+                  "path" : "config/portablevfx/effects/nani_ice/textures/T_Smoke_Sheet.png",
+                  "size" : 149523,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_ice/textures/T_Smoke_Sheet.png"
+               },
+               "id" : "config/portablevfx/effects/nani_ice/textures/T_Smoke_Sheet.png",
+               "name" : "T_Smoke_Sheet.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "6fd986cd6f3499d9d49208bd7b32839f",
+                  "path" : "config/portablevfx/effects/nani_ice/textures/T_Star.png",
+                  "size" : 2732,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_ice/textures/T_Star.png"
+               },
+               "id" : "config/portablevfx/effects/nani_ice/textures/T_Star.png",
+               "name" : "T_Star.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "ed48f695caad6332bd07ecaad29fffe9",
+                  "path" : "config/portablevfx/effects/nani_ice/textures/T_Streak.png",
+                  "size" : 1541,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_ice/textures/T_Streak.png"
+               },
+               "id" : "config/portablevfx/effects/nani_ice/textures/T_Streak.png",
+               "name" : "T_Streak.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "ce0549646bfce9214f8b344de9e2dbb7",
+                  "path" : "config/portablevfx/effects/nani_ice/textures/T_X_boom_ice.png",
+                  "size" : 204524,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_ice/textures/T_X_boom_ice.png"
+               },
+               "id" : "config/portablevfx/effects/nani_ice/textures/T_X_boom_ice.png",
+               "name" : "T_X_boom_ice.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "c52b429ed4cf9a76cb2727055bbbe24a",
+                  "path" : "config/portablevfx/effects/nani_ice/textures/T_X_impact.png",
+                  "size" : 10865,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_ice/textures/T_X_impact.png"
+               },
+               "id" : "config/portablevfx/effects/nani_ice/textures/T_X_impact.png",
+               "name" : "T_X_impact.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "bbe6b0e7398258e39bdea1adbc18e81b",
+                  "path" : "config/portablevfx/effects/nani_ice/textures/T_X_ring.png",
+                  "size" : 125964,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_ice/textures/T_X_ring.png"
+               },
+               "id" : "config/portablevfx/effects/nani_ice/textures/T_X_ring.png",
+               "name" : "T_X_ring.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "7f4cceb50d3cc045b7458119da284251",
+                  "path" : "config/portablevfx/effects/nani_ice/textures/T_X_slash_wind.png",
+                  "size" : 44366,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_ice/textures/T_X_slash_wind.png"
+               },
+               "id" : "config/portablevfx/effects/nani_ice/textures/T_X_slash_wind.png",
+               "name" : "T_X_slash_wind.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "2ceeb34d378e6589beb96d2a7ac45d65",
+                  "path" : "config/portablevfx/effects/nani_ice/vfx.json",
+                  "size" : 499982,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_ice/vfx.json"
+               },
+               "id" : "config/portablevfx/effects/nani_ice/vfx.json",
+               "name" : "vfx.json",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "2313e9e65f12a1616d9dc60657559668",
+                  "path" : "config/portablevfx/effects/nani_life/textures/T_Bubble.png",
+                  "size" : 2877,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_life/textures/T_Bubble.png"
+               },
+               "id" : "config/portablevfx/effects/nani_life/textures/T_Bubble.png",
+               "name" : "T_Bubble.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "afe0c6e8d5a6d793dadbd48d230152f2",
+                  "path" : "config/portablevfx/effects/nani_life/textures/T_Crack.png",
+                  "size" : 24219,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_life/textures/T_Crack.png"
+               },
+               "id" : "config/portablevfx/effects/nani_life/textures/T_Crack.png",
+               "name" : "T_Crack.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "0c8c97de0649a9917d2ed6c261e5dcca",
+                  "path" : "config/portablevfx/effects/nani_life/textures/T_Dot.png",
+                  "size" : 1898,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_life/textures/T_Dot.png"
+               },
+               "id" : "config/portablevfx/effects/nani_life/textures/T_Dot.png",
+               "name" : "T_Dot.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "563d5c8d64ab3fa65e32c38ba54cb324",
+                  "path" : "config/portablevfx/effects/nani_life/textures/T_Edge2.png",
+                  "size" : 469,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_life/textures/T_Edge2.png"
+               },
+               "id" : "config/portablevfx/effects/nani_life/textures/T_Edge2.png",
+               "name" : "T_Edge2.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "aa1e03275487e5c7a7c6824167de2e37",
+                  "path" : "config/portablevfx/effects/nani_life/textures/T_Flame_Sheet.png",
+                  "size" : 100599,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_life/textures/T_Flame_Sheet.png"
+               },
+               "id" : "config/portablevfx/effects/nani_life/textures/T_Flame_Sheet.png",
+               "name" : "T_Flame_Sheet.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "805f7f532f40a534294371c7a68e27c6",
+                  "path" : "config/portablevfx/effects/nani_life/textures/T_Glow.png",
+                  "size" : 6486,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_life/textures/T_Glow.png"
+               },
+               "id" : "config/portablevfx/effects/nani_life/textures/T_Glow.png",
+               "name" : "T_Glow.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "f4e9668d261c910c83a077e814c50728",
+                  "path" : "config/portablevfx/effects/nani_life/textures/T_Line.png",
+                  "size" : 186,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_life/textures/T_Line.png"
+               },
+               "id" : "config/portablevfx/effects/nani_life/textures/T_Line.png",
+               "name" : "T_Line.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "140471484d5695cd1f86ad7572585f0d",
+                  "path" : "config/portablevfx/effects/nani_life/textures/T_Rock.png",
+                  "size" : 3527,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_life/textures/T_Rock.png"
+               },
+               "id" : "config/portablevfx/effects/nani_life/textures/T_Rock.png",
+               "name" : "T_Rock.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "6944140a52375f1a2289a21a36879e76",
+                  "path" : "config/portablevfx/effects/nani_life/textures/T_S_earth.png",
+                  "size" : 15954,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_life/textures/T_S_earth.png"
+               },
+               "id" : "config/portablevfx/effects/nani_life/textures/T_S_earth.png",
+               "name" : "T_S_earth.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "11d8723a856b6d804442a07d20a40c82",
+                  "path" : "config/portablevfx/effects/nani_life/textures/T_S_haste.png",
+                  "size" : 12577,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_life/textures/T_S_haste.png"
+               },
+               "id" : "config/portablevfx/effects/nani_life/textures/T_S_haste.png",
+               "name" : "T_S_haste.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "298b4db65d612b8ce24d91471d8690fb",
+                  "path" : "config/portablevfx/effects/nani_life/textures/T_S_heal.png",
+                  "size" : 15882,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_life/textures/T_S_heal.png"
+               },
+               "id" : "config/portablevfx/effects/nani_life/textures/T_S_heal.png",
+               "name" : "T_S_heal.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "8c438842491683694a886e6c24ed09ac",
+                  "path" : "config/portablevfx/effects/nani_life/textures/T_S_poison.png",
+                  "size" : 17373,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_life/textures/T_S_poison.png"
+               },
+               "id" : "config/portablevfx/effects/nani_life/textures/T_S_poison.png",
+               "name" : "T_S_poison.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "c1a943f63bf50b3fe8a3054b5e08a75a",
+                  "path" : "config/portablevfx/effects/nani_life/textures/T_Smoke_Sheet.png",
+                  "size" : 149523,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_life/textures/T_Smoke_Sheet.png"
+               },
+               "id" : "config/portablevfx/effects/nani_life/textures/T_Smoke_Sheet.png",
+               "name" : "T_Smoke_Sheet.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "ed48f695caad6332bd07ecaad29fffe9",
+                  "path" : "config/portablevfx/effects/nani_life/textures/T_Streak.png",
+                  "size" : 1541,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_life/textures/T_Streak.png"
+               },
+               "id" : "config/portablevfx/effects/nani_life/textures/T_Streak.png",
+               "name" : "T_Streak.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "66514608455d00bf319a8f05ae3838d0",
+                  "path" : "config/portablevfx/effects/nani_life/textures/T_Stroke_Sheet.png",
+                  "size" : 66571,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_life/textures/T_Stroke_Sheet.png"
+               },
+               "id" : "config/portablevfx/effects/nani_life/textures/T_Stroke_Sheet.png",
+               "name" : "T_Stroke_Sheet.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "c52b429ed4cf9a76cb2727055bbbe24a",
+                  "path" : "config/portablevfx/effects/nani_life/textures/T_X_impact.png",
+                  "size" : 10865,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_life/textures/T_X_impact.png"
+               },
+               "id" : "config/portablevfx/effects/nani_life/textures/T_X_impact.png",
+               "name" : "T_X_impact.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "82b825a9c8c62292d9d17706a45447aa",
+                  "path" : "config/portablevfx/effects/nani_life/textures/T_X_pillar.png",
+                  "size" : 66900,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_life/textures/T_X_pillar.png"
+               },
+               "id" : "config/portablevfx/effects/nani_life/textures/T_X_pillar.png",
+               "name" : "T_X_pillar.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "bbe6b0e7398258e39bdea1adbc18e81b",
+                  "path" : "config/portablevfx/effects/nani_life/textures/T_X_ring.png",
+                  "size" : 125964,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_life/textures/T_X_ring.png"
+               },
+               "id" : "config/portablevfx/effects/nani_life/textures/T_X_ring.png",
+               "name" : "T_X_ring.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "7f4cceb50d3cc045b7458119da284251",
+                  "path" : "config/portablevfx/effects/nani_life/textures/T_X_slash_wind.png",
+                  "size" : 44366,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_life/textures/T_X_slash_wind.png"
+               },
+               "id" : "config/portablevfx/effects/nani_life/textures/T_X_slash_wind.png",
+               "name" : "T_X_slash_wind.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "98c44896e2e5ac8559e143285b0af272",
+                  "path" : "config/portablevfx/effects/nani_life/textures/T_X_water.png",
+                  "size" : 113858,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_life/textures/T_X_water.png"
+               },
+               "id" : "config/portablevfx/effects/nani_life/textures/T_X_water.png",
+               "name" : "T_X_water.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "6b10598b42e88bf68469963c22cb9f1d",
+                  "path" : "config/portablevfx/effects/nani_life/vfx.json",
+                  "size" : 474338,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_life/vfx.json"
+               },
+               "id" : "config/portablevfx/effects/nani_life/vfx.json",
+               "name" : "vfx.json",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "2313e9e65f12a1616d9dc60657559668",
+                  "path" : "config/portablevfx/effects/nani_mob/textures/T_Bubble.png",
+                  "size" : 2877,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_mob/textures/T_Bubble.png"
+               },
+               "id" : "config/portablevfx/effects/nani_mob/textures/T_Bubble.png",
+               "name" : "T_Bubble.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "0c8c97de0649a9917d2ed6c261e5dcca",
+                  "path" : "config/portablevfx/effects/nani_mob/textures/T_Dot.png",
+                  "size" : 1898,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_mob/textures/T_Dot.png"
+               },
+               "id" : "config/portablevfx/effects/nani_mob/textures/T_Dot.png",
+               "name" : "T_Dot.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "5e7f7118a2202515fcad7d126cb49348",
+                  "path" : "config/portablevfx/effects/nani_mob/textures/T_Fill.png",
+                  "size" : 276,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_mob/textures/T_Fill.png"
+               },
+               "id" : "config/portablevfx/effects/nani_mob/textures/T_Fill.png",
+               "name" : "T_Fill.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "aa1e03275487e5c7a7c6824167de2e37",
+                  "path" : "config/portablevfx/effects/nani_mob/textures/T_Flame_Sheet.png",
+                  "size" : 100599,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_mob/textures/T_Flame_Sheet.png"
+               },
+               "id" : "config/portablevfx/effects/nani_mob/textures/T_Flame_Sheet.png",
+               "name" : "T_Flame_Sheet.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "805f7f532f40a534294371c7a68e27c6",
+                  "path" : "config/portablevfx/effects/nani_mob/textures/T_Glow.png",
+                  "size" : 6486,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_mob/textures/T_Glow.png"
+               },
+               "id" : "config/portablevfx/effects/nani_mob/textures/T_Glow.png",
+               "name" : "T_Glow.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "4dc5b7b307095604528a62b7f778373a",
+                  "path" : "config/portablevfx/effects/nani_mob/textures/T_Ice.png",
+                  "size" : 4216,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_mob/textures/T_Ice.png"
+               },
+               "id" : "config/portablevfx/effects/nani_mob/textures/T_Ice.png",
+               "name" : "T_Ice.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "f4e9668d261c910c83a077e814c50728",
+                  "path" : "config/portablevfx/effects/nani_mob/textures/T_Line.png",
+                  "size" : 186,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_mob/textures/T_Line.png"
+               },
+               "id" : "config/portablevfx/effects/nani_mob/textures/T_Line.png",
+               "name" : "T_Line.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "c1a943f63bf50b3fe8a3054b5e08a75a",
+                  "path" : "config/portablevfx/effects/nani_mob/textures/T_Smoke_Sheet.png",
+                  "size" : 149523,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_mob/textures/T_Smoke_Sheet.png"
+               },
+               "id" : "config/portablevfx/effects/nani_mob/textures/T_Smoke_Sheet.png",
+               "name" : "T_Smoke_Sheet.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "ed48f695caad6332bd07ecaad29fffe9",
+                  "path" : "config/portablevfx/effects/nani_mob/textures/T_Streak.png",
+                  "size" : 1541,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_mob/textures/T_Streak.png"
+               },
+               "id" : "config/portablevfx/effects/nani_mob/textures/T_Streak.png",
+               "name" : "T_Streak.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "56c111548352b9c44bdb83b452df3de1",
+                  "path" : "config/portablevfx/effects/nani_mob/textures/T_X_boom_fire.png",
+                  "size" : 141165,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_mob/textures/T_X_boom_fire.png"
+               },
+               "id" : "config/portablevfx/effects/nani_mob/textures/T_X_boom_fire.png",
+               "name" : "T_X_boom_fire.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "028c2796bf5157205528183c266c6745",
+                  "path" : "config/portablevfx/effects/nani_mob/textures/T_X_boom_void.png",
+                  "size" : 147765,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_mob/textures/T_X_boom_void.png"
+               },
+               "id" : "config/portablevfx/effects/nani_mob/textures/T_X_boom_void.png",
+               "name" : "T_X_boom_void.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "c52b429ed4cf9a76cb2727055bbbe24a",
+                  "path" : "config/portablevfx/effects/nani_mob/textures/T_X_impact.png",
+                  "size" : 10865,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_mob/textures/T_X_impact.png"
+               },
+               "id" : "config/portablevfx/effects/nani_mob/textures/T_X_impact.png",
+               "name" : "T_X_impact.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "82b825a9c8c62292d9d17706a45447aa",
+                  "path" : "config/portablevfx/effects/nani_mob/textures/T_X_pillar.png",
+                  "size" : 66900,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_mob/textures/T_X_pillar.png"
+               },
+               "id" : "config/portablevfx/effects/nani_mob/textures/T_X_pillar.png",
+               "name" : "T_X_pillar.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "bbe6b0e7398258e39bdea1adbc18e81b",
+                  "path" : "config/portablevfx/effects/nani_mob/textures/T_X_ring.png",
+                  "size" : 125964,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_mob/textures/T_X_ring.png"
+               },
+               "id" : "config/portablevfx/effects/nani_mob/textures/T_X_ring.png",
+               "name" : "T_X_ring.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "7f4cceb50d3cc045b7458119da284251",
+                  "path" : "config/portablevfx/effects/nani_mob/textures/T_X_slash_wind.png",
+                  "size" : 44366,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_mob/textures/T_X_slash_wind.png"
+               },
+               "id" : "config/portablevfx/effects/nani_mob/textures/T_X_slash_wind.png",
+               "name" : "T_X_slash_wind.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "23e7fd3fd70d237951825c5b74707665",
+                  "path" : "config/portablevfx/effects/nani_mob/vfx.json",
+                  "size" : 160465,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_mob/vfx.json"
+               },
+               "id" : "config/portablevfx/effects/nani_mob/vfx.json",
+               "name" : "vfx.json",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "0c8c97de0649a9917d2ed6c261e5dcca",
+                  "path" : "config/portablevfx/effects/nani_void/textures/T_Dot.png",
+                  "size" : 1898,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_void/textures/T_Dot.png"
+               },
+               "id" : "config/portablevfx/effects/nani_void/textures/T_Dot.png",
+               "name" : "T_Dot.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "563d5c8d64ab3fa65e32c38ba54cb324",
+                  "path" : "config/portablevfx/effects/nani_void/textures/T_Edge2.png",
+                  "size" : 469,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_void/textures/T_Edge2.png"
+               },
+               "id" : "config/portablevfx/effects/nani_void/textures/T_Edge2.png",
+               "name" : "T_Edge2.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "aa1e03275487e5c7a7c6824167de2e37",
+                  "path" : "config/portablevfx/effects/nani_void/textures/T_Flame_Sheet.png",
+                  "size" : 100599,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_void/textures/T_Flame_Sheet.png"
+               },
+               "id" : "config/portablevfx/effects/nani_void/textures/T_Flame_Sheet.png",
+               "name" : "T_Flame_Sheet.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "805f7f532f40a534294371c7a68e27c6",
+                  "path" : "config/portablevfx/effects/nani_void/textures/T_Glow.png",
+                  "size" : 6486,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_void/textures/T_Glow.png"
+               },
+               "id" : "config/portablevfx/effects/nani_void/textures/T_Glow.png",
+               "name" : "T_Glow.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "f4e9668d261c910c83a077e814c50728",
+                  "path" : "config/portablevfx/effects/nani_void/textures/T_Line.png",
+                  "size" : 186,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_void/textures/T_Line.png"
+               },
+               "id" : "config/portablevfx/effects/nani_void/textures/T_Line.png",
+               "name" : "T_Line.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "bd1c18067c557dbacbb1c75bc7fb27b6",
+                  "path" : "config/portablevfx/effects/nani_void/textures/T_S_blood.png",
+                  "size" : 8890,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_void/textures/T_S_blood.png"
+               },
+               "id" : "config/portablevfx/effects/nani_void/textures/T_S_blood.png",
+               "name" : "T_S_blood.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "5a82f0d0aa24642245ddb4115dc003bf",
+                  "path" : "config/portablevfx/effects/nani_void/textures/T_S_gravity.png",
+                  "size" : 18993,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_void/textures/T_S_gravity.png"
+               },
+               "id" : "config/portablevfx/effects/nani_void/textures/T_S_gravity.png",
+               "name" : "T_S_gravity.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "ab2dbffab2e2071090c67c1b5ce36ca6",
+                  "path" : "config/portablevfx/effects/nani_void/textures/T_S_shadow.png",
+                  "size" : 15189,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_void/textures/T_S_shadow.png"
+               },
+               "id" : "config/portablevfx/effects/nani_void/textures/T_S_shadow.png",
+               "name" : "T_S_shadow.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "c1a943f63bf50b3fe8a3054b5e08a75a",
+                  "path" : "config/portablevfx/effects/nani_void/textures/T_Smoke_Sheet.png",
+                  "size" : 149523,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_void/textures/T_Smoke_Sheet.png"
+               },
+               "id" : "config/portablevfx/effects/nani_void/textures/T_Smoke_Sheet.png",
+               "name" : "T_Smoke_Sheet.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "ed48f695caad6332bd07ecaad29fffe9",
+                  "path" : "config/portablevfx/effects/nani_void/textures/T_Streak.png",
+                  "size" : 1541,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_void/textures/T_Streak.png"
+               },
+               "id" : "config/portablevfx/effects/nani_void/textures/T_Streak.png",
+               "name" : "T_Streak.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "66514608455d00bf319a8f05ae3838d0",
+                  "path" : "config/portablevfx/effects/nani_void/textures/T_Stroke_Sheet.png",
+                  "size" : 66571,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_void/textures/T_Stroke_Sheet.png"
+               },
+               "id" : "config/portablevfx/effects/nani_void/textures/T_Stroke_Sheet.png",
+               "name" : "T_Stroke_Sheet.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "028c2796bf5157205528183c266c6745",
+                  "path" : "config/portablevfx/effects/nani_void/textures/T_X_boom_void.png",
+                  "size" : 147765,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_void/textures/T_X_boom_void.png"
+               },
+               "id" : "config/portablevfx/effects/nani_void/textures/T_X_boom_void.png",
+               "name" : "T_X_boom_void.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "c52b429ed4cf9a76cb2727055bbbe24a",
+                  "path" : "config/portablevfx/effects/nani_void/textures/T_X_impact.png",
+                  "size" : 10865,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_void/textures/T_X_impact.png"
+               },
+               "id" : "config/portablevfx/effects/nani_void/textures/T_X_impact.png",
+               "name" : "T_X_impact.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "82b825a9c8c62292d9d17706a45447aa",
+                  "path" : "config/portablevfx/effects/nani_void/textures/T_X_pillar.png",
+                  "size" : 66900,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_void/textures/T_X_pillar.png"
+               },
+               "id" : "config/portablevfx/effects/nani_void/textures/T_X_pillar.png",
+               "name" : "T_X_pillar.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "bbe6b0e7398258e39bdea1adbc18e81b",
+                  "path" : "config/portablevfx/effects/nani_void/textures/T_X_ring.png",
+                  "size" : 125964,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_void/textures/T_X_ring.png"
+               },
+               "id" : "config/portablevfx/effects/nani_void/textures/T_X_ring.png",
+               "name" : "T_X_ring.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "7f4cceb50d3cc045b7458119da284251",
+                  "path" : "config/portablevfx/effects/nani_void/textures/T_X_slash_wind.png",
+                  "size" : 44366,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_void/textures/T_X_slash_wind.png"
+               },
+               "id" : "config/portablevfx/effects/nani_void/textures/T_X_slash_wind.png",
+               "name" : "T_X_slash_wind.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "74dd6bdffcff4f60fd8803dc437aee33",
+                  "path" : "config/portablevfx/effects/nani_void/vfx.json",
+                  "size" : 397891,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_void/vfx.json"
+               },
+               "id" : "config/portablevfx/effects/nani_void/vfx.json",
+               "name" : "vfx.json",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "0c8c97de0649a9917d2ed6c261e5dcca",
+                  "path" : "config/portablevfx/effects/nani_volt/textures/T_Dot.png",
+                  "size" : 1898,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_volt/textures/T_Dot.png"
+               },
+               "id" : "config/portablevfx/effects/nani_volt/textures/T_Dot.png",
+               "name" : "T_Dot.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "aa1e03275487e5c7a7c6824167de2e37",
+                  "path" : "config/portablevfx/effects/nani_volt/textures/T_Flame_Sheet.png",
+                  "size" : 100599,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_volt/textures/T_Flame_Sheet.png"
+               },
+               "id" : "config/portablevfx/effects/nani_volt/textures/T_Flame_Sheet.png",
+               "name" : "T_Flame_Sheet.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "805f7f532f40a534294371c7a68e27c6",
+                  "path" : "config/portablevfx/effects/nani_volt/textures/T_Glow.png",
+                  "size" : 6486,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_volt/textures/T_Glow.png"
+               },
+               "id" : "config/portablevfx/effects/nani_volt/textures/T_Glow.png",
+               "name" : "T_Glow.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "f4e9668d261c910c83a077e814c50728",
+                  "path" : "config/portablevfx/effects/nani_volt/textures/T_Line.png",
+                  "size" : 186,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_volt/textures/T_Line.png"
+               },
+               "id" : "config/portablevfx/effects/nani_volt/textures/T_Line.png",
+               "name" : "T_Line.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "e2c76bfd5047f605b6653ccbd03d7927",
+                  "path" : "config/portablevfx/effects/nani_volt/textures/T_S_chain.png",
+                  "size" : 11820,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_volt/textures/T_S_chain.png"
+               },
+               "id" : "config/portablevfx/effects/nani_volt/textures/T_S_chain.png",
+               "name" : "T_S_chain.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "7e817a6bc205a9d52c662e415d0b3d2c",
+                  "path" : "config/portablevfx/effects/nani_volt/textures/T_S_roar.png",
+                  "size" : 10794,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_volt/textures/T_S_roar.png"
+               },
+               "id" : "config/portablevfx/effects/nani_volt/textures/T_S_roar.png",
+               "name" : "T_S_roar.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "82b2983fa049a9f296d63e1d72f24ccf",
+                  "path" : "config/portablevfx/effects/nani_volt/textures/T_S_thunder.png",
+                  "size" : 11126,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_volt/textures/T_S_thunder.png"
+               },
+               "id" : "config/portablevfx/effects/nani_volt/textures/T_S_thunder.png",
+               "name" : "T_S_thunder.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "c1a943f63bf50b3fe8a3054b5e08a75a",
+                  "path" : "config/portablevfx/effects/nani_volt/textures/T_Smoke_Sheet.png",
+                  "size" : 149523,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_volt/textures/T_Smoke_Sheet.png"
+               },
+               "id" : "config/portablevfx/effects/nani_volt/textures/T_Smoke_Sheet.png",
+               "name" : "T_Smoke_Sheet.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "ed48f695caad6332bd07ecaad29fffe9",
+                  "path" : "config/portablevfx/effects/nani_volt/textures/T_Streak.png",
+                  "size" : 1541,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_volt/textures/T_Streak.png"
+               },
+               "id" : "config/portablevfx/effects/nani_volt/textures/T_Streak.png",
+               "name" : "T_Streak.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "b017dad1f516868524ea73dccff81415",
+                  "path" : "config/portablevfx/effects/nani_volt/textures/T_X_bolt_long.png",
+                  "size" : 41629,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_volt/textures/T_X_bolt_long.png"
+               },
+               "id" : "config/portablevfx/effects/nani_volt/textures/T_X_bolt_long.png",
+               "name" : "T_X_bolt_long.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "12fef56ec125816bcb4a77db61ace591",
+                  "path" : "config/portablevfx/effects/nani_volt/textures/T_X_boom_volt.png",
+                  "size" : 60189,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_volt/textures/T_X_boom_volt.png"
+               },
+               "id" : "config/portablevfx/effects/nani_volt/textures/T_X_boom_volt.png",
+               "name" : "T_X_boom_volt.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "c52b429ed4cf9a76cb2727055bbbe24a",
+                  "path" : "config/portablevfx/effects/nani_volt/textures/T_X_impact.png",
+                  "size" : 10865,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_volt/textures/T_X_impact.png"
+               },
+               "id" : "config/portablevfx/effects/nani_volt/textures/T_X_impact.png",
+               "name" : "T_X_impact.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "82b825a9c8c62292d9d17706a45447aa",
+                  "path" : "config/portablevfx/effects/nani_volt/textures/T_X_pillar.png",
+                  "size" : 66900,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_volt/textures/T_X_pillar.png"
+               },
+               "id" : "config/portablevfx/effects/nani_volt/textures/T_X_pillar.png",
+               "name" : "T_X_pillar.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "bbe6b0e7398258e39bdea1adbc18e81b",
+                  "path" : "config/portablevfx/effects/nani_volt/textures/T_X_ring.png",
+                  "size" : 125964,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_volt/textures/T_X_ring.png"
+               },
+               "id" : "config/portablevfx/effects/nani_volt/textures/T_X_ring.png",
+               "name" : "T_X_ring.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "7f4cceb50d3cc045b7458119da284251",
+                  "path" : "config/portablevfx/effects/nani_volt/textures/T_X_slash_wind.png",
+                  "size" : 44366,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_volt/textures/T_X_slash_wind.png"
+               },
+               "id" : "config/portablevfx/effects/nani_volt/textures/T_X_slash_wind.png",
+               "name" : "T_X_slash_wind.png",
+               "type" : "File"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "76caa9381b51efa8dffc1a2f226de91d",
+                  "path" : "config/portablevfx/effects/nani_volt/vfx.json",
+                  "size" : 470220,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/config/portablevfx/effects/nani_volt/vfx.json"
+               },
+               "id" : "config/portablevfx/effects/nani_volt/vfx.json",
+               "name" : "vfx.json",
+               "type" : "File"
             },
             {
                "artifact" : {
                   "path" : "options.txt",
                   "size" : 138,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/malwang-launcher-distro/files/options.txt"
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/options.txt"
                },
                "id" : "options.txt",
                "name" : "options.txt",
@@ -239,26 +1548,15 @@
             {
                "artifact" : {
                   "path" : "servers.dat",
-                  "size" : 108,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/malwang-launcher-distro/files/servers.dat"
+                  "size" : 93,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/files/servers.dat"
                },
                "id" : "servers.dat",
                "name" : "servers.dat",
                "type" : "File"
-            },
-            {
-               "artifact" : {
-                  "MD5" : "41f63d7670a76d5275bd893b59ed29ac",
-                  "path" : "config/bobby.conf",
-                  "size" : 301,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/malwang-launcher-distro/files/config/bobby.conf"
-               },
-               "id" : "config/bobby.conf",
-               "name" : "bobby.conf",
-               "type" : "File"
             }
          ],
-         "name" : "말왕 제3회 건축 콘테스트",
+         "name" : "나니 하드코어",
          "version" : "1.0.0"
       }
    ],

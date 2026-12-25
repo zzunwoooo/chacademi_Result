@@ -1,7 +1,7 @@
 {
-  "serverId": "malwang-build-26.3",
-  "name": "말왕 제3회 건축 콘테스트",
-  "description": "말왕 제3회 건축 콘테스트 (Minecraft 26.3)",
-  "address": "211.53.196.231:25880",
-  "rawBase": "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/malwang-launcher-distro/"
+  "serverId": "nani-hardcore-26.3",
+  "name": "나니 하드코어",
+  "description": "나니 하드코어 (Minecraft 26.3)",
+  "address": "211.53.196.231:25920",
+  "rawBase": "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/nani-hard-launcher-distro/"
 }

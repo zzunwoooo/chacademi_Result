@@ -1,9 +1,17 @@
 #!/usr/bin/env perl
-# 말왕 제3회 건축 콘테스트 런처용 distribution.json 만들기.
-# 사용: perl tools/build_distro.pl   (cache/ 에 받아 둔 모드·Fabric 파일로 크기와 MD5 를 잰다. cache 는 올리지 않음)
-use strict; use warnings; use utf8;
-use JSON::PP; use Digest::MD5; use File::Basename; use Cwd 'abs_path';
+# 나니 하드코어 런처용 distribution.json 만들기.
+# 사용: perl tools/build_distro.pl   (C:\dnh 의 새 모드·연출을 가져온 뒤 크기와 MD5 를 잰다. cache 는 올리지 않음)
+use strict; use warnings; no utf8;
+use JSON::PP; use Digest::MD5; use File::Basename; use Cwd 'abs_path'; use File::Glob 'bsd_glob'; use File::Copy; use File::Path qw(make_path remove_tree);
 my $ROOT = dirname(dirname(abs_path($0)));
+my $SRC = $ENV{NANI_SRC} || "/c/dnh";
+if (-d $SRC) {
+    if (my ($j) = sort { -M $a <=> -M $b } bsd_glob("$SRC/배포/nanihard-*.jar")) { unlink bsd_glob("$ROOT/mods/nanihard-*.jar"); copy($j, "$ROOT/mods/".basename($j)) or die $!; }
+    my @p = grep { -f "$_/vfx.json" } bsd_glob("$SRC/vfx/제작/out/effects/nani_*");
+    if (@p) { my $E = "$ROOT/files/config/portablevfx/effects"; remove_tree($E);
+        for my $d (@p) { my $n = basename($d); make_path("$E/$n/textures"); copy("$d/vfx.json","$E/$n/vfx.json") or die $!; for (bsd_glob("$d/textures/*")) { copy($_,"$E/$n/textures/".basename($_)) or die $! } } }
+    print "연출 묶음 ".scalar(@p)."개\n";
+}
 sub slurp { open(my $h,'<:raw',$_[0]) or die "$_[0]: $!"; local $/; <$h> }
 sub md5 { Digest::MD5::md5_hex(slurp($_[0])) }
 my $json = JSON::PP->new->utf8->canonical->pretty;
@@ -20,21 +28,21 @@ my @mods = ({ id=>'net.fabricmc:fabric-loader:0.20.1', name=>'Fabric (fabric-loa
     artifact=>art('cache/fabric-loader-0.20.1.jar',$M.'net/fabricmc/fabric-loader/0.20.1/fabric-loader-0.20.1.jar') });
 my $R='https://cdn.modrinth.com/data/';
 for my $m (['org.modrinth:fabric-api:0.169.0@jar','Fabric API','cache/fabric-api-0.169.0-26.3.jar',$R.'P7dR8mSH/versions/nhe4QKNC/fabric-api-0.169.0%2B26.3.jar'],
-           ['org.modrinth:axiom:6.2.1@jar','Axiom','cache/Axiom-6.2.1-for-MC26.3.jar',$R.'N6n5dqoA/versions/B3UTri0l/Axiom-6.2.1-for-MC26.3.jar'],
            ['org.modrinth:sodium:0.9.4@jar','Sodium','cache/sodium-fabric-0.9.4-mc26.3.jar',$R.'AANobbMI/versions/WpLMZKBh/sodium-fabric-0.9.4%2Bmc26.3.jar'],
-           ['org.modrinth:iris:1.12.3@jar','Iris','cache/iris-fabric-1.12.3-mc26.3.jar',$R.'YL57xq9U/versions/fvZhQOqk/iris-fabric-1.12.3%2Bmc26.3.jar'],
-           ['org.modrinth:bobby:5.2.16@jar','Bobby','cache/bobby-5.2.16-mc26.3.jar',$R.'M08ruV16/versions/J7YnfCss/bobby-5.2.16%2Bmc26.3.jar'],
-           ['org.modrinth:fabric-language-kotlin:1.14.4@jar','Fabric Language Kotlin','cache/fabric-language-kotlin-1.14.4-kotlin.2.5.0.jar',$R.'Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar'],
-           ['org.modrinth:no-fog-perfected:1.1.1@jar','No Fog Perfected','cache/no-fog-perfected-26.3-fabric-1.1.1.jar',$R.'KtwO5TWA/versions/xahR8GQO/no-fog-perfected-26.3-fabric-1.1.1.jar'],
-           ['org.modrinth:replaymod:2.6.28@jar','Replay Mod','cache/replaymod-26.3-2.6.28.jar',$R.'Nv2fQJo5/versions/7c5mnPyr/replaymod-26.3-2.6.28.jar']) {
-    my $opt = $m->[0] =~ /no-fog-perfected/;   # 12/13 오너: 런처에서 켜고 끌 수 있게 (기본 켜짐)
-    push @mods, { id=>$m->[0], name=>$m->[1], type=>'FabricMod', required=>($opt ? {value=>JSON::PP::false, def=>JSON::PP::true} : {value=>JSON::PP::true}), artifact=>art($m->[2],$m->[3]) };
+           ['org.modrinth:iris:1.12.3@jar','Iris','cache/iris-fabric-1.12.3-mc26.3.jar',$R.'YL57xq9U/versions/fvZhQOqk/iris-fabric-1.12.3%2Bmc26.3.jar']) {
+    push @mods, { id=>$m->[0], name=>$m->[1], type=>'FabricMod', required=>{value=>JSON::PP::true}, artifact=>art($m->[2],$m->[3]) };
 }
-my ($bm) = map { basename($_) } glob("$ROOT/mods/build-mini-*.jar"); my ($bv) = $bm =~ /build-mini-(.+)\.jar/;
-push @mods, { id=>"com.geoncon:build-mini:$bv\@jar", name=>'건축 콘테스트', type=>'FabricMod', required=>{value=>JSON::PP::true}, artifact=>own("mods/$bm") };
+# 전용 모드 (mods/ 에서 가장 새 판 하나씩)
+for my $m (["dev.portablevfx:portable-vfx-client","PortableVFX","portable-vfx-client-"],["com.nani:nanihard","나니 하드코어 화면","nanihard-"]) {
+    my @f = sort { -M $a <=> -M $b } bsd_glob("$ROOT/mods/$m->[2]*.jar"); if (!@f) { warn "!! $m->[2]*.jar 이 없습니다\n"; next }
+    my $n = basename($f[0]); my ($v) = $n =~ /^\Q$m->[2]\E(.+)\.jar$/;
+    push @mods, { id=>"$m->[0]:$v\@jar", name=>$m->[1], type=>"FabricMod", required=>{value=>JSON::PP::true}, artifact=>own("mods/$n") };
+}
+# 연출 묶음 (MD5 있음 = 바뀌면 다시 받음)
+for my $f (sort map { bsd_glob("$ROOT/files/config/portablevfx/effects/$_") } "*/vfx.json","*/textures/*") {
+    (my $r=$f) =~ s/^\Q$ROOT\E\/files\///; push @mods, { id=>$r, name=>basename($r), type=>"File", artifact=>{ %{own("files/$r")}, path=>$r } };
+}
 for my $f ("options.txt","servers.dat") { push @mods, { id=>$f, name=>$f, type=>"File", artifact=>{ size=>(-s "$ROOT/files/$f")+0, url=>$c->{rawBase}."files/$f", path=>$f } } } # MD5 없음 = 없을 때만 깔림
-# Bobby 렌더 거리 상한 (MD5 있음 = 이미 설치한 사람도 맞춰 줌)
-push @mods, { id=>"config/bobby.conf", name=>"bobby.conf", type=>"File", artifact=>{ size=>(-s "$ROOT/files/config/bobby.conf")+0, MD5=>md5("$ROOT/files/config/bobby.conf"), url=>$c->{rawBase}."files/config/bobby.conf", path=>"config/bobby.conf" } };
 my $d = { version=>'1.0.0', servers=>[{ id=>$c->{serverId}, name=>$c->{name}, description=>$c->{description}, address=>$c->{address},
     icon=>$c->{rawBase}.'server-icon.png', version=>'1.0.0', minecraftVersion=>'26.3', mainServer=>JSON::PP::true, autoconnect=>JSON::PP::true,
     javaOptions=>{ supported=>'>=25.x', suggestedMajor=>25, ram=>{recommended=>6144,minimum=>4096}, platformOptions=>[{platform=>'win32',architecture=>'x64',distribution=>'TEMURIN',supported=>'>=25.x',suggestedMajor=>25}] },
