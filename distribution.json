@@ -229,11 +229,11 @@
             },
             {
                "artifact" : {
-                  "MD5" : "96adc023dc752d995c6e3bced29a500f",
-                  "size" : 14811525,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/dian-launcher-distro/mods/dian-ui-0.4.0+mc1.21.4.jar"
+                  "MD5" : "f3a23c5397880536a2a3da5364b12860",
+                  "size" : 15286396,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/dian-launcher-distro/mods/dian-ui-0.4.1+mc1.21.4.jar"
                },
-               "id" : "com.dian:dian-ui:0.4.0+mc1.21.4@jar",
+               "id" : "com.dian:dian-ui:0.4.1+mc1.21.4@jar",
                "name" : "Dian Island UI",
                "required" : {
                   "value" : true
