@@ -326,6 +326,17 @@
             },
             {
                "artifact" : {
+                  "MD5" : "5b65d93b122823668307815a13b9044f",
+                  "SHA256" : "ba092a10c6720ee063853bc55bf3d5989902c42991aad2293e352dc99d8d8671",
+                  "size" : 8510595,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/mods/linring-skin-art-1.0.0%2Bmc1.21.11.jar"
+               },
+               "id" : "kr.chacademi.build:linring-skin-art:1.0.0@jar",
+               "name" : "mods/linring-skin-art-1.0.0%2Bmc1.21.11.jar",
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
                   "MD5" : "31c197605e425c0bb592094bd5aaa4d9",
                   "SHA256" : "b7e575738c0a3c142a35aae7382bae5a2999e9509dbf7ce9270427f05c34709d",
                   "size" : 7455478,
