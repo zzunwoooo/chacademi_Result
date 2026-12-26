@@ -293,6 +293,17 @@
             },
             {
                "artifact" : {
+                  "MD5" : "d9e2c74d3725410646574167dfc2224b",
+                  "SHA256" : "42ba2b7285f1ab082fa500559f614df3ad354a0f33c838b249d0811364f0fbb7",
+                  "size" : 833973,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/mods/donation-fabric-1.21.11-2.0.2-allcounts.1.jar"
+               },
+               "id" : "bot.colla:donation:2.0.2-allcounts.1@jar",
+               "name" : "mods/donation-fabric-1.21.11-2.0.2-allcounts.1.jar",
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
                   "MD5" : "a988a99120e037a2b20962bd038c49dd",
                   "SHA256" : "8edef40c011c3a344083b99d49e28e9b306d1354562003b6eaeb0e4acca40e79",
                   "size" : 35020,
@@ -304,24 +315,24 @@
             },
             {
                "artifact" : {
-                  "MD5" : "b7a91545a8abe8bc690568584af1349d",
-                  "SHA256" : "299f3b0e24456e7565d8af423c766e704608a2cad3f65c370741c73fc29e6723",
-                  "size" : 104818476,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/mods/linring-ui-0.76.10%2Bmc1.21.11.jar"
+                  "MD5" : "e1fba34d6e1c3533470124b65453055c",
+                  "SHA256" : "4a9025b797c03156caa87648bd790a54c91cb2544c61fcab366b19fe9d571b7f",
+                  "size" : 104820337,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/mods/linring-ui-0.76.11%2Bmc1.21.11.jar"
                },
                "id" : "kr.chacademi.build:linring-ui:0.46.12@jar",
-               "name" : "mods/linring-ui-0.76.10%2Bmc1.21.11.jar",
+               "name" : "mods/linring-ui-0.76.11%2Bmc1.21.11.jar",
                "type" : "FabricMod"
             },
             {
                "artifact" : {
-                  "MD5" : "28f72963bda29e5120257c635bf5922a",
-                  "SHA256" : "3ecffb0e7f4c579cceee27ce561cf0e2e374ee4af1ccdb4543ebac9b37bed28d",
-                  "size" : 7269581,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/mods/portable-vfx-client-4.0.0-lr8%2Bmc1.21.11.jar"
+                  "MD5" : "31c197605e425c0bb592094bd5aaa4d9",
+                  "SHA256" : "b7e575738c0a3c142a35aae7382bae5a2999e9509dbf7ce9270427f05c34709d",
+                  "size" : 7455478,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/mods/portable-vfx-client-4.0.0-lr9%2Bmc1.21.11.jar"
                },
                "id" : "kr.chacademi.build:portable-vfx-client:4.0.0@jar",
-               "name" : "mods/portable-vfx-client-4.0.0-lr8%2Bmc1.21.11.jar",
+               "name" : "mods/portable-vfx-client-4.0.0-lr9%2Bmc1.21.11.jar",
                "type" : "FabricMod"
             },
             {
