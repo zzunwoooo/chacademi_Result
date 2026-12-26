@@ -304,13 +304,13 @@
             },
             {
                "artifact" : {
-                  "MD5" : "0ae23b7dce95092fbc816b3cd131eb8f",
-                  "SHA256" : "897c1fe6d9bc8ddd32d6aaf68a116a46c66a402fbe17ed1bc6aa1a385d3767e9",
-                  "size" : 103660575,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/mods/linring-ui-0.75.1%2Bmc1.21.11.jar"
+                  "MD5" : "279eeaabbe49233ec905ab650ddd4974",
+                  "SHA256" : "dacfbffe2e095592aa66df562c733e83f473c6dfe173c6b079dca5a78f9429ca",
+                  "size" : 103668009,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/mods/linring-ui-0.75.3%2Bmc1.21.11.jar"
                },
                "id" : "kr.chacademi.build:linring-ui:0.46.12@jar",
-               "name" : "mods/linring-ui-0.75.1%2Bmc1.21.11.jar",
+               "name" : "mods/linring-ui-0.75.3%2Bmc1.21.11.jar",
                "type" : "FabricMod"
             },
             {
@@ -326,13 +326,13 @@
             },
             {
                "artifact" : {
-                  "MD5" : "ece157ef95a2cc95ee2c6b320d1e48b7",
-                  "SHA256" : "ed668388d561cfc4df2162d2efd6d8b7fe25e82e1455ba26211204aff748267b",
-                  "size" : 2576342,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/mods/linring-zombie-0.4.2%2Bmc1.21.11.jar"
+                  "MD5" : "c7dedcc93baa44c0d91bb113d2a81720",
+                  "SHA256" : "d43fde9b45cd58de5e923c34bab6faaece31e6c178de6668741d24b714f60861",
+                  "size" : 2653554,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/mods/linring-zombie-0.4.3%2Bmc1.21.11.jar"
                },
                "id" : "kr.chacademi.build:linring-zombie:0.3.1@jar",
-               "name" : "mods/linring-zombie-0.4.2%2Bmc1.21.11.jar",
+               "name" : "mods/linring-zombie-0.4.3%2Bmc1.21.11.jar",
                "type" : "FabricMod"
             },
             {
