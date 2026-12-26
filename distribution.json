@@ -254,11 +254,11 @@
             },
             {
                "artifact" : {
-                  "MD5" : "6299d851f3ee1cd050a8330d2b7d558d",
-                  "size" : 28793,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/snowox-launcher-distro/mods/linring-opt-0.3.1.jar"
+                  "MD5" : "c6c17c8d57ac4f440a504ac56f2d208e",
+                  "size" : 28875,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/snowox-launcher-distro/mods/linring-opt-0.3.2.jar"
                },
-               "id" : "com.snowox:linring-opt:0.3.1@jar",
+               "id" : "com.snowox:linring-opt:0.3.2@jar",
                "name" : "Model Optimizer",
                "required" : {
                   "value" : true
