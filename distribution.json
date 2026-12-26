@@ -293,35 +293,35 @@
             },
             {
                "artifact" : {
-                  "MD5" : "fae0aa664268ce53950d309f4026a368",
-                  "SHA256" : "b595e665c68f66583cbcce30db38489d4fa1c73b7a4c19358eb3f5ced15d788b",
-                  "size" : 34551,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/mods/linring-opt-0.5.0%2Bmc1.21.11.jar"
+                  "MD5" : "a988a99120e037a2b20962bd038c49dd",
+                  "SHA256" : "8edef40c011c3a344083b99d49e28e9b306d1354562003b6eaeb0e4acca40e79",
+                  "size" : 35020,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/mods/linring-opt-0.6.0%2Bmc1.21.11.jar"
                },
                "id" : "kr.chacademi.build:linring-opt:0.2.1@jar",
-               "name" : "mods/linring-opt-0.5.0%2Bmc1.21.11.jar",
+               "name" : "mods/linring-opt-0.6.0%2Bmc1.21.11.jar",
                "type" : "FabricMod"
             },
             {
                "artifact" : {
-                  "MD5" : "164a22a46b094cbf0f5844943c5f64af",
-                  "SHA256" : "6f2bdf04edd630d31e0d3724324750518687d524812e035eafe6aaac2ddfb64b",
-                  "size" : 104802305,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/mods/linring-ui-0.76.8%2Bmc1.21.11.jar"
+                  "MD5" : "6fe94dd05af192831989dbb6edc109c6",
+                  "SHA256" : "d4720bde9a8f8a433abd431c65587f268729354ae9e8056c4221523e4e8dd779",
+                  "size" : 104817456,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/mods/linring-ui-0.76.9%2Bmc1.21.11.jar"
                },
                "id" : "kr.chacademi.build:linring-ui:0.46.12@jar",
-               "name" : "mods/linring-ui-0.76.8%2Bmc1.21.11.jar",
+               "name" : "mods/linring-ui-0.76.9%2Bmc1.21.11.jar",
                "type" : "FabricMod"
             },
             {
                "artifact" : {
-                  "MD5" : "bf8a6347789958d5481efcc6bd5c87e0",
-                  "SHA256" : "96bf4a09f3ae82eb7c010808b1e71eb707af0b666652321c5a7f22fba32a5ec8",
-                  "size" : 7259622,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/mods/portable-vfx-client-4.0.0-lr7%2Bmc1.21.11.jar"
+                  "MD5" : "28f72963bda29e5120257c635bf5922a",
+                  "SHA256" : "3ecffb0e7f4c579cceee27ce561cf0e2e374ee4af1ccdb4543ebac9b37bed28d",
+                  "size" : 7269581,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/mods/portable-vfx-client-4.0.0-lr8%2Bmc1.21.11.jar"
                },
                "id" : "kr.chacademi.build:portable-vfx-client:4.0.0@jar",
-               "name" : "mods/portable-vfx-client-4.0.0-lr7%2Bmc1.21.11.jar",
+               "name" : "mods/portable-vfx-client-4.0.0-lr8%2Bmc1.21.11.jar",
                "type" : "FabricMod"
             },
             {
