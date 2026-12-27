@@ -4021,4 +4021,6 @@ input:checked + .toggleSwitchSlider:before {
 /* 12/25 배경 로고를 가리지 않게 첫 화면·로그인 단추를 로고 아래로 */
 #welcomeContent { transform: translateY(22vh); }
 #loginOptionsContent { transform: translateY(26vh); }
-#welcomeContainer, #loginOptionsContainer { background: linear-gradient(rgba(0,0,0,.08) 60%, rgba(0,0,0,.72) 90%); }
+#welcomeContainer, #loginOptionsContainer { background: linear-gradient(rgba(0,0,0,0) 62%, rgba(0,0,0,.5) 92%); }
+/* 첫 화면 단추를 내려서 생기는 스크롤 막대 없앰 */
+html, body { overflow: hidden; }
