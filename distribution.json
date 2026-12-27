@@ -1,11 +1,11 @@
 {
    "servers" : [
       {
-         "address" : "211.53.196.235:25830",
+         "address" : "211.53.196.231:25930",
          "autoconnect" : true,
-         "description" : "크리스마스에 눈이 올까요? (Minecraft 1.21.4 Fabric)",
+         "description" : "2027, 소원을 짓다 (Minecraft 1.21.4 Fabric)",
          "icon" : "https://github.com/mchdistro/zzunwoo/raw/main/server-icon.png",
-         "id" : "snowox-1.21.4",
+         "id" : "seoeun2027-1.21.4",
          "javaOptions" : {
             "platformOptions" : [
                {
@@ -140,16 +140,6 @@
             },
             {
                "artifact" : {
-                  "MD5" : "13e5465b5ed84d6b27082119c12e01fa",
-                  "size" : 832983,
-                  "url" : "https://github.com/mchdistro/zzunwoo/raw/main/servers/launcher_v2-1.21.4/fabricmods/required/donation-fabric-1.21.4-2.0.2.jar"
-               },
-               "id" : "bot.colla:donation:2.0.2@jar",
-               "name" : "Donation",
-               "type" : "FabricMod"
-            },
-            {
-               "artifact" : {
                   "MD5" : "128a8d042180e7c92567342e21a21a6d",
                   "size" : 2149128,
                   "url" : "https://github.com/mchdistro/zzunwoo/raw/main/servers/launcher_v2-1.21.4/fabricmods/required/fabric-api-0.119.4+1.21.4.jar"
@@ -166,16 +156,6 @@
                },
                "id" : "generated.fabricmod:iris:1.8.8+mc1.21.4@jar",
                "name" : "Iris",
-               "type" : "FabricMod"
-            },
-            {
-               "artifact" : {
-                  "MD5" : "ff7141b1402454eddab71fa974d47614",
-                  "size" : 5937,
-                  "url" : "https://github.com/mchdistro/zzunwoo/raw/main/servers/launcher_v2-1.21.4/fabricmods/required/KeyChecker-1.21.4.jar"
-               },
-               "id" : "com.example.keyevent:keyeventmod:1.21.4@jar",
-               "name" : "Key Checker Mod",
                "type" : "FabricMod"
             },
             {
@@ -241,12 +221,12 @@
             },
             {
                "artifact" : {
-                  "MD5" : "6058294081963b0cb7812c26d7554d43",
-                  "size" : 5669277,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/snowox-launcher-distro/mods/snowox-ui-0.2.0.jar"
+                  "MD5" : "51e21d48e87cf6ff64d83fb068c090aa",
+                  "size" : 7732054,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/seoeun-launcher-distro/mods/seoeun-ui-1.0.0.jar"
                },
-               "id" : "com.snowox:snowox-ui:0.2.0@jar",
-               "name" : "SnowOX UI",
+               "id" : "com.seoeun:seoeun-ui:1.0.0@jar",
+               "name" : "Seoeun UI",
                "required" : {
                   "value" : true
                },
@@ -256,9 +236,9 @@
                "artifact" : {
                   "MD5" : "c6c17c8d57ac4f440a504ac56f2d208e",
                   "size" : 28875,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/snowox-launcher-distro/mods/linring-opt-0.3.2.jar"
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/seoeun-launcher-distro/mods/linring-opt-0.3.2.jar"
                },
-               "id" : "com.snowox:linring-opt:0.3.2@jar",
+               "id" : "com.seoeun:linring-opt:0.3.2@jar",
                "name" : "Model Optimizer",
                "required" : {
                   "value" : true
@@ -269,7 +249,7 @@
                "artifact" : {
                   "path" : "options.txt",
                   "size" : 5150,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/snowox-launcher-distro/files/options.txt"
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/seoeun-launcher-distro/files/options.txt"
                },
                "id" : "options.txt",
                "name" : "options.txt",
@@ -278,8 +258,8 @@
             {
                "artifact" : {
                   "path" : "servers.dat",
-                  "size" : 110,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/snowox-launcher-distro/files/servers.dat"
+                  "size" : 96,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/seoeun-launcher-distro/files/servers.dat"
                },
                "id" : "servers.dat",
                "name" : "servers.dat",
@@ -289,7 +269,7 @@
                "artifact" : {
                   "path" : "config/iris.properties",
                   "size" : 304,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/snowox-launcher-distro/files/config/iris.properties"
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/seoeun-launcher-distro/files/config/iris.properties"
                },
                "id" : "iris.properties",
                "name" : "iris.properties",
@@ -299,14 +279,14 @@
                "artifact" : {
                   "path" : "shaderpacks/ComplementaryUnbound_r5.5.1.zip.txt",
                   "size" : 278,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/snowox-launcher-distro/files/shaderpacks/ComplementaryUnbound_r5.5.1.zip.txt"
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/seoeun-launcher-distro/files/shaderpacks/ComplementaryUnbound_r5.5.1.zip.txt"
                },
                "id" : "ComplementaryUnbound_r5.5.1.zip.txt",
                "name" : "ComplementaryUnbound_r5.5.1.zip.txt",
                "type" : "File"
             }
          ],
-         "name" : "크리스마스에 눈이 올까요?",
+         "name" : "2027, 소원을 짓다",
          "version" : "1.0.0"
       }
    ],
