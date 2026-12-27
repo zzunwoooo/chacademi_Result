@@ -315,24 +315,24 @@
             },
             {
                "artifact" : {
-                  "MD5" : "ac7544a6a9558d6cb10f8f9a4835c810",
-                  "SHA256" : "73c8a4591134d6b2d99784823bbe5b2253833d299e3fd213fd3d653abe045b69",
-                  "size" : 92308271,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/mods/linring-ui-0.76.20%2Bmc1.21.11.jar"
+                  "MD5" : "c031e2ba2fcbf1a2ae6b7d2a7b20b73b",
+                  "SHA256" : "18021253c33423190f751c719bb3b595e123d6625364ec53474603738979894d",
+                  "size" : 92331975,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/mods/linring-ui-0.76.21%2Bmc1.21.11.jar"
                },
                "id" : "kr.chacademi.build:linring-ui:0.46.12@jar",
-               "name" : "mods/linring-ui-0.76.20%2Bmc1.21.11.jar",
+               "name" : "mods/linring-ui-0.76.21%2Bmc1.21.11.jar",
                "type" : "FabricMod"
             },
             {
                "artifact" : {
-                  "MD5" : "8875a27a412e7ee9c3ab7d88a992ada2",
-                  "SHA256" : "6aef3886f26f3489b767e5b0a6616fdedd4162db69257c8fef17fdcff9439725",
-                  "size" : 21410197,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/mods/linring-skin-art-1.1.0%2Bmc1.21.11.jar"
+                  "MD5" : "0d75cab4fefc2425539498c3158ae3ca",
+                  "SHA256" : "9489956f711b073552f1fd9390451501779dc9513b55aabaad146647072b44f3",
+                  "size" : 26503849,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/mods/linring-skin-art-1.2.0%2Bmc1.21.11.jar"
                },
-               "id" : "kr.chacademi.build:linring-skin-art:1.1.0@jar",
-               "name" : "mods/linring-skin-art-1.1.0%2Bmc1.21.11.jar",
+               "id" : "kr.chacademi.build:linring-skin-art:1.2.0@jar",
+               "name" : "mods/linring-skin-art-1.2.0%2Bmc1.21.11.jar",
                "type" : "FabricMod"
             },
             {
