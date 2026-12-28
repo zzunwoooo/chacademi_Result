@@ -1,8 +1,8 @@
-version: 1.0.1
+version: 1.1.0
 files:
-  - url: https://github.com/zzunwoooo/chacademi_Result/releases/download/snowox-launcher-1.0.1/SnowOX-setup-1.0.1.exe
-    sha512: dJjdOWiXbL+jpENjmEl+OKiCkGn+DgWYX5ZJFoTO5RQOyYlihs0EXxl0oE8XuKkbeO31vxV7VNR3XPqHZ4BtMA==
-    size: 99100832
-path: https://github.com/zzunwoooo/chacademi_Result/releases/download/snowox-launcher-1.0.1/SnowOX-setup-1.0.1.exe
-sha512: dJjdOWiXbL+jpENjmEl+OKiCkGn+DgWYX5ZJFoTO5RQOyYlihs0EXxl0oE8XuKkbeO31vxV7VNR3XPqHZ4BtMA==
-releaseDate: '2026-12-25T05:19:44.326Z'
+  - url: https://github.com/zzunwoooo/chacademi_Result/releases/download/namung-launcher-1.1.0/NamungQuiz-setup-1.1.0.exe
+    sha512: B7LZyynlYwGnapW4pkEdDPzGIXxHCzEzVpw91sEDkAlkiJ7B8joCr8BkRKNw6WRiQon1i+RIuAgd95jFQOQgIg==
+    size: 99439448
+path: https://github.com/zzunwoooo/chacademi_Result/releases/download/namung-launcher-1.1.0/NamungQuiz-setup-1.1.0.exe
+sha512: B7LZyynlYwGnapW4pkEdDPzGIXxHCzEzVpw91sEDkAlkiJ7B8joCr8BkRKNw6WRiQon1i+RIuAgd95jFQOQgIg==
+releaseDate: '2026-12-28T17:52:34.382Z'

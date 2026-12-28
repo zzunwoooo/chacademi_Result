@@ -1,4 +1,4 @@
-# 크리스마스에 눈이 올까요? 런처 배포 정보 (distribution)
+# 나뭉 퀴즈쇼 런처 배포 정보 (distribution)
 
 런처가 읽는 주소: `https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/snowox-launcher-distro/distribution.json`
 
