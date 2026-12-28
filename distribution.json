@@ -221,11 +221,11 @@
             },
             {
                "artifact" : {
-                  "MD5" : "3c93056ff91e27e2098b4dfc5b6eadd0",
-                  "size" : 8025822,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/seoeun-launcher-distro/mods/seoeun-ui-1.1.0.jar"
+                  "MD5" : "c8bfd169f954457a038b724a164fbb45",
+                  "size" : 8025852,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/seoeun-launcher-distro/mods/seoeun-ui-1.1.1.jar"
                },
-               "id" : "com.seoeun:seoeun-ui:1.1.0@jar",
+               "id" : "com.seoeun:seoeun-ui:1.1.1@jar",
                "name" : "Seoeun UI",
                "required" : {
                   "value" : true
