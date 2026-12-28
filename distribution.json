@@ -239,12 +239,25 @@
             },
             {
                "artifact" : {
-                  "MD5" : "696f6a42cd3475d8436119e8aedc0f31",
-                  "size" : 23618,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/belltag-launcher-distro/mods/linring-opt-0.2.0%2Bmc1.21.4.jar"
+                  "MD5" : "e331cec8631e98d3be29fc787f2852c8",
+                  "size" : 50500,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/belltag-launcher-distro/mods/linring-opt-0.7.0%2Bmc1.21.4.jar"
                },
-               "id" : "kr.chacademi.belltag:linring-opt:0.2.0+mc1.21.4@jar",
+               "id" : "kr.chacademi.belltag:linring-opt:0.7.0+mc1.21.4@jar",
                "name" : "Linring Opt",
+               "required" : {
+                  "value" : true
+               },
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "f738dd7fc6f213403e9a048263dbefad",
+                  "size" : 17246860,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/belltag-launcher-distro/mods/belltag-ui-1.0.0%2Bmc1.21.4.jar"
+               },
+               "id" : "kr.chacademi.belltag:belltag-ui:1.0.0+mc1.21.4@jar",
+               "name" : "BellTag UI",
                "required" : {
                   "value" : true
                },
