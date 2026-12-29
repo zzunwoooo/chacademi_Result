@@ -315,13 +315,13 @@
             },
             {
                "artifact" : {
-                  "MD5" : "e67c9c8fc8291b208e084ff3a9004487",
-                  "SHA256" : "84ed9fbc4ee5308929f50efc3b6313189d88e7ccb9dcbeaf0b99ef44670ae847",
-                  "size" : 98985985,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/mods/linring-ui-0.76.55%2Bmc1.21.11.jar"
+                  "MD5" : "429927aa4eb4a276ad8a7c7d6242922b",
+                  "SHA256" : "f7f778a5c41525d897ef320d62f335eaad3622add89e5fa10ec03b7b0429e52f",
+                  "size" : 98999290,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/mods/linring-ui-0.76.56%2Bmc1.21.11.jar"
                },
                "id" : "kr.chacademi.build:linring-ui:0.46.12@jar",
-               "name" : "mods/linring-ui-0.76.55%2Bmc1.21.11.jar",
+               "name" : "mods/linring-ui-0.76.56%2Bmc1.21.11.jar",
                "type" : "FabricMod"
             },
             {
@@ -333,6 +333,39 @@
                },
                "id" : "kr.chacademi.build:linring-skin-art:1.2.0@jar",
                "name" : "mods/linring-skin-art-1.2.0%2Bmc1.21.11.jar",
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "31a1012d82fcfd567430d706596d1750",
+                  "SHA256" : "697d1400a3debe167d97711ba7aa063fdebc9be7f1fd8c49666e9a77fa02fb89",
+                  "size" : 44220378,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/mods/linring-movie-1-1.0.0%2Bmc1.21.11.jar"
+               },
+               "id" : "kr.chacademi.build:linring-movie-1:1.0.0@jar",
+               "name" : "mods/linring-movie-1-1.0.0%2Bmc1.21.11.jar",
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "9ccb6635c3fbacc9de558a3b7d821325",
+                  "SHA256" : "0a6a73a5feab404d93321023bf6656f100ea463ebfe92860aaf0cd1fea8c88e5",
+                  "size" : 28037823,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/mods/linring-movie-2-1.0.0%2Bmc1.21.11.jar"
+               },
+               "id" : "kr.chacademi.build:linring-movie-2:1.0.0@jar",
+               "name" : "mods/linring-movie-2-1.0.0%2Bmc1.21.11.jar",
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "e5ccc6cb906212021414e6991ecfd9d6",
+                  "SHA256" : "545f07b6a04e7fc260d3f0b067de47050ecb077404effde9079035841d16448c",
+                  "size" : 46440626,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/build-launcher-distro/mods/linring-movie-3-1.0.0%2Bmc1.21.11.jar"
+               },
+               "id" : "kr.chacademi.build:linring-movie-3:1.0.0@jar",
+               "name" : "mods/linring-movie-3-1.0.0%2Bmc1.21.11.jar",
                "type" : "FabricMod"
             },
             {
