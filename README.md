@@ -1,4 +1,4 @@
-# 나니 새해 일출 런처 배포 정보 (distribution)
+# 일출서버 런처 배포 정보 (distribution)
 
 런처가 읽는 주소: `https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/sunrise-launcher-distro/distribution.json`
 
