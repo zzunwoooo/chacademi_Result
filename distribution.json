@@ -220,11 +220,24 @@
             },
             {
                "artifact" : {
-                  "MD5" : "a60bf40ab813af47f7f94c9b35fa6881",
-                  "size" : 20747232,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/sunrise-launcher-distro/mods/nani-sunrise-1.0.1+mc1.21.4.jar"
+                  "MD5" : "58fbb0a08c530a0f4cee2666c3f2feda",
+                  "size" : 50484,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/sunrise-launcher-distro/mods/linring-opt-0.7.1+mc1.21.4.jar"
                },
-               "id" : "com.nanisunrise:nani-sunrise:1.0.1+mc1.21.4@jar",
+               "id" : "com.nanisunrise:linring-opt:0.7.1+mc1.21.4@jar",
+               "name" : "linring-opt",
+               "required" : {
+                  "value" : true
+               },
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "c920fc7c9f7dfcd4d6d1dbe8e1dccac3",
+                  "size" : 18403901,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/sunrise-launcher-distro/mods/nani-sunrise-1.0.2+mc1.21.4.jar"
+               },
+               "id" : "com.nanisunrise:nani-sunrise:1.0.2+mc1.21.4@jar",
                "name" : "nani-sunrise",
                "required" : {
                   "value" : true
