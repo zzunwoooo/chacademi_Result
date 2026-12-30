@@ -220,6 +220,19 @@
             },
             {
                "artifact" : {
+                  "MD5" : "5447ea91ac1d71b4734c3187e22f2fb9",
+                  "size" : 20054839,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/sunrise-launcher-distro/mods/nani-sunrise-1.0.0+mc1.21.4.jar"
+               },
+               "id" : "com.nanisunrise:nani-sunrise:1.0.0+mc1.21.4@jar",
+               "name" : "nani-sunrise",
+               "required" : {
+                  "value" : true
+               },
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
                   "MD5" : "4298800d4a528daa4df8135b1a37721d",
                   "size" : 202859,
                   "url" : "https://cdn.modrinth.com/data/gedNE4y2/versions/ZTeZ33xQ/player-animation-lib-fabric-2.0.5%2B1.21.4.jar"
