@@ -153,16 +153,6 @@
           }
         },
         {
-          "id": "bot.colla:donation:2.0.2@jar",
-          "name": "Donation",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 832983,
-            "url": "https://github.com/mchdistro/zzunwoo/raw/main/servers/launcher_v2-1.21.4/fabricmods/required/donation-fabric-1.21.4-2.0.2.jar",
-            "MD5": "13e5465b5ed84d6b27082119c12e01fa"
-          }
-        },
-        {
           "id": "generated.fabricmod:fabric-api:0.119.4+1.21.4@jar",
           "name": "Fabric API",
           "type": "FabricMod",

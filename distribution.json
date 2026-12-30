@@ -140,16 +140,6 @@
             },
             {
                "artifact" : {
-                  "MD5" : "13e5465b5ed84d6b27082119c12e01fa",
-                  "size" : 832983,
-                  "url" : "https://github.com/mchdistro/zzunwoo/raw/main/servers/launcher_v2-1.21.4/fabricmods/required/donation-fabric-1.21.4-2.0.2.jar"
-               },
-               "id" : "bot.colla:donation:2.0.2@jar",
-               "name" : "Donation",
-               "type" : "FabricMod"
-            },
-            {
-               "artifact" : {
                   "MD5" : "128a8d042180e7c92567342e21a21a6d",
                   "size" : 2149128,
                   "url" : "https://github.com/mchdistro/zzunwoo/raw/main/servers/launcher_v2-1.21.4/fabricmods/required/fabric-api-0.119.4+1.21.4.jar"
@@ -220,6 +210,19 @@
             },
             {
                "artifact" : {
+                  "MD5" : "4783b76846c7514a2ba3fdb12bde0318",
+                  "size" : 843933,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/sunrise-launcher-distro/mods/donation-fabric-1.21.4-2.0.2-allcounts.1.jar"
+               },
+               "id" : "com.nanisunrise:donation-fabric:1.21.4-2.0.2-allcounts.1@jar",
+               "name" : "donation-fabric",
+               "required" : {
+                  "value" : true
+               },
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
                   "MD5" : "58fbb0a08c530a0f4cee2666c3f2feda",
                   "size" : 50484,
                   "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/sunrise-launcher-distro/mods/linring-opt-0.7.1+mc1.21.4.jar"
@@ -233,11 +236,11 @@
             },
             {
                "artifact" : {
-                  "MD5" : "239b6ed672a434db1bf886a843d2d7e3",
-                  "size" : 25226838,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/sunrise-launcher-distro/mods/nani-sunrise-1.1.0+mc1.21.4.jar"
+                  "MD5" : "df73b1e4d39ead372f2966bc713abaec",
+                  "size" : 33899913,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/sunrise-launcher-distro/mods/nani-sunrise-1.2.0+mc1.21.4.jar"
                },
-               "id" : "com.nanisunrise:nani-sunrise:1.1.0+mc1.21.4@jar",
+               "id" : "com.nanisunrise:nani-sunrise:1.2.0+mc1.21.4@jar",
                "name" : "nani-sunrise",
                "required" : {
                   "value" : true
