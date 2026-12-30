@@ -1,0 +1,7 @@
+[
+  {"id": "org.modrinth:playeranimator:2.0.5+1.21.4@jar", "name": "Player Animator", "size": 202859, "md5": "4298800d4a528daa4df8135b1a37721d", "url": "https://cdn.modrinth.com/data/gedNE4y2/versions/ZTeZ33xQ/player-animation-lib-fabric-2.0.5%2B1.21.4.jar"},
+  {"id": "org.modrinth:notenoughanimations:1.12.8@jar", "name": "Not Enough Animations", "size": 1883245, "md5": "cd0db73d4befc3c0cdd4ff913422a482", "url": "https://cdn.modrinth.com/data/MPCX6s5C/versions/CuPbuusb/notenoughanimations-fabric-1.12.8-mc1.21.4.jar"},
+  {"id": "org.modrinth:firstperson:2.8.0@jar", "name": "First-person Model", "size": 1546479, "md5": "baa6703ea901fe380b4e49cf3d9f66d2", "url": "https://cdn.modrinth.com/data/H5XMjpHi/versions/ViBpKLpW/firstperson-fabric-2.8.0-mc1.21.4.jar"},
+  {"id": "org.modrinth:special-model-loader:1.4.0@jar", "name": "Special Model Loader", "size": 133397, "md5": "fada87a79004cb31a7b27ab8eee27405", "url": "https://cdn.modrinth.com/data/ajFw7VkX/versions/JFltM2Ht/special-model-loader-mc1.21.4-1.4.0.jar"},
+  {"path": "shaderpacks/ComplementaryUnbound_r5.10.1.zip", "name": "Complementary Unbound r5.10.1", "size": 567670, "md5": "304deb5d517e994e5d8745a641b8e850", "url": "https://cdn.modrinth.com/data/R6NEzAwj/versions/6R8q1g3h/ComplementaryUnbound_r5.10.1.zip"}
+]

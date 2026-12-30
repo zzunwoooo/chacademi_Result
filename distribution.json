@@ -1,11 +1,11 @@
 {
    "servers" : [
       {
-         "address" : "211.53.196.231:25930",
+         "address" : "211.53.196.231:25940",
          "autoconnect" : true,
-         "description" : "2027, 소원을 짓다 (Minecraft 1.21.4 Fabric)",
+         "description" : "나니 새해 일출 (Minecraft 1.21.4 Fabric)",
          "icon" : "https://github.com/mchdistro/zzunwoo/raw/main/server-icon.png",
-         "id" : "seoeun2027-1.21.4",
+         "id" : "nani-sunrise-1.21.4",
          "javaOptions" : {
             "platformOptions" : [
                {
@@ -140,6 +140,16 @@
             },
             {
                "artifact" : {
+                  "MD5" : "13e5465b5ed84d6b27082119c12e01fa",
+                  "size" : 832983,
+                  "url" : "https://github.com/mchdistro/zzunwoo/raw/main/servers/launcher_v2-1.21.4/fabricmods/required/donation-fabric-1.21.4-2.0.2.jar"
+               },
+               "id" : "bot.colla:donation:2.0.2@jar",
+               "name" : "Donation",
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
                   "MD5" : "128a8d042180e7c92567342e21a21a6d",
                   "size" : 2149128,
                   "url" : "https://github.com/mchdistro/zzunwoo/raw/main/servers/launcher_v2-1.21.4/fabricmods/required/fabric-api-0.119.4+1.21.4.jar"
@@ -210,46 +220,72 @@
             },
             {
                "artifact" : {
-                  "MD5" : "576ef06da170458879f3a03e685d487a",
-                  "path" : "shaderpacks/ComplementaryUnbound_r5.5.1.zip",
-                  "size" : 456332,
-                  "url" : "https://github.com/mchdistro/zzunwoo/raw/main/servers/launcher_v2-1.21.4/files/shaderpacks/ComplementaryUnbound_r5.5.1.zip"
+                  "MD5" : "4298800d4a528daa4df8135b1a37721d",
+                  "size" : 202859,
+                  "url" : "https://cdn.modrinth.com/data/gedNE4y2/versions/ZTeZ33xQ/player-animation-lib-fabric-2.0.5%2B1.21.4.jar"
                },
-               "id" : "ComplementaryUnbound_r5.5.1.zip",
-               "name" : "ComplementaryUnbound_r5.5.1.zip",
+               "id" : "org.modrinth:playeranimator:2.0.5+1.21.4@jar",
+               "name" : "Player Animator",
+               "required" : {
+                  "value" : true
+               },
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "cd0db73d4befc3c0cdd4ff913422a482",
+                  "size" : 1883245,
+                  "url" : "https://cdn.modrinth.com/data/MPCX6s5C/versions/CuPbuusb/notenoughanimations-fabric-1.12.8-mc1.21.4.jar"
+               },
+               "id" : "org.modrinth:notenoughanimations:1.12.8@jar",
+               "name" : "Not Enough Animations",
+               "required" : {
+                  "value" : true
+               },
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "baa6703ea901fe380b4e49cf3d9f66d2",
+                  "size" : 1546479,
+                  "url" : "https://cdn.modrinth.com/data/H5XMjpHi/versions/ViBpKLpW/firstperson-fabric-2.8.0-mc1.21.4.jar"
+               },
+               "id" : "org.modrinth:firstperson:2.8.0@jar",
+               "name" : "First-person Model",
+               "required" : {
+                  "value" : true
+               },
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "fada87a79004cb31a7b27ab8eee27405",
+                  "size" : 133397,
+                  "url" : "https://cdn.modrinth.com/data/ajFw7VkX/versions/JFltM2Ht/special-model-loader-mc1.21.4-1.4.0.jar"
+               },
+               "id" : "org.modrinth:special-model-loader:1.4.0@jar",
+               "name" : "Special Model Loader",
+               "required" : {
+                  "value" : true
+               },
+               "type" : "FabricMod"
+            },
+            {
+               "artifact" : {
+                  "MD5" : "304deb5d517e994e5d8745a641b8e850",
+                  "path" : "shaderpacks/ComplementaryUnbound_r5.10.1.zip",
+                  "size" : 567670,
+                  "url" : "https://cdn.modrinth.com/data/R6NEzAwj/versions/6R8q1g3h/ComplementaryUnbound_r5.10.1.zip"
+               },
+               "id" : "ComplementaryUnbound_r5.10.1.zip",
+               "name" : "Complementary Unbound r5.10.1",
                "type" : "File"
             },
             {
                "artifact" : {
-                  "MD5" : "c8bfd169f954457a038b724a164fbb45",
-                  "size" : 8025852,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/seoeun-launcher-distro/mods/seoeun-ui-1.1.1.jar"
-               },
-               "id" : "com.seoeun:seoeun-ui:1.1.1@jar",
-               "name" : "Seoeun UI",
-               "required" : {
-                  "value" : true
-               },
-               "type" : "FabricMod"
-            },
-            {
-               "artifact" : {
-                  "MD5" : "c6c17c8d57ac4f440a504ac56f2d208e",
-                  "size" : 28875,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/seoeun-launcher-distro/mods/linring-opt-0.3.2.jar"
-               },
-               "id" : "com.seoeun:linring-opt:0.3.2@jar",
-               "name" : "Model Optimizer",
-               "required" : {
-                  "value" : true
-               },
-               "type" : "FabricMod"
-            },
-            {
-               "artifact" : {
                   "path" : "options.txt",
-                  "size" : 5150,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/seoeun-launcher-distro/files/options.txt"
+                  "size" : 3890,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/sunrise-launcher-distro/files/options.txt"
                },
                "id" : "options.txt",
                "name" : "options.txt",
@@ -258,8 +294,8 @@
             {
                "artifact" : {
                   "path" : "servers.dat",
-                  "size" : 96,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/seoeun-launcher-distro/files/servers.dat"
+                  "size" : 94,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/sunrise-launcher-distro/files/servers.dat"
                },
                "id" : "servers.dat",
                "name" : "servers.dat",
@@ -268,8 +304,8 @@
             {
                "artifact" : {
                   "path" : "config/iris.properties",
-                  "size" : 304,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/seoeun-launcher-distro/files/config/iris.properties"
+                  "size" : 303,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/sunrise-launcher-distro/files/config/iris.properties"
                },
                "id" : "iris.properties",
                "name" : "iris.properties",
@@ -277,16 +313,17 @@
             },
             {
                "artifact" : {
-                  "path" : "shaderpacks/ComplementaryUnbound_r5.5.1.zip.txt",
-                  "size" : 278,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/seoeun-launcher-distro/files/shaderpacks/ComplementaryUnbound_r5.5.1.zip.txt"
+                  "MD5" : "9853fbe9ff26f31f05bf9f55366acc08",
+                  "path" : "shaderpacks/ComplementaryUnbound_r5.10.1.zip.txt",
+                  "size" : 447,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/sunrise-launcher-distro/files/shaderpacks/ComplementaryUnbound_r5.10.1.zip.txt"
                },
-               "id" : "ComplementaryUnbound_r5.5.1.zip.txt",
-               "name" : "ComplementaryUnbound_r5.5.1.zip.txt",
+               "id" : "ComplementaryUnbound_r5.10.1.zip.txt",
+               "name" : "ComplementaryUnbound_r5.10.1.zip.txt",
                "type" : "File"
             }
          ],
-         "name" : "2027, 소원을 짓다",
+         "name" : "나니 새해 일출",
          "version" : "1.0.0"
       }
    ],

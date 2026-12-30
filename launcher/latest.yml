@@ -1,8 +1,8 @@
 version: 1.0.0
 files:
-  - url: https://github.com/zzunwoooo/chacademi_Result/releases/download/seoeun-launcher-1.0.0/Seoeun2027-setup-1.0.0.exe
-    sha512: k3UPKjVDzdu4FvTJOBo9Icxtz4pDHhmmJCZ3Ivd2O1vMBHakmOtMt9b3/YPhiZ81M4Lpes28b87YhvNDWzb+jA==
-    size: 99086380
-path: https://github.com/zzunwoooo/chacademi_Result/releases/download/seoeun-launcher-1.0.0/Seoeun2027-setup-1.0.0.exe
-sha512: k3UPKjVDzdu4FvTJOBo9Icxtz4pDHhmmJCZ3Ivd2O1vMBHakmOtMt9b3/YPhiZ81M4Lpes28b87YhvNDWzb+jA==
-releaseDate: '2026-12-27T05:55:54.322Z'
+  - url: https://github.com/zzunwoooo/chacademi_Result/releases/download/sunrise-launcher-1.0.0/NaniSunrise-setup-1.0.0.exe
+    sha512: t5rp7caPfjw0PtOOwpkv5dFOuiWTDkvpcC1OBnGpvzvoBkfgNPLq0klBYu033qr/aF8qi3+zHgcm5DXMyRnSoQ==
+    size: 99480847
+path: https://github.com/zzunwoooo/chacademi_Result/releases/download/sunrise-launcher-1.0.0/NaniSunrise-setup-1.0.0.exe
+sha512: t5rp7caPfjw0PtOOwpkv5dFOuiWTDkvpcC1OBnGpvzvoBkfgNPLq0klBYu033qr/aF8qi3+zHgcm5DXMyRnSoQ==
+releaseDate: '2026-12-30T19:34:04.057Z'

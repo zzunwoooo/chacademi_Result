@@ -1,0 +1,9 @@
+{
+  "serverId": "nani-sunrise-1.21.4",
+  "name": "나니 새해 일출",
+  "description": "나니 새해 일출 (Minecraft 1.21.4 Fabric)",
+  "address": "211.53.196.231:25940",
+  "serverListName": "나니 새해 일출",
+  "shaderSettingsAlways": true,
+  "rawBase": "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/sunrise-launcher-distro/"
+}
