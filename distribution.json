@@ -246,19 +246,6 @@
             },
             {
                "artifact" : {
-                  "MD5" : "cd0db73d4befc3c0cdd4ff913422a482",
-                  "size" : 1883245,
-                  "url" : "https://cdn.modrinth.com/data/MPCX6s5C/versions/CuPbuusb/notenoughanimations-fabric-1.12.8-mc1.21.4.jar"
-               },
-               "id" : "org.modrinth:notenoughanimations:1.12.8@jar",
-               "name" : "Not Enough Animations",
-               "required" : {
-                  "value" : true
-               },
-               "type" : "FabricMod"
-            },
-            {
-               "artifact" : {
                   "MD5" : "baa6703ea901fe380b4e49cf3d9f66d2",
                   "size" : 1546479,
                   "url" : "https://cdn.modrinth.com/data/H5XMjpHi/versions/ViBpKLpW/firstperson-fabric-2.8.0-mc1.21.4.jar"
