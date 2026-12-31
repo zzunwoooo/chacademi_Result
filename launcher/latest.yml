@@ -1,8 +1,8 @@
-version: 1.0.1
+version: 1.0.2
 files:
-  - url: https://github.com/zzunwoooo/chacademi_Result/releases/download/sunrise-launcher-1.0.1/NaniSunrise-setup-1.0.1.exe
-    sha512: 5GuFXGxPM7T8LA/MMNYIa1D2goniQ380xcmbduod2O00K6X5M3KWXLhvTOMc2SWDBTcFsGGYbJbxg4auxqYuyg==
-    size: 99480807
-path: https://github.com/zzunwoooo/chacademi_Result/releases/download/sunrise-launcher-1.0.1/NaniSunrise-setup-1.0.1.exe
-sha512: 5GuFXGxPM7T8LA/MMNYIa1D2goniQ380xcmbduod2O00K6X5M3KWXLhvTOMc2SWDBTcFsGGYbJbxg4auxqYuyg==
-releaseDate: '2026-12-30T20:27:52.432Z'
+  - url: https://github.com/zzunwoooo/chacademi_Result/releases/download/sunrise-launcher-1.0.2/NaniSunrise-setup-1.0.2.exe
+    sha512: jFN6G6xXzny+daSOf08ynVFhJRZR3lvPEUqkZEkn1j0XgmBTxv/134jO6h6q/yIN24FdyRIa76M1qOgWBiT8Hg==
+    size: 99419537
+path: https://github.com/zzunwoooo/chacademi_Result/releases/download/sunrise-launcher-1.0.2/NaniSunrise-setup-1.0.2.exe
+sha512: jFN6G6xXzny+daSOf08ynVFhJRZR3lvPEUqkZEkn1j0XgmBTxv/134jO6h6q/yIN24FdyRIa76M1qOgWBiT8Hg==
+releaseDate: '2026-12-31T05:26:11.321Z'
