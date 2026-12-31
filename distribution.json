@@ -236,11 +236,11 @@
             },
             {
                "artifact" : {
-                  "MD5" : "c46a8940a1bac77b5e648973b3836d29",
-                  "size" : 33929268,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/sunrise-launcher-distro/mods/nani-sunrise-1.2.1+mc1.21.4.jar"
+                  "MD5" : "ec5644f25b72a70e1130afa4478f5d61",
+                  "size" : 37584794,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/sunrise-launcher-distro/mods/nani-sunrise-1.2.2+mc1.21.4.jar"
                },
-               "id" : "com.nanisunrise:nani-sunrise:1.2.1+mc1.21.4@jar",
+               "id" : "com.nanisunrise:nani-sunrise:1.2.2+mc1.21.4@jar",
                "name" : "nani-sunrise",
                "required" : {
                   "value" : true
