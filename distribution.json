@@ -1,11 +1,11 @@
 {
    "servers" : [
       {
-         "address" : "211.53.196.231:25940",
+         "address" : "211.53.196.235:25880",
          "autoconnect" : true,
-         "description" : "일출서버 (Minecraft 1.21.4 Fabric)",
+         "description" : "펜리르 테스트 (Minecraft 1.21.4 Fabric)",
          "icon" : "https://github.com/mchdistro/zzunwoo/raw/main/server-icon.png",
-         "id" : "nani-sunrise-1.21.4",
+         "id" : "fenrir-test-1.21.4",
          "javaOptions" : {
             "platformOptions" : [
                {
@@ -120,42 +120,12 @@
             },
             {
                "artifact" : {
-                  "MD5" : "3c220399e5c34dae32224818c7acaa6c",
-                  "size" : 376047,
-                  "url" : "https://github.com/mchdistro/zzunwoo/raw/main/servers/launcher_v2-1.21.4/fabricmods/required/authme-fabric-9.0.1+1.21.4.jar"
-               },
-               "id" : "me.axieum.mcmod.authme.impl:authme:9.0.1+1.21.4@jar",
-               "name" : "Auth Me",
-               "type" : "FabricMod"
-            },
-            {
-               "artifact" : {
-                  "MD5" : "1294fe12bfc2d2dbe8e4541c27873fd2",
-                  "size" : 11418,
-                  "url" : "https://github.com/mchdistro/zzunwoo/raw/main/servers/launcher_v2-1.21.4/fabricmods/required/blurserveraddress-fabric-1.2.0+mc1.21.2.jar"
-               },
-               "id" : "kr.shihyeon:blurserveraddress:1.2.0+mc1.21.2@jar",
-               "name" : "BlurServerAddress",
-               "type" : "FabricMod"
-            },
-            {
-               "artifact" : {
                   "MD5" : "128a8d042180e7c92567342e21a21a6d",
                   "size" : 2149128,
                   "url" : "https://github.com/mchdistro/zzunwoo/raw/main/servers/launcher_v2-1.21.4/fabricmods/required/fabric-api-0.119.4+1.21.4.jar"
                },
                "id" : "generated.fabricmod:fabric-api:0.119.4+1.21.4@jar",
                "name" : "Fabric API",
-               "type" : "FabricMod"
-            },
-            {
-               "artifact" : {
-                  "MD5" : "59d373e4874efbcb8fb426bdefa588d9",
-                  "size" : 2682702,
-                  "url" : "https://github.com/mchdistro/zzunwoo/raw/main/servers/launcher_v2-1.21.4/fabricmods/required/iris-fabric-1.8.8+mc1.21.4.jar"
-               },
-               "id" : "generated.fabricmod:iris:1.8.8+mc1.21.4@jar",
-               "name" : "Iris",
                "type" : "FabricMod"
             },
             {
@@ -170,26 +140,6 @@
             },
             {
                "artifact" : {
-                  "MD5" : "47bd3acbbaaf09dae1c5142dc5b3f41c",
-                  "size" : 321286,
-                  "url" : "https://github.com/mchdistro/zzunwoo/raw/main/servers/launcher_v2-1.21.4/fabricmods/required/NoChatReports-FABRIC-1.21.4-v2.11.0.jar"
-               },
-               "id" : "com.aizistral:nochatreports:1.21.4-v2.11.0@jar",
-               "name" : "No Chat Reports",
-               "type" : "FabricMod"
-            },
-            {
-               "artifact" : {
-                  "MD5" : "dde3cf502defa8513b1fb98afbc2dd11",
-                  "size" : 12191569,
-                  "url" : "https://github.com/mchdistro/zzunwoo/raw/main/servers/launcher_v2-1.21.4/fabricmods/required/plasmovoice-fabric-1.21.4-2.1.5.jar"
-               },
-               "id" : "su.plo.voice:plasmovoice:2.1.5@jar",
-               "name" : "Plasmo Voice",
-               "type" : "FabricMod"
-            },
-            {
-               "artifact" : {
                   "MD5" : "28922a78d1876ee062e3265f10abcc46",
                   "size" : 1306799,
                   "url" : "https://github.com/mchdistro/zzunwoo/raw/main/servers/launcher_v2-1.21.4/fabricmods/required/sodium-fabric-0.6.13+mc1.21.4.jar"
@@ -200,108 +150,22 @@
             },
             {
                "artifact" : {
-                  "MD5" : "1062016a1608823555c1bf16fafeb6cd",
-                  "size" : 154830,
-                  "url" : "https://github.com/mchdistro/zzunwoo/raw/main/servers/launcher_v2-1.21.4/fabricmods/required/WI-Zoom-1.6-MC1.21.4.jar"
+                  "MD5" : "0c5b3832217d7e2900c64ac79b8c8781",
+                  "size" : 1438824,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/fenrir-launcher-distro/mods/fenrir-test-1.0.0+mc1.21.4.jar"
                },
-               "id" : "net.wurstclient.zoom:wi_zoom:1.6-MC1.21.4@jar",
-               "name" : "WI Zoom",
-               "type" : "FabricMod"
-            },
-            {
-               "artifact" : {
-                  "MD5" : "4783b76846c7514a2ba3fdb12bde0318",
-                  "size" : 843933,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/sunrise-launcher-distro/mods/donation-fabric-1.21.4-2.0.2-allcounts.1.jar"
-               },
-               "id" : "com.nanisunrise:donation-fabric:1.21.4-2.0.2-allcounts.1@jar",
-               "name" : "donation-fabric",
+               "id" : "kr.fenrir:fenrir-test:1.0.0+mc1.21.4@jar",
+               "name" : "fenrir-test",
                "required" : {
                   "value" : true
                },
                "type" : "FabricMod"
-            },
-            {
-               "artifact" : {
-                  "MD5" : "58fbb0a08c530a0f4cee2666c3f2feda",
-                  "size" : 50484,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/sunrise-launcher-distro/mods/linring-opt-0.7.1+mc1.21.4.jar"
-               },
-               "id" : "com.nanisunrise:linring-opt:0.7.1+mc1.21.4@jar",
-               "name" : "linring-opt",
-               "required" : {
-                  "value" : true
-               },
-               "type" : "FabricMod"
-            },
-            {
-               "artifact" : {
-                  "MD5" : "cf518ab55204c7863f633f5b567fc9de",
-                  "size" : 37477415,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/sunrise-launcher-distro/mods/nani-sunrise-1.2.15+mc1.21.4.jar"
-               },
-               "id" : "com.nanisunrise:nani-sunrise:1.2.15+mc1.21.4@jar",
-               "name" : "nani-sunrise",
-               "required" : {
-                  "value" : true
-               },
-               "type" : "FabricMod"
-            },
-            {
-               "artifact" : {
-                  "MD5" : "4298800d4a528daa4df8135b1a37721d",
-                  "size" : 202859,
-                  "url" : "https://cdn.modrinth.com/data/gedNE4y2/versions/ZTeZ33xQ/player-animation-lib-fabric-2.0.5%2B1.21.4.jar"
-               },
-               "id" : "org.modrinth:playeranimator:2.0.5+1.21.4@jar",
-               "name" : "Player Animator",
-               "required" : {
-                  "value" : true
-               },
-               "type" : "FabricMod"
-            },
-            {
-               "artifact" : {
-                  "MD5" : "baa6703ea901fe380b4e49cf3d9f66d2",
-                  "size" : 1546479,
-                  "url" : "https://cdn.modrinth.com/data/H5XMjpHi/versions/ViBpKLpW/firstperson-fabric-2.8.0-mc1.21.4.jar"
-               },
-               "id" : "org.modrinth:firstperson:2.8.0@jar",
-               "name" : "First-person Model",
-               "required" : {
-                  "value" : true
-               },
-               "type" : "FabricMod"
-            },
-            {
-               "artifact" : {
-                  "MD5" : "fada87a79004cb31a7b27ab8eee27405",
-                  "size" : 133397,
-                  "url" : "https://cdn.modrinth.com/data/ajFw7VkX/versions/JFltM2Ht/special-model-loader-mc1.21.4-1.4.0.jar"
-               },
-               "id" : "org.modrinth:special-model-loader:1.4.0@jar",
-               "name" : "Special Model Loader",
-               "required" : {
-                  "value" : true
-               },
-               "type" : "FabricMod"
-            },
-            {
-               "artifact" : {
-                  "MD5" : "304deb5d517e994e5d8745a641b8e850",
-                  "path" : "shaderpacks/ComplementaryUnbound_r5.10.1.zip",
-                  "size" : 567670,
-                  "url" : "https://cdn.modrinth.com/data/R6NEzAwj/versions/6R8q1g3h/ComplementaryUnbound_r5.10.1.zip"
-               },
-               "id" : "ComplementaryUnbound_r5.10.1.zip",
-               "name" : "Complementary Unbound r5.10.1",
-               "type" : "File"
             },
             {
                "artifact" : {
                   "path" : "options.txt",
                   "size" : 3890,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/sunrise-launcher-distro/files/options.txt"
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/fenrir-launcher-distro/files/options.txt"
                },
                "id" : "options.txt",
                "name" : "options.txt",
@@ -310,36 +174,15 @@
             {
                "artifact" : {
                   "path" : "servers.dat",
-                  "size" : 86,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/sunrise-launcher-distro/files/servers.dat"
+                  "size" : 93,
+                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/fenrir-launcher-distro/files/servers.dat"
                },
                "id" : "servers.dat",
                "name" : "servers.dat",
                "type" : "File"
-            },
-            {
-               "artifact" : {
-                  "path" : "config/iris.properties",
-                  "size" : 303,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/sunrise-launcher-distro/files/config/iris.properties"
-               },
-               "id" : "iris.properties",
-               "name" : "iris.properties",
-               "type" : "File"
-            },
-            {
-               "artifact" : {
-                  "MD5" : "9853fbe9ff26f31f05bf9f55366acc08",
-                  "path" : "shaderpacks/ComplementaryUnbound_r5.10.1.zip.txt",
-                  "size" : 447,
-                  "url" : "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/sunrise-launcher-distro/files/shaderpacks/ComplementaryUnbound_r5.10.1.zip.txt"
-               },
-               "id" : "ComplementaryUnbound_r5.10.1.zip.txt",
-               "name" : "ComplementaryUnbound_r5.10.1.zip.txt",
-               "type" : "File"
             }
          ],
-         "name" : "일출서버",
+         "name" : "펜리르 테스트",
          "version" : "1.0.0"
       }
    ],

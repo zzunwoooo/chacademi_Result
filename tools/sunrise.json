@@ -1,9 +1,0 @@
-{
-  "serverId": "nani-sunrise-1.21.4",
-  "name": "일출서버",
-  "description": "일출서버 (Minecraft 1.21.4 Fabric)",
-  "address": "211.53.196.231:25940",
-  "serverListName": "일출서버",
-  "shaderSettingsAlways": true,
-  "rawBase": "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/sunrise-launcher-distro/"
-}

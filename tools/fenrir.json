@@ -1,0 +1,8 @@
+{
+  "serverId": "fenrir-test-1.21.4",
+  "name": "펜리르 테스트",
+  "description": "펜리르 테스트 (Minecraft 1.21.4 Fabric)",
+  "address": "211.53.196.235:25880",
+  "serverListName": "펜리르 테스트",
+  "rawBase": "https://raw.githubusercontent.com/zzunwoooo/chacademi_Result/refs/heads/claude/fenrir-launcher-distro/"
+}
