@@ -1,0 +1,8 @@
+version: 1.0.0
+files:
+  - url: https://github.com/zzunwoooo/chacademi_Result/releases/download/fenrir-launcher-1.0.0/FenrirTest-setup-1.0.0.exe
+    sha512: swBzo0h1a8D2rUP3haMe74uYg9OfcZbxPNU/GhXLcn6vePOd53vD7h7ELPnUKJhk+jEq6/4Pd5U+zOwqxouSzg==
+    size: 98896670
+path: https://github.com/zzunwoooo/chacademi_Result/releases/download/fenrir-launcher-1.0.0/FenrirTest-setup-1.0.0.exe
+sha512: swBzo0h1a8D2rUP3haMe74uYg9OfcZbxPNU/GhXLcn6vePOd53vD7h7ELPnUKJhk+jEq6/4Pd5U+zOwqxouSzg==
+releaseDate: '2027-01-01T11:34:05.122Z'
