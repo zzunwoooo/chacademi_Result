@@ -1,8 +1,8 @@
 {
-  "name": "nanisunrise-launcher",
-  "version": "1.0.2",
-  "productName": "NaniSunrise",
-  "description": "일출서버 런처",
+  "name": "fenrirtest-launcher",
+  "version": "1.0.0",
+  "productName": "FenrirTest",
+  "description": "펜리르 테스트 런처",
   "author": "gotiger (https://github.com/mchlauncher/)",
   "license": "UNLICENSED",
   "homepage": "https://github.com/zzunwoooo/chacademi_Result",
